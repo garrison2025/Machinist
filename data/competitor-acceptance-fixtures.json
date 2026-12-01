@@ -1,0 +1,817 @@
+[
+  {
+    "id": 1,
+    "path": "/tools/thread-calculator/",
+    "fixture": {
+      "id": 1,
+      "inputs": {
+        "d": 10,
+        "p": 1.5,
+        "s": 1
+      },
+      "label": "Basic pitch diameter",
+      "expected": 9.025721420742506,
+      "unit": "mm",
+      "explain": "A nominal 10 mm, 1.5 mm pitch, single-start 60° thread.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.machiningdoctor.com/threadinfo/",
+      "https://lathecalculator.co.uk/thread-calculator/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 2,
+    "path": "/tools/unc-thread-calculator/",
+    "fixture": {
+      "id": 2,
+      "inputs": {
+        "d": 0.138,
+        "p": 32,
+        "s": 1
+      },
+      "label": "Basic pitch diameter",
+      "expected": 0.1177025295988022,
+      "unit": "in",
+      "explain": "6-32 nominal geometry. No 2A/2B limits.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.machiningdoctor.com/threadinfo/",
+      "https://lathecalculator.co.uk/thread-calculator/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 3,
+    "path": "/tools/unf-thread-calculator/",
+    "fixture": {
+      "id": 3,
+      "inputs": {
+        "d": 0.19,
+        "p": 32,
+        "s": 1
+      },
+      "label": "Basic pitch diameter",
+      "expected": 0.16970252959880222,
+      "unit": "in",
+      "explain": "10-32 nominal geometry, not class limits.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.machiningdoctor.com/threadinfo/",
+      "https://lathecalculator.co.uk/thread-calculator/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 4,
+    "path": "/tools/metric-thread-calculator/",
+    "fixture": {
+      "id": 4,
+      "inputs": {
+        "d": 10,
+        "p": 1.5,
+        "s": 1
+      },
+      "label": "Basic internal minor diameter",
+      "expected": 8.376202367904177,
+      "unit": "mm",
+      "explain": "M10 × 1.5 basic internal minor diameter.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.machiningdoctor.com/threadinfo/",
+      "https://lathecalculator.co.uk/thread-calculator/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 5,
+    "path": "/tools/npt-thread-calculator/",
+    "fixture": {
+      "id": 5,
+      "inputs": {
+        "d": 20,
+        "x": 8,
+        "ratio": 16
+      },
+      "label": "Diameter at supplied plane",
+      "expected": 20.5,
+      "unit": "mm",
+      "explain": "Generic reference-plane example; 20 mm is supplied, not a standard NPT size.",
+      "mode": "taper-reference"
+    },
+    "comparisonSources": [
+      "https://vermontgage.com/support/detail/npt-taper-pipe-thread-inspection"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 6,
+    "path": "/tools/tap-drill-calculator/",
+    "fixture": {
+      "id": 6,
+      "inputs": {
+        "d": 10,
+        "p": 1.5
+      },
+      "label": "Approximate cutting tap drill",
+      "expected": 8.5,
+      "unit": "mm",
+      "explain": "Subtract pitch from diameter as a theoretical cutting-tap estimate.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.machiningdoctor.com/threadinfo/",
+      "https://lathecalculator.co.uk/thread-calculator/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 7,
+    "path": "/tools/tolerance-calculator/",
+    "fixture": {
+      "id": 7,
+      "inputs": {
+        "d": 25,
+        "lo": 0,
+        "hi": 0.021
+      },
+      "label": "Upper limit",
+      "expected": 25.021,
+      "unit": "mm",
+      "explain": "User supplies 0 and +0.021 mm deviations.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.noramark.com/resources/fit-tolerance-calculator/",
+      "https://theoreticalmachinist.com/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 8,
+    "path": "/tools/iso-fits-calculator/",
+    "fixture": {
+      "id": 8,
+      "inputs": {
+        "d": 25,
+        "h": 0.021,
+        "s": 0.013
+      },
+      "label": "Maximum clearance",
+      "expected": 0.034,
+      "unit": "mm",
+      "explain": "User supplies H/h widths of 21 and 13 micrometers, not an automatic lookup.",
+      "mode": "hole-shaft-basis"
+    },
+    "comparisonSources": [
+      "https://www.noramark.com/resources/fit-tolerance-calculator/",
+      "https://theoreticalmachinist.com/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 9,
+    "path": "/tools/clearance-fit-calculator/",
+    "fixture": {
+      "id": 9,
+      "inputs": {
+        "hl": 25,
+        "hu": 25.021,
+        "sl": 24.98,
+        "su": 24.993
+      },
+      "label": "Maximum clearance",
+      "expected": 0.041,
+      "unit": "mm",
+      "explain": "Given explicit limits, clearance ranges from 0.007 to 0.041 mm.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.noramark.com/resources/fit-tolerance-calculator/",
+      "https://theoreticalmachinist.com/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 10,
+    "path": "/tools/interference-fit-calculator/",
+    "fixture": {
+      "id": 10,
+      "inputs": {
+        "hl": 25,
+        "hu": 25.01,
+        "sl": 25.02,
+        "su": 25.03
+      },
+      "label": "Minimum interference",
+      "expected": 0.01,
+      "unit": "mm",
+      "explain": "A shaft larger than the hole gives positive interference.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.noramark.com/resources/fit-tolerance-calculator/",
+      "https://theoreticalmachinist.com/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 11,
+    "path": "/tools/tolerance-stack-up-calculator/",
+    "fixture": {
+      "id": 11,
+      "inputs": {
+        "a": 20,
+        "ta": 0.1,
+        "b": -5,
+        "tb": 0.05
+      },
+      "label": "Worst-case upper",
+      "expected": 15.15,
+      "unit": "mm",
+      "explain": "Signed two-term dimension chain: 20 − 5 with symmetric tolerances.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.noramark.com/resources/fit-tolerance-calculator/",
+      "https://theoreticalmachinist.com/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 12,
+    "path": "/tools/speeds-and-feeds-calculator/",
+    "fixture": {
+      "id": 12,
+      "inputs": {
+        "d": 10,
+        "v": 31.41592653589793,
+        "z": 4,
+        "f": 0.05,
+        "maxn": 10000,
+        "maxf": 2000
+      },
+      "label": "Spindle speed",
+      "expected": 1000,
+      "unit": "RPM",
+      "explain": "Choose cutting speed π × 10 m/min for a 10 mm effective diameter.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.sandvik.coromant.com/en-gb/knowledge/machining-formulas-definitions",
+      "https://www.custompartnet.com/calculator/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 13,
+    "path": "/tools/spindle-speed-calculator/",
+    "fixture": {
+      "id": 13,
+      "inputs": {
+        "d": 20,
+        "v": 62.83185307179586
+      },
+      "label": "Spindle speed",
+      "expected": 1000,
+      "unit": "RPM",
+      "explain": "A 20 mm cutter at 20π m/min.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.sandvik.coromant.com/en-gb/knowledge/machining-formulas-definitions",
+      "https://www.custompartnet.com/calculator/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 14,
+    "path": "/tools/cutting-speed-calculator/",
+    "fixture": {
+      "id": 14,
+      "inputs": {
+        "d": 20,
+        "n": 1000
+      },
+      "label": "Surface speed",
+      "expected": 62.83185307179586,
+      "unit": "m/min",
+      "explain": "At 1,000 RPM, circumference times rotations gives surface speed.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.sandvik.coromant.com/en-gb/knowledge/machining-formulas-definitions",
+      "https://www.custompartnet.com/calculator/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 15,
+    "path": "/tools/feed-rate-calculator/",
+    "fixture": {
+      "id": 15,
+      "inputs": {
+        "n": 1000,
+        "z": 4,
+        "f": 0.05
+      },
+      "label": "Feed rate",
+      "expected": 200,
+      "unit": "mm/min",
+      "explain": "1,000 RPM × four teeth × 0.05 mm per tooth.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.sandvik.coromant.com/en-gb/knowledge/machining-formulas-definitions",
+      "https://www.custompartnet.com/calculator/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 16,
+    "path": "/tools/chip-load-calculator/",
+    "fixture": {
+      "id": 16,
+      "inputs": {
+        "n": 1000,
+        "z": 4,
+        "vf": 200
+      },
+      "label": "Feed per tooth",
+      "expected": 0.05,
+      "unit": "mm",
+      "explain": "200 mm/min divided by 4,000 tooth engagements/min.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.sandvik.coromant.com/en-gb/knowledge/machining-formulas-definitions",
+      "https://www.custompartnet.com/calculator/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 17,
+    "path": "/tools/milling-calculator/",
+    "fixture": {
+      "id": 17,
+      "inputs": {
+        "d": 10,
+        "v": 31.41592653589793,
+        "z": 4,
+        "f": 0.05,
+        "ap": 2,
+        "ae": 3,
+        "l": 100
+      },
+      "label": "Removal rate",
+      "expected": 1.2,
+      "unit": "cm³/min",
+      "explain": "A 2 × 3 mm engagement and 200 mm/min feed.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.sandvik.coromant.com/en-gb/knowledge/machining-formulas-definitions",
+      "https://www.custompartnet.com/calculator/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 18,
+    "path": "/tools/turning-calculator/",
+    "fixture": {
+      "id": 18,
+      "inputs": {
+        "d": 10,
+        "v": 31.41592653589793,
+        "f": 0.2,
+        "ap": 2,
+        "l": 100
+      },
+      "label": "Removal rate",
+      "expected": 10.053096491487338,
+      "unit": "cm³/min",
+      "explain": "Exact annular area π × 2 × 8 mm² at 200 mm/min.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.sandvik.coromant.com/en-gb/knowledge/machining-formulas-definitions",
+      "https://www.custompartnet.com/calculator/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 19,
+    "path": "/tools/drilling-calculator/",
+    "fixture": {
+      "id": 19,
+      "inputs": {
+        "d": 10,
+        "v": 31.41592653589793,
+        "f": 0.2,
+        "l": 100
+      },
+      "label": "Removal rate",
+      "expected": 15.707963267948966,
+      "unit": "cm³/min",
+      "explain": "A full 10 mm circular hole at 200 mm/min.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.sandvik.coromant.com/en-gb/knowledge/machining-formulas-definitions",
+      "https://www.custompartnet.com/calculator/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 20,
+    "path": "/tools/true-position-calculator/",
+    "fixture": {
+      "id": 20,
+      "inputs": {
+        "x": 0,
+        "y": 0,
+        "ax": 3,
+        "ay": 4
+      },
+      "label": "Diametrical position error",
+      "expected": 10,
+      "unit": "mm",
+      "explain": "A 3-4-5 offset has a 5 mm radial displacement.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.gdandtbasics.com/",
+      "https://www.engineersedge.com/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 21,
+    "path": "/tools/bonus-tolerance-calculator/",
+    "fixture": {
+      "id": 21,
+      "inputs": {
+        "kind": 0,
+        "mmc": 10,
+        "actual": 10.02,
+        "t": 0.05
+      },
+      "label": "Total diametric tolerance",
+      "expected": 0.07,
+      "unit": "mm",
+      "explain": "Simplified hole MMC arithmetic; no drawing acceptance.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.gdandtbasics.com/",
+      "https://www.engineersedge.com/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 22,
+    "path": "/tools/tolerance-zone-visualizer/",
+    "fixture": {
+      "id": 22,
+      "inputs": {
+        "x": 3,
+        "y": 4,
+        "t": 12
+      },
+      "label": "Offset radius",
+      "expected": 5,
+      "unit": "mm",
+      "explain": "A 3-4-5 offset lies within a 6 mm radius circle.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.gdandtbasics.com/",
+      "https://www.engineersedge.com/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 23,
+    "path": "/tools/metal-removal-rate-calculator/",
+    "fixture": {
+      "id": 23,
+      "inputs": {
+        "kind": 0,
+        "d": 20,
+        "ap": 5,
+        "ae": 10,
+        "vf": 1000
+      },
+      "label": "Removal rate",
+      "expected": 50,
+      "unit": "cm³/min",
+      "explain": "A 5 × 10 mm engagement at 1,000 mm/min.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.sandvik.coromant.com/en-gb/knowledge/machining-formulas-definitions",
+      "https://www.custompartnet.com/calculator/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 24,
+    "path": "/tools/bolt-circle-calculator/",
+    "fixture": {
+      "id": 24,
+      "inputs": {
+        "d": 100,
+        "n": 4,
+        "a": 0,
+        "x": 0,
+        "y": 0
+      },
+      "label": "Hole 1",
+      "expected": "50.000000, 0.000000",
+      "unit": "X, Y mm",
+      "explain": "A four-hole 100 mm pitch circle starting at 0°.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.engineersedge.com/",
+      "https://littlemachineshop.com/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 25,
+    "path": "/tools/sine-bar-calculator/",
+    "fixture": {
+      "id": 25,
+      "inputs": {
+        "l": 100,
+        "a": 30,
+        "h": 50
+      },
+      "label": "Gauge block height",
+      "expected": 50,
+      "unit": "mm",
+      "explain": "At 30°, sine is 0.5.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.engineersedge.com/",
+      "https://littlemachineshop.com/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 26,
+    "path": "/tools/sine-plate-calculator/",
+    "fixture": {
+      "id": 26,
+      "inputs": {
+        "l": 200,
+        "a": 30,
+        "h": 100
+      },
+      "label": "Gauge block height",
+      "expected": 100,
+      "unit": "mm",
+      "explain": "Single-axis 200 mm center distance at 30°.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.engineersedge.com/",
+      "https://littlemachineshop.com/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 27,
+    "path": "/tools/scallop-height-calculator/",
+    "fixture": {
+      "id": 27,
+      "inputs": {
+        "r": 5,
+        "s": 6,
+        "h": 1
+      },
+      "label": "Scallop height",
+      "expected": 1,
+      "unit": "mm",
+      "explain": "A 3-4-5 cross-section gives 5−4 = 1 mm.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.engineersedge.com/",
+      "https://littlemachineshop.com/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 28,
+    "path": "/tools/machining-time-calculator/",
+    "fixture": {
+      "id": 28,
+      "inputs": {
+        "l": 100,
+        "vf": 200,
+        "n": 2,
+        "extra": 0.5
+      },
+      "label": "Total time",
+      "expected": 1.5,
+      "unit": "min",
+      "explain": "Two 100 mm passes at 200 mm/min plus half a minute.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.engineersedge.com/",
+      "https://littlemachineshop.com/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 29,
+    "path": "/tools/inch-fraction-calculator/",
+    "fixture": {
+      "id": 29,
+      "inputs": {
+        "x": 0.3125,
+        "n": 64
+      },
+      "label": "Nearest fraction",
+      "expected": "5/16",
+      "unit": "in",
+      "explain": "20/64 reduces to 5/16.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.engineersedge.com/",
+      "https://littlemachineshop.com/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 30,
+    "path": "/tools/hardness-conversion-calculator/",
+    "fixture": {
+      "id": 30,
+      "inputs": {
+        "x0": 20,
+        "y0": 200,
+        "x1": 40,
+        "y1": 400,
+        "x": 30
+      },
+      "label": "Interpolated target-scale value",
+      "expected": 300,
+      "unit": "",
+      "explain": "Synthetic arithmetic demonstration only, not hardness test data.",
+      "mode": "hardness-interpolation"
+    },
+    "comparisonSources": [
+      "https://www.struers.com/en/Knowledge/Hardness-testing"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 31,
+    "path": "/tools/sfm-to-rpm-calculator/",
+    "fixture": {
+      "id": 31,
+      "inputs": {
+        "d": 0.5,
+        "v": 130.89969389957471,
+        "n": 1000
+      },
+      "label": "Spindle speed",
+      "expected": 1000,
+      "unit": "RPM",
+      "explain": "Choose SFM equal to π×0.5×1000/12.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.engineersedge.com/",
+      "https://littlemachineshop.com/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  },
+  {
+    "id": 32,
+    "path": "/tools/metric-imperial-converter/",
+    "fixture": {
+      "id": 32,
+      "inputs": {
+        "x": 25.4,
+        "kind": 0
+      },
+      "label": "Imperial value",
+      "expected": 1,
+      "unit": "in",
+      "explain": "An inch is exactly 25.4 mm.",
+      "mode": null
+    },
+    "comparisonSources": [
+      "https://www.engineersedge.com/",
+      "https://littlemachineshop.com/"
+    ],
+    "fixtureVerifiedByExistingTests": true,
+    "competitorInteractionVerified": false,
+    "realDeviceVerified": false,
+    "note": "Independent arithmetic fixture only; same-input competitor live result not collected."
+  }
+]

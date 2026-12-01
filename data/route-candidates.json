@@ -60,7 +60,7 @@
     "type": "规格候选",
     "keyword": "h6 tolerance",
     "priority": "S",
-    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "gate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
     "indexApproved": false
   },
   {
@@ -68,7 +68,7 @@
     "type": "规格候选",
     "keyword": "h7 tolerance",
     "priority": "S",
-    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "gate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
     "indexApproved": false
   },
   {
@@ -76,7 +76,7 @@
     "type": "规格候选",
     "keyword": "h8 tolerance",
     "priority": "S",
-    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "gate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
     "indexApproved": false
   },
   {
@@ -84,7 +84,7 @@
     "type": "规格候选",
     "keyword": "h9 tolerance",
     "priority": "BASELINE",
-    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "gate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
     "indexApproved": false
   },
   {
@@ -116,7 +116,7 @@
     "type": "目录/参考",
     "keyword": "concentricity gdt",
     "priority": "S",
-    "gate": "PENDING_CONTENT_RIGHTS_AND_RELEASE_TESTS",
+    "gate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
     "indexApproved": false
   },
   {
@@ -476,7 +476,7 @@
     "type": "规格候选",
     "keyword": "acme thread specifications",
     "priority": "S",
-    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "gate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
     "indexApproved": false
   },
   {
@@ -740,7 +740,7 @@
     "type": "核心工具",
     "keyword": "iso hole tolerance calculator",
     "priority": "BASELINE",
-    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "gate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
     "indexApproved": false
   },
   {
@@ -788,7 +788,7 @@
     "type": "核心工具",
     "keyword": "npt thread calculator",
     "priority": "BASELINE",
-    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "gate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
     "indexApproved": false
   },
   {

@@ -1,0 +1,106 @@
+[
+  {
+    "path": "/fits/h6/",
+    "scope": "H6/h6 nominal-band continuous width estimate and exact supplied-width arithmetic",
+    "marker": "data-engineering-reference=\"hh-formula\"",
+    "sources": [
+      "https://www.noramark.com/resources/fit-tolerance-calculator/",
+      "https://machiningcharts.com/iso-286/"
+    ],
+    "reviewDate": "2026-12-01",
+    "indexApproved": false,
+    "standardTableApproved": false,
+    "scopeStatus": "limited-candidate; exact query and release approval still required"
+  },
+  {
+    "path": "/fits/h7/",
+    "scope": "H7/h7 nominal-band continuous width estimate and exact supplied-width arithmetic",
+    "marker": "data-engineering-reference=\"hh-formula\"",
+    "sources": [
+      "https://www.noramark.com/resources/fit-tolerance-calculator/",
+      "https://machiningcharts.com/iso-286/"
+    ],
+    "reviewDate": "2026-12-01",
+    "indexApproved": false,
+    "standardTableApproved": false,
+    "scopeStatus": "limited-candidate; exact query and release approval still required"
+  },
+  {
+    "path": "/fits/h8/",
+    "scope": "H8/h8 nominal-band continuous width estimate and exact supplied-width arithmetic",
+    "marker": "data-engineering-reference=\"hh-formula\"",
+    "sources": [
+      "https://www.noramark.com/resources/fit-tolerance-calculator/",
+      "https://machiningcharts.com/iso-286/"
+    ],
+    "reviewDate": "2026-12-01",
+    "indexApproved": false,
+    "standardTableApproved": false,
+    "scopeStatus": "limited-candidate; exact query and release approval still required"
+  },
+  {
+    "path": "/fits/h9/",
+    "scope": "H9/h9 nominal-band continuous width estimate and exact supplied-width arithmetic",
+    "marker": "data-engineering-reference=\"hh-formula\"",
+    "sources": [
+      "https://www.noramark.com/resources/fit-tolerance-calculator/",
+      "https://machiningcharts.com/iso-286/"
+    ],
+    "reviewDate": "2026-12-01",
+    "indexApproved": false,
+    "standardTableApproved": false,
+    "scopeStatus": "limited-candidate; exact query and release approval still required"
+  },
+  {
+    "path": "/threads/acme/",
+    "scope": "Ideal general-purpose 29-degree basic geometry and low-lead near-best-wire estimate; no class table",
+    "marker": "data-engineering-reference=\"acme-wire\"",
+    "sources": [
+      "https://webmachinist.net/acmethreadsthreadingcalculator.html",
+      "https://threadcalc.com/calculator/acme/"
+    ],
+    "reviewDate": "2026-12-01",
+    "indexApproved": false,
+    "standardTableApproved": false,
+    "scopeStatus": "limited-candidate; exact query and release approval still required"
+  },
+  {
+    "path": "/reference/concentricity/",
+    "scope": "Original edition-aware explanation, no GD&T acceptance or copied diagram",
+    "marker": "data-gdt-edition-review",
+    "sources": [
+      "https://www.asme.org/codes-standards/find-codes-standards/dimensioning-and-tolerancing",
+      "https://www.gdandtbasics.com/concentricity-and-asme2018/"
+    ],
+    "reviewDate": "2026-12-01",
+    "indexApproved": false,
+    "standardTableApproved": false,
+    "scopeStatus": "limited-candidate; exact query and release approval still required"
+  },
+  {
+    "path": "/tools/npt-thread-calculator/",
+    "scope": "Ten basic nominal reference planes and supplied-dimension checks, no working gage tables",
+    "marker": "data-engineering-reference=\"npt-observed\"",
+    "sources": [
+      "https://vermontgage.com/support/detail/npt-taper-pipe-thread-inspection",
+      "https://amesweb.info/Screws/NPT-Thread-Chart.aspx"
+    ],
+    "reviewDate": "2026-12-01",
+    "indexApproved": false,
+    "standardTableApproved": false,
+    "scopeStatus": "limited-candidate; exact query and release approval still required"
+  },
+  {
+    "path": "/tools/iso-fits-calculator/",
+    "scope": "Continuous H/h grade estimates and supplied signed width/deviation arithmetic; no ISO rounded table",
+    "marker": "data-engineering-reference=\"hh-widths\"",
+    "sources": [
+      "https://www.noramark.com/resources/fit-tolerance-calculator/",
+      "https://machiningcharts.com/iso-286/"
+    ],
+    "reviewDate": "2026-12-01",
+    "indexApproved": false,
+    "standardTableApproved": false,
+    "scopeStatus": "limited-candidate; exact query and release approval still required"
+  }
+]

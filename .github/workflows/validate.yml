@@ -4,7 +4,7 @@ on:
   pull_request:
   workflow_dispatch:
   schedule:
-    - cron: '17 3 1 * *'
+    - cron: '17 3 8 * *'
 permissions:
   contents: read
 jobs:
@@ -19,9 +19,22 @@ jobs:
       - run: npm run build
       - run: node scripts/check-preview.mjs
       - run: node scripts/check-production.mjs
-      - run: npm install --no-save --package-lock=false playwright@1.56.1
-      - run: npx playwright install --with-deps chromium
+      - run: node scripts/check-budgets.mjs
+      - name: Install pinned browser test dependency and audit lock
+        run: |
+          npm install --save-dev --save-exact --ignore-scripts --package-lock=true playwright@1.65.1
+          cp package-lock.json artifacts/test-package-lock.json
+          npm ls --all --json > artifacts/test-dependencies.json
+          npm audit --audit-level=high
+      - run: npx playwright install --with-deps chromium firefox webkit
       - run: node scripts/browser-smoke.mjs
+      - run: node scripts/browser-compat.mjs
+      - name: Live endpoint and source review (report only on normal CI)
+        if: always() && (github.event_name == 'push' || github.event_name == 'pull_request')
+        run: node scripts/monthly-live-audit.mjs
+      - name: Monthly or manual live acceptance
+        if: always() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+        run: node scripts/monthly-live-audit.mjs --strict
       - uses: actions/upload-artifact@v4
         if: always()
         with:
