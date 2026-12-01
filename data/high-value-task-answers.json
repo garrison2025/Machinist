@@ -1,0 +1,208 @@
+[
+  {
+    "path": "/threads/6-32-unc/",
+    "scope": "nominal-dimensions",
+    "answer": "A #6-32 UNC thread has a nominal major diameter of 0.138 in (3.5052 mm) and 32 threads per inch. Nominal size is not a measured maximum or minimum.",
+    "aliases": [
+      "6-32 major dia",
+      "major diameter of 6-32",
+      "6-32 major diameter",
+      "6 32 major diameter",
+      "major diameter 6-32"
+    ]
+  },
+  {
+    "path": "/tools/clearance-fit-calculator/",
+    "scope": "manual-formula",
+    "answer": "A slip fit is a clearance fit selected for the application, not a single universal tolerance. Enter actual hole and shaft limits to compute minimum and maximum clearance.",
+    "aliases": [
+      "slip fit tolerance"
+    ]
+  },
+  {
+    "path": "/reference/concentricity/",
+    "scope": "reference-limited",
+    "answer": "Concentricity on legacy ASME drawings concerns derived median points relative to a datum axis; ASME Y14.5-2018 removed that control. Do not automatically substitute position or runout. Check the drawing edition.",
+    "aliases": [
+      "concentricity gdt"
+    ]
+  },
+  {
+    "path": "/fits/h6/",
+    "scope": "standard-limited",
+    "answer": "H6 is a hole tolerance position and h6 a shaft tolerance position. The grade width depends on nominal size; a shaft h has zero upper deviation, whereas a hole H has zero lower deviation.",
+    "aliases": [
+      "h6 tolerance"
+    ]
+  },
+  {
+    "path": "/threads/acme/",
+    "scope": "basic-plus-wire",
+    "answer": "A general-purpose ACME thread has a 29° included angle and a basic profile height of half the pitch. Use the 29° calculator and the separate ideal wire measurement below; do not use 60° wire equations.",
+    "aliases": [
+      "acme thread specifications",
+      "acme thread dimensions"
+    ]
+  },
+  {
+    "path": "/fits/h7/",
+    "scope": "standard-limited",
+    "answer": "H7 (hole) and h7 (shaft) have different signed deviations. Specify nominal diameter and the controlled tolerance grade before calculating fit limits.",
+    "aliases": [
+      "h7 hole tolerance",
+      "h7 tolerance",
+      "tolerance h7"
+    ]
+  },
+  {
+    "path": "/threads/10-32-unf/",
+    "scope": "nominal-dimensions",
+    "answer": "A #10-32 UNF thread has a nominal major diameter of 0.190 in (4.826 mm) and 32 TPI. #10-24 UNC is a different pitch; the designations cannot be interchanged.",
+    "aliases": [
+      "10 32 major diameter",
+      "10-32 thread size",
+      "10-32 unf"
+    ]
+  },
+  {
+    "path": "/tools/metal-removal-rate-calculator/",
+    "scope": "manual-formula",
+    "answer": "Material removal rate is volume removed per unit time. Milling uses axial depth × radial width × table feed; turning uses the annular cut area × axial feed; drilling uses hole area × axial feed for solid stock.",
+    "aliases": [
+      "metal removal rate",
+      "metal removal rate formula"
+    ]
+  },
+  {
+    "path": "/fits/h8/",
+    "scope": "standard-limited",
+    "answer": "H8 hole and h8 shaft limits depend on nominal diameter. Use the grade width with the correct sign, and calculate clearance from both mating limits.",
+    "aliases": [
+      "tolerance h8"
+    ]
+  },
+  {
+    "path": "/threads/8-32-unc/",
+    "scope": "nominal-dimensions",
+    "answer": "A #8-32 UNC thread has a nominal major diameter of 0.164 in (4.1656 mm) and 32 TPI. It is not interchangeable with #6-32.",
+    "aliases": [
+      "8 32 thread",
+      "8-32 unc",
+      "8 32 unc"
+    ]
+  },
+  {
+    "path": "/threads/4-40-unc/",
+    "scope": "nominal-dimensions",
+    "answer": "A #4-40 UNC thread has a nominal major diameter of 0.112 in (2.8448 mm) and 40 TPI. Separate basic geometry from class-specific manufacturing limits.",
+    "aliases": [
+      "4-40 thread size"
+    ]
+  },
+  {
+    "path": "/threads/bsp/",
+    "scope": "basic-geometry",
+    "answer": "BSP 1/4 uses 19 TPI; identify whether the thread is parallel (G) or tapered (R/Rc) before comparing diameters. The nominal pipe size is not the actual measured diameter.",
+    "aliases": [
+      "bsp 1/4 dimensions"
+    ]
+  },
+  {
+    "path": "/threads/1-4-bspt/",
+    "scope": "basic-geometry",
+    "answer": "A 1/4 BSPT designation uses 19 TPI and a tapered 55° thread profile. The basic gauge-plane diameter is different from the diameter at an arbitrary axial location.",
+    "aliases": [
+      "1 4 bspt thread size"
+    ]
+  },
+  {
+    "path": "/tools/drilling-calculator/",
+    "scope": "manual-formula",
+    "answer": "Drill spindle speed is 1000 × cutting speed / (π × drill diameter) in metric units. Axial feed rate is RPM × feed per revolution; cutting travel and approach allowance determine ideal cycle time.",
+    "aliases": [
+      "drill feed speed calculator",
+      "drill spindle speed calculator",
+      "drill feed and speed calculator",
+      "drill speed and feed calculator",
+      "drill feed rate calculator",
+      "drill feeds and speeds calculator"
+    ]
+  },
+  {
+    "path": "/tools/speeds-and-feeds-calculator/",
+    "scope": "manual-formula",
+    "answer": "Cutting speed and feed rate are different quantities. For milling, RPM follows surface speed and diameter; feed rate follows RPM, teeth and feed per tooth. Use the turning or drilling tool for feed per revolution.",
+    "aliases": [
+      "cutting speed feed",
+      "feeds and speeds",
+      "speed feed calculator",
+      "feeds and speeds calculator",
+      "cutting speeds and feeds calculator",
+      "speeds and feeds calculator"
+    ]
+  },
+  {
+    "path": "/tools/hardness-conversion-calculator/",
+    "scope": "standard-limited",
+    "answer": "HRC denotes the Rockwell C hardness scale. Conversions to Vickers or Brinell depend on material, test method and valid range; they are estimates, not interchangeable test results.",
+    "aliases": [
+      "hrc hardness"
+    ]
+  },
+  {
+    "path": "/threads/1-2-20-unf/",
+    "scope": "nominal-dimensions",
+    "answer": "A 1/2-20 UNF thread has a nominal major diameter of 0.500 in (12.7 mm) and 20 TPI. Confirm the class and internal or external feature separately.",
+    "aliases": [
+      "1/2-20 thread"
+    ]
+  },
+  {
+    "path": "/fits/",
+    "scope": "standard-limited",
+    "answer": "A press fit has interference between mating features; a hole and shaft tolerance chart is diameter-dependent. Evaluate minimum and maximum signed clearance using both specified limits, rather than treating one grade as universal.",
+    "aliases": [
+      "press fit tolerance chart",
+      "hole shaft tolerance chart",
+      "hole and shaft tolerance chart"
+    ]
+  },
+  {
+    "path": "/tools/inch-fraction-calculator/",
+    "scope": "manual-formula",
+    "answer": "Convert decimal inches to the nearest fraction using the selected denominator; for example, 0.3125 in is exactly 5/16 in. Distinguish exact conversion from rounded fractional increments.",
+    "aliases": [
+      "inches in fraction",
+      "inches to fractions",
+      "inches fractions",
+      "inches to fraction",
+      "inches decimal to fraction",
+      "inches in decimals to inches in fractions",
+      "decimal inches to inches"
+    ]
+  },
+  {
+    "path": "/threads/3-4-16-unf/",
+    "scope": "nominal-dimensions",
+    "answer": "A 3/4-16 UNF thread has a nominal major diameter of 0.750 in (19.05 mm) and 16 TPI. Verify the pitch and thread class before use.",
+    "aliases": [
+      "3 4 16 thread"
+    ]
+  },
+  {
+    "path": "/threads/unef/",
+    "scope": "reference-limited",
+    "answer": "UNEF is the Unified Extra Fine series. It is distinct from UNC and UNF. Pitch and diameter must both be identified; this page does not claim a complete UNEF size or class database.",
+    "aliases": [
+      "unef thread"
+    ]
+  },
+  {
+    "path": "/threads/buttress/",
+    "scope": "reference-limited",
+    "answer": "Buttress threads have an asymmetric profile for loading preferentially in one direction. Do not use symmetric 60° or 29° formulas for a buttress profile; check the specified standard and orientation.",
+    "aliases": [
+      "buttress threads"
+    ]
+  }
+]

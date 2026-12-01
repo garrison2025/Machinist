@@ -31,6 +31,19 @@ export function metricManualLimits(d,p,feature,majorLow,majorHigh,pitchLow,pitch
  return {crest,pitch,basicCrest,basicPitch};
 }
 
+/** Ideal external general-purpose ACME three-wire geometry. Single-start, near-best calibrated wires,
+ * conservative low-lead scope; no helix/elastic correction or class acceptance. */
+export function acmeWire(tpi,wire,value,direction){
+ if(![tpi,wire,value].every(x=>typeof x==='number'&&Number.isFinite(x)&&x>0)||!['pitch-to-measurement','measurement-to-pitch'].includes(direction))throw Error('Enter positive TPI, wire and diameter, and a direction');
+ const p=1/tpi,a=14.5*Math.PI/180,best=p/(2*Math.cos(a));
+ if(!Number.isFinite(best)||Math.abs(wire-best)>best*.01)throw Error('This limited model accepts calibrated wires within 1% of ideal best-wire size');
+ const delta=wire*(1+1/Math.sin(a))-p/(2*Math.tan(a));
+ const e=direction==='pitch-to-measurement'?value:value-delta,m=direction==='pitch-to-measurement'?value+delta:value;
+ const angle=Math.atan(p/(Math.PI*e))*180/Math.PI;
+ if(![e,m,angle].every(Number.isFinite)||e<=p/2||m<=0||angle>3)throw Error('Outside conservative single-start, low-lead-angle model (maximum 3 degrees)');
+ return {pitch:p,bestWire:best,pitchDiameter:e,measurement:m,leadAngle:angle};
+}
+
  // Selected individually cross-checked factual limits, not a comprehensive standards table.
  // Bossard 2025 p97 and ELESA+GANTER technical data / Fabdigit, normal engagement.
  export const metricCheckpoints=[
