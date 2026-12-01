@@ -27,3 +27,11 @@ if(form){const svgNS='http://www.w3.org/2000/svg',id=Number(form.dataset.tool),o
  svg.append(mk('path',{d:'M25 100 H295 M160 15 V185',stroke:'#b2c1cf','stroke-width':'.65','stroke-dasharray':'2 4',fill:'none'}));graphic.append(svg);
  }form.addEventListener('input',draw);form.addEventListener('submit',draw);form.addEventListener('reset',()=>queueMicrotask(draw));draw();
 }
+
+if(form){let current=[],saved=null;
+ const bar=document.createElement('div');bar.className='actions';const save=document.createElement('button');save.type='button';save.textContent='Pin comparison';const clear=document.createElement('button');clear.type='button';clear.textContent='Clear comparison';clear.hidden=true;bar.append(save,clear);const compare=document.createElement('div');compare.className='comparison';const out=document.querySelector('#results');out.after(bar,compare);
+ const s=specs.find(s=>s.id===Number(form.dataset.tool));
+ function refresh(){try{current=run(s,Object.fromEntries(new FormData(form)));save.disabled=false}catch{current=[];save.disabled=true}compare.replaceChildren();if(!saved)return;const heading=document.createElement('h3');heading.textContent='Pinned vs current';compare.append(heading);for(let i=0;i<saved.length;i++){const old=saved[i],next=current[i],row=document.createElement('div');row.className='result';const a=document.createElement('span'),b=document.createElement('strong');a.textContent=old.label;b.textContent=fmt(old.value)+' '+old.unit+' → '+(next?fmt(next.value)+' '+next.unit:'—');row.append(a,b);compare.append(row)}}
+ save.addEventListener('click',()=>{if(current.length){saved=current.map(x=>({...x}));clear.hidden=false;refresh()}});
+ clear.addEventListener('click',()=>{saved=null;clear.hidden=true;refresh()});form.addEventListener('input',refresh);form.addEventListener('submit',refresh);form.addEventListener('reset',()=>queueMicrotask(refresh));refresh();
+}

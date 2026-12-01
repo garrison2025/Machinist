@@ -5,3 +5,5 @@ Build: Node 22, `npm test`, `npm run build`. Cloudflare Pages: production branch
 Second increment: 21 cross-referenced nominal UNC/UNF size previews, basic calculated geometry, labeled source/rights limitations and four H/h grade explanation pages. No approved standard-limit dataset. All remain noindex and ad-free.
 
 Third increment: 11 enhanced formula modes inside the existing 32 tools, including ideal three-wire, H/h user-supplied widths, chip thinning, ball geometry, power/torque, reverse circle, manual taper, and conversion. Graphics for bolt circle, tolerance-zone and fit limits. These are not full standard lookup modes or production/competitor acceptance.
+
+Fourth increment: all 22 high-value candidate routes now generated as noindex previews, including five source-linked thread series references and in-tab result comparison. Candidate page presence does not imply approved dimensional tables, SEO intent review, or production release.

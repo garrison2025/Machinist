@@ -1,0 +1,151 @@
+[
+  {
+    "path": "/threads/acme/",
+    "intro": "Acme power-screw threads use a 29-degree included flank angle. The general-purpose and centralizing forms are different designations; the same nominal pitch does not establish interchangeable limits.",
+    "facts": [
+      [
+        "Profile",
+        "Symmetric trapezoidal form; 29° included angle"
+      ],
+      [
+        "Lead",
+        "Pitch multiplied by the number of starts"
+      ],
+      [
+        "Dimensions",
+        "Major, pitch and minor diameters; class and engagement length must be specified"
+      ]
+    ],
+    "notes": "ASME B1.5 and Stub Acme B1.8 are distinct. The 60° basic UN calculator must not be used for Acme limits or wire measurements. The standard tables remain unapproved.",
+    "sources": [
+      [
+        "ASME B1.5 public scope",
+        "https://www.asme.org/codes-standards/find-codes-standards/b1-5-acme-screw-threads/1997/pdf"
+      ]
+    ]
+  },
+  {
+    "path": "/threads/bsp/",
+    "intro": "British pipe threads include parallel and tapered families. Identify the designated standard, internal or external form, nominal pipe size, and pitch before selecting dimensions.",
+    "facts": [
+      [
+        "BSPP / G",
+        "Parallel thread family; a separate sealing arrangement is required where sealing is needed"
+      ],
+      [
+        "BSPT / R",
+        "Tapered external ISO 7-1 thread; mating internal forms depend on designation"
+      ],
+      [
+        "Identification",
+        "Nominal pipe size does not equal measured outside diameter"
+      ]
+    ],
+    "notes": "Do not infer interchangeability from a similar diameter or TPI. NPT and BSP use different thread forms and may have different pitches.",
+    "sources": [
+      [
+        "ISO 228-1 scope",
+        "https://www.iso.org/standard/33777.html"
+      ],
+      [
+        "ISO 7-1 scope",
+        "https://www.iso.org/standard/20819.html"
+      ]
+    ]
+  },
+  {
+    "path": "/threads/1-4-bspt/",
+    "intro": "R 1/4 BSPT identifies a nominal one-quarter-inch tapered external pipe thread. The pipe designation is not the measured diameter; the diameter changes along the axis.",
+    "facts": [
+      [
+        "Designation",
+        "R 1/4 (external tapered)"
+      ],
+      [
+        "Thread count",
+        "19 TPI"
+      ],
+      [
+        "Calculated pitch",
+        "1.336842 mm"
+      ],
+      [
+        "Contrast",
+        "1/4 NPT uses 18 TPI; do not treat them as interchangeable"
+      ]
+    ],
+    "notes": "The pitch is independently corroborated by fitting identification references. Gauge-plane diameter, engagement limits and standard-specific acceptance values remain blocked. Use a verified reference plane rather than treating any measured OD as the basic diameter.",
+    "sources": [
+      [
+        "ISO 7-1 scope",
+        "https://www.iso.org/standard/20819.html"
+      ],
+      [
+        "BSP Sales identification",
+        "https://www.bspsales.co.uk/tools-thread.asp"
+      ],
+      [
+        "Volz identification",
+        "https://www.volzusa.com/thread-identification/"
+      ]
+    ]
+  },
+  {
+    "path": "/threads/unef/",
+    "intro": "UNEF is the unified extra-fine series. More threads per inch means a smaller axial pitch. It is not a synonym for UNF and a diameter alone cannot identify the series.",
+    "facts": [
+      [
+        "UNC",
+        "Coarse unified series"
+      ],
+      [
+        "UNF",
+        "Fine unified series"
+      ],
+      [
+        "UNEF",
+        "Extra-fine unified series"
+      ],
+      [
+        "Pitch conversion",
+        "Pitch in inches = 1 ÷ TPI"
+      ]
+    ],
+    "notes": "A valid diameter/pitch combination and class must be checked against the applicable ASME B1.1 edition. The series-specific UNEF table is not approved; the generic 60° calculator accepts user-entered basic geometry.",
+    "sources": [
+      [
+        "ASME B1.1 scope",
+        "https://www.asme.org/codes-standards/find-codes-standards/b1-1-unified-inch-screw-threads-un-unr-thread-form"
+      ],
+      [
+        "ANSI overview",
+        "https://blog.ansi.org/ansi/asme-b1-1-2024-unified-inch-screw-threads/"
+      ]
+    ]
+  },
+  {
+    "path": "/threads/buttress/",
+    "intro": "Buttress thread geometry is asymmetric and is designed around a preferred axial loading direction. The two flank angles must not be substituted into a symmetrical 60° formula.",
+    "facts": [
+      [
+        "ASME B1.9 form",
+        "7° / 45° flank form"
+      ],
+      [
+        "Basic engagement height",
+        "0.6 × pitch for the specified B1.9 form"
+      ],
+      [
+        "Designation",
+        "Verify the particular standard and load direction; other buttress forms exist"
+      ]
+    ],
+    "notes": "No preferred sizes, allowance or tolerance tables are reproduced. The scope above is not a calculation of fit, load capacity or certification.",
+    "sources": [
+      [
+        "ASME B1.9 public scope",
+        "https://www.asme.org/codes-standards/find-codes-standards/b1-9-buttress-inch-screw-threads-7-45-form-0-6-pitch-basic-height-thread-engagement/1973/print-book"
+      ]
+    ]
+  }
+]
