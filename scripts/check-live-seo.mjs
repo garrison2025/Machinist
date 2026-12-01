@@ -7,5 +7,15 @@ for(const agent of bots){const results=await Promise.all(['/robots.txt',...paths
 const [sitemap,llms,build,alias]=await Promise.all([get('/sitemap.xml',bots[0]),get('/llms.txt',bots[0]),get('/build-id.json',bots[0]),production?get('/',bots[0],'https://machinist-5m3.pages.dev'):Promise.resolve(null)]);
 let sha=null;try{sha=JSON.parse(build.body).commit}catch{}
 if(production){if(!sitemapMatches({...sitemap,finalUrl:sitemap.url},origin,[...approved]))issues.push('Production sitemap mismatch');if(llms.status!==200)issues.push('Production llms directory unavailable');if(alias?.url?.startsWith('https://machinist-5m3.pages.dev/')&&!/\bnoindex\b/i.test(alias.header||'')&&!/<meta name="robots" content="[^"]*noindex/.test(alias.body||''))issues.push('pages.dev alias remains indexable');}else{if(sitemap.status===200)issues.push('Unexpected preview sitemap');if(llms.status===200)issues.push('Unexpected preview llms directory');}
-const report={origin,profile:production?'production':'preview',currentCommit:sha,expectedCommit:process.env.GITHUB_SHA||null,versionMatches:!!sha&&sha===process.env.GITHUB_SHA,requestCount:rows.length,rows,issues,notes:['User-agent response simulation only; does not verify crawler IP allowlists or actual indexing.','robots check targets this site’s simple generated allow policy, not arbitrary robots syntax.','No search rank or AI citation claim. Preview stays noindex.']};
+const searchContent=JSON.parse(fs.readFileSync('data/search-content.json','utf8'));
+const guideRows=await Promise.all(searchContent.map(async item=>{
+ const r=await get(item.path,bots[0]),html=r.body??'',meta=metadata(html);
+ const guideOk=html.includes('data-search-guide');
+ const descriptionOk=!item.description||meta.description===item.description;
+ const canonicalOk=!approved.has(item.path)||html.includes('rel="canonical" href="'+origin+item.path+'"');
+ const ok=r.status===200&&guideOk&&descriptionOk&&canonicalOk;
+ if(!ok)issues.push(item.path+' search content response mismatch');
+ return {path:item.path,status:r.status??null,guideOk,descriptionOk,canonicalOk,ok};
+}));
+const report={origin,profile:production?'production':'preview',currentCommit:sha,expectedCommit:process.env.GITHUB_SHA||null,versionMatches:!!sha&&sha===process.env.GITHUB_SHA,requestCount:rows.length,rows,guideRows,issues,notes:['User-agent response simulation only; does not verify crawler IP allowlists or actual indexing.','robots check targets this site’s simple generated allow policy, not arbitrary robots syntax.','No search rank or AI citation claim. Preview stays noindex.']};
 fs.mkdirSync('artifacts',{recursive:true});fs.writeFileSync('artifacts/live-seo-geo.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report,null,2));if(strict&&(issues.length||!report.versionMatches))process.exitCode=1;

@@ -30,3 +30,12 @@ assert.equal(status.softSteelReferencePoints,0);const rights=JSON.parse(fs.readF
 const taskAnswers=JSON.parse(fs.readFileSync('data/high-value-task-answers.json'));for(const r of taskAnswers){const html=fs.readFileSync('dist'+r.path+'index.html','utf8');assert.ok(html.includes('data-task-answer'));assert.ok(html.includes('Quick reference'));}assert.ok(fs.readFileSync('dist/threads/acme/index.html','utf8').includes('data-engineering-reference="acme-wire"'));console.log('52 mapped priority phrases and 22 direct task answers; independent ACME geometry mode present');
 
 const geo=JSON.parse(fs.readFileSync('dist/seo-geo-audit.json'));assert.equal(geo.length,114);assert.equal(geo.filter(x=>x.hasBreadcrumb).length,113);assert.equal(geo.filter(x=>x.hasDirectAnswer).length,22);assert.equal(geo.filter(x=>x.hasWorkedExample).length,32);assert.ok(geo.every(x=>x.hasSocial&&x.robots==='noindex,nofollow'&&!x.canonical&&!x.hasSchema));assert.ok(!fs.existsSync('dist/llms.txt'));for(const bot of ['Googlebot','bingbot','OAI-SearchBot','Claude-SearchBot','PerplexityBot'])assert.ok(fs.readFileSync('dist/robots.txt','utf8').includes('User-agent: '+bot+'\nAllow: /'));for(const r of taskAnswers){const html=fs.readFileSync('dist'+r.path+'index.html','utf8');assert.ok(html.indexOf('data-task-answer')-html.indexOf('</h1>')<100);}console.log('SEO/GEO: 114 social metadata, 113 breadcrumb trails, 22 near-heading answers, 32 static worked examples; preview index gates intact');
+
+const searchContent=JSON.parse(fs.readFileSync('data/search-content.json','utf8'));
+for(const {path:url,heading,links} of searchContent){
+ const html=fs.readFileSync('dist'+url+'index.html','utf8');
+ const guide=html.match(/<section class="panel" data-search-guide>(.*?)<\/section>/s)?.[1];
+ assert.ok(guide?.includes(heading),url+' missing visible search guidance');
+ for(const [path] of links)assert.ok(guide?.includes('href="'+path+'"'),url+' missing '+path);
+}
+console.log(searchContent.length+' task pages include static guidance and crawlable links.');
