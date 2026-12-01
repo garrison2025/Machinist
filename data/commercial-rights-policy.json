@@ -87,6 +87,12 @@
       "status": "publish",
       "publicScope": "Three nominal diameter/pitch combinations and two source-specific drill references; no reproduction of a full chart or protected presentation.",
       "basis": "Individually corroborated numeric facts with explicit sources and process limitations; no implied general manufacturing approval."
+    },
+    {
+      "category": "Published Vickers–Rockwell research correlation",
+      "status": "publish",
+      "publicScope": "Independent implementation of 2018 Materials equation 4 with site-limited 35–50 HRC research comparison; no conversion table.",
+      "basis": "Mathematical relationship, attribution to Zuback and DebRoy and linked research; not a standard table or material-specific acceptance claim."
     }
   ],
   "excludedMarkers": [

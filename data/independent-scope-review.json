@@ -102,5 +102,70 @@
     "indexApproved": false,
     "standardTableApproved": false,
     "scopeStatus": "limited-candidate; exact query and release approval still required"
+  },
+  {
+    "path": "/threads/bsp/",
+    "scope": "Basic nominal BSP identity and calculated 55-degree geometry; G/R 1/4 example, no sealing or acceptance",
+    "marker": "data-bsp-quarter-review",
+    "sources": [
+      "https://www.svnanometrology.com/thread-gauges/bsp/",
+      "https://www.britishmetrics.com/images/pdf/technical/bspp_bspt_4.htm"
+    ],
+    "reviewDate": "2026-12-01",
+    "indexApproved": false,
+    "standardTableApproved": false,
+    "scopeStatus": "limited-candidate; explicit final index approval required"
+  },
+  {
+    "path": "/threads/1-4-bspt/",
+    "scope": "R 1/4 nominal taper identity, 19 TPI and basic gauge-plane dimensions only",
+    "marker": "data-bsp-quarter-review",
+    "sources": [
+      "https://micro-components.com/resources/threads/tapered-whitworth-pipe-thread/",
+      "https://www.svnanometrology.com/thread-gauges/bsp/"
+    ],
+    "reviewDate": "2026-12-01",
+    "indexApproved": false,
+    "standardTableApproved": false,
+    "scopeStatus": "limited-candidate; explicit final index approval required"
+  },
+  {
+    "path": "/threads/unef/",
+    "scope": "UNEF identification and three individual nominal examples, basic 60-degree geometry only",
+    "marker": "data-unef-reviewed",
+    "sources": [
+      "https://www.trfastenings.com/knowledge-base/thread-geometries/unified-extra-fine-unef",
+      "https://lcamic.com/technical-resources/thread-standards/unified-thread-standard"
+    ],
+    "reviewDate": "2026-12-01",
+    "indexApproved": false,
+    "standardTableApproved": false,
+    "scopeStatus": "limited-candidate; explicit final index approval required"
+  },
+  {
+    "path": "/threads/buttress/",
+    "scope": "ASME B1.9 7/45 profile and independently computed basic engagement height, no fit/load ratings",
+    "marker": "data-buttress-reviewed",
+    "sources": [
+      "https://www.asme.org/codes-standards/find-codes-standards/b1-9-buttress-inch-screw-threads-7-45-form-0-6-pitch-basic-height-thread-engagement"
+    ],
+    "reviewDate": "2026-12-01",
+    "indexApproved": false,
+    "standardTableApproved": false,
+    "scopeStatus": "limited-candidate; explicit final index approval required"
+  },
+  {
+    "path": "/tools/hardness-conversion-calculator/",
+    "scope": "HRC meaning, explicitly restricted research correlations and supplied calibration interpolation; no modern standard conversion table",
+    "marker": "data-engineering-reference=\"research-vickers\"",
+    "sources": [
+      "https://www.mdpi.com/1996-1944/11/11/2070",
+      "https://link.springer.com/article/10.1007/s40192-018-0107-x",
+      "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication960-5.pdf"
+    ],
+    "reviewDate": "2026-12-01",
+    "indexApproved": false,
+    "standardTableApproved": false,
+    "scopeStatus": "limited-candidate; explicit final index approval required"
   }
 ]
