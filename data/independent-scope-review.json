@@ -167,5 +167,21 @@
     "indexApproved": false,
     "standardTableApproved": false,
     "scopeStatus": "limited-candidate; explicit final index approval required"
+  },
+  {
+    "path": "/fits/",
+    "scope": "Three isolated 25 mm worked fit examples, exact user-entered three-pair comparison, H/h and H/f/g formula estimates; no comprehensive automatic ISO chart, no material or assembly recommendation",
+    "marker": "data-fit-comparison-examples",
+    "sources": [
+      "https://inspireworkss.com/resources/design-fundamentals/tolerances-fits-gdt-basics/",
+      "https://netstratejikmetal.com/en/tolerance-calculator/h7-k6",
+      "https://netstratejikmetal.com/en/tolerance-calculator/h7-p6",
+      "https://www.sizemarker.com/tools/iso-286-tolerance-chart",
+      "https://www.noramark.com/resources/fit-tolerance-calculator/"
+    ],
+    "reviewDate": "2026-12-01",
+    "indexApproved": false,
+    "standardTableApproved": false,
+    "scopeStatus": "limited-candidate; explicit release approval required; exact standard chart query remains limited"
   }
 ]

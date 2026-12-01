@@ -145,6 +145,13 @@ export function clearanceGradeEstimate(d,holeGrade,shaftLetter,shaftGrade){
  if(d+ei/1000<=0)throw Error('Invalid shaft size');
  return {band:h.band,mean:h.mean,hole:[d,d+h.width/1000],shaft:[d+ei/1000,d+es/1000],holeDeviations:[0,h.width],shaftDeviations:[ei,es],clearance:[-es,h.width-ei]};
 }
+/** Hole and shaft dimensional interval comparison, all deviations in micrometres.
+ * Exact arithmetic on user-supplied bounds, independent of any tolerance standard lookup. */
+export function fitFromDeviations(d,hl,hu,sl,su){
+ if(![d,hl,hu,sl,su].every(v=>typeof v==='number'&&Number.isFinite(v))||d<=0||d>1e6||hl>hu||sl>su||d+hl/1000<=0||d+sl/1000<=0||![d+hu/1000,d+su/1000,hl-su,hu-sl].every(Number.isFinite))throw Error('Enter positive nominal size, ordered deviations, and positive finite dimensional limits');
+ const min=hl-su,max=hu-sl;
+ return {hole:[d+hl/1000,d+hu/1000],shaft:[d+sl/1000,d+su/1000],clearance:[min,max],type:min===0&&max===0?'Line-to-line':min>=0?(min===0?'Clearance (zero possible)':'Clearance'):max<=0?(max===0?'Interference (zero possible)':'Interference'):'Transition',interference:max<=0?[-max,-min]:null};
+}
 /** Independent display of decimal length and nearest inch fraction. No precision assumption. */
 export function decimalLengthReference(value,unit,denom){
  if(typeof value!=='number'||!Number.isFinite(value)||value<0||value>1e6||!['in','mm','ft'].includes(unit)||![2,4,8,16,32,64,128].includes(denom))throw Error('Enter a nonnegative length up to 1000000 and a supported fraction resolution');

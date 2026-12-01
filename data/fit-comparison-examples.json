@@ -1,0 +1,38 @@
+{
+  "nominal": 25,
+  "hole": [
+    0,
+    21
+  ],
+  "pairs": [
+    {
+      "label": "H7/g6",
+      "shaft": [
+        -20,
+        -7
+      ]
+    },
+    {
+      "label": "H7/k6",
+      "shaft": [
+        2,
+        15
+      ]
+    },
+    {
+      "label": "H7/p6",
+      "shaft": [
+        22,
+        35
+      ]
+    }
+  ],
+  "sources": [
+    "https://inspireworkss.com/resources/design-fundamentals/tolerances-fits-gdt-basics/",
+    "https://netstratejikmetal.com/en/tolerance-calculator/h7-k6",
+    "https://netstratejikmetal.com/en/tolerance-calculator/h7-p6",
+    "https://www.sizemarker.com/tools/iso-286-tolerance-chart",
+    "https://www.noramark.com/resources/fit-tolerance-calculator/"
+  ],
+  "scope": "Three isolated factual examples at 25 mm, independently computed fit results. Not a complete table or permission for wholesale republication. Do not reuse the sample deviations for another size without verification."
+}
