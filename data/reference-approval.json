@@ -229,6 +229,16 @@
       "title": "Additional common shaft classes",
       "url": "https://calibr.pro/tables/iso-tolerance-chart/",
       "status": "f7, js6, m6, n6 reference deviations cross-checked with normtorial; js6 symmetric width arithmetic. Full standard rights approval remains pending."
+    },
+    {
+      "title": "ISO 965-2:2024 limited numerical comparison",
+      "url": "https://www.iso.org/standard/87890.html",
+      "status": "Scope confirmed. Selected coarse 6H/6g checkpoints from Fabdigit and Sontis agree, while RoyMech calculated M10 values differ; no standard tables imported, no class limits approved. User-supplied deviations only."
+    },
+    {
+      "title": "NPT L1 part inspection reference",
+      "url": "https://vermontgage.com/support/detail/npt-taper-pipe-thread-inspection",
+      "status": "Independent ideal taper displacement added; ±1 turn discussion applies to part L1 inspection, not manufacturing or calibration of gages. Full gage tolerances not approved."
     }
   ]
 }
