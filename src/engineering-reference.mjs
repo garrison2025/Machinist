@@ -145,6 +145,14 @@ export function clearanceGradeEstimate(d,holeGrade,shaftLetter,shaftGrade){
  if(d+ei/1000<=0)throw Error('Invalid shaft size');
  return {band:h.band,mean:h.mean,hole:[d,d+h.width/1000],shaft:[d+ei/1000,d+es/1000],holeDeviations:[0,h.width],shaftDeviations:[ei,es],clearance:[-es,h.width-ei]};
 }
+/** Independent display of decimal length and nearest inch fraction. No precision assumption. */
+export function decimalLengthReference(value,unit,denom){
+ if(typeof value!=='number'||!Number.isFinite(value)||value<0||value>1e6||!['in','mm','ft'].includes(unit)||![2,4,8,16,32,64,128].includes(denom))throw Error('Enter a nonnegative length up to 1000000 and a supported fraction resolution');
+ const inches=value*(unit==='ft'?12:unit==='mm'?1/25.4:1),n=Math.round(inches*denom),whole=Math.floor(n/denom),rem=n%denom;
+ let a=rem,b=denom;while(a&&a%2===0&&b%2===0){a/=2;b/=2}
+ const fraction=rem?(whole?whole+' ':'')+a+'/'+b:String(whole);
+ return {inches,mm:inches*25.4,fraction,rounded:n/denom,error:n/denom-inches};
+}
  // Selected individually cross-checked factual limits, not a comprehensive standards table.
  // Bossard 2025 p97 and ELESA+GANTER technical data / Fabdigit, normal engagement.
  export const metricCheckpoints=[
