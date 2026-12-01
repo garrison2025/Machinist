@@ -17,3 +17,5 @@ V3.1: global quick search, per-form metric/imperial input adapter preserving nat
 V3.2: linked nominal thread presets from existing 21 reference pages, native-unit batch calculation for 28 tools, CSV export, compact field grids, advanced-mode shortcuts, and added schematic geometry views. No additional standard tables or release approval.
 
 V3.3: searchable/sortable 21-size nominal thread table, inch/mm display and comparison up to three sizes, linked calculation presets, saved and recent tool identifiers stored locally (no engineering inputs/results), compact homepage and reference summaries. All preview and data gates remain in effect.
+
+V3.4: 13 metric basic geometry previews and 10 NPT nominal identification previews plus two directory routes from existing V2.2 registry. Metric calculator presets use explicit native diameter/pitch. Public reference links are research evidence; full standard tables, series membership, independent source review, engineering acceptance and rights approval remain pending. All new pages noindex, no ads. No NPT gauge dimensions or hardness/ISO standard table claims.

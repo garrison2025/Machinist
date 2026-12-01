@@ -7,3 +7,6 @@ for(const s of JSON.parse(fs.readFileSync('data/basic-unified-threads.json'))){c
 assert.equal(status.advancedModes,11);console.log('Advanced mode registry checked');
 
 const briefs=JSON.parse(fs.readFileSync('data/high-value-pages.json'));for(const b of briefs){const h=fs.readFileSync('dist'+b.path+'index.html','utf8');assert.ok(h.includes('noindex,nofollow'));assert.ok(h.includes('<h1>'));}assert.equal(status.highValuePreviewPages,22);console.log('All 22 high-value preview routes checked; index still disabled');
+
+import {metricPresets,pipePresets} from '../src/reference-data.mjs';
+for(const s of [...metricPresets,...pipePresets]){const h=fs.readFileSync('dist'+s.path+'index.html','utf8');assert.ok(h.includes('noindex,nofollow'));assert.equal(s.productionApproved,false);assert.ok(h.includes('Reference sources'))}assert.equal(status.metricReferencePages,13);assert.equal(status.nptIdentificationPages,10);console.log('23 additional nominal reference pages checked');
