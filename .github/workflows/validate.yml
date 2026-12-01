@@ -4,7 +4,7 @@ on:
   pull_request:
   workflow_dispatch:
   schedule:
-    - cron: '17 3 1 * *'
+    - cron: '17 3 8 * *'
 permissions:
   contents: read
 jobs:
@@ -19,9 +19,18 @@ jobs:
       - run: npm run build
       - run: node scripts/check-preview.mjs
       - run: node scripts/check-production.mjs
-      - run: npm install --no-save --package-lock=false playwright@1.56.1
+      - run: node scripts/check-budgets.mjs
+      - run: npm install --no-save --package-lock=false playwright@1.65.1
+      - name: Audit installed test dependencies
+        run: |
+          npm ls --all --json > artifacts/test-dependencies.json
+          npm install --package-lock-only --ignore-scripts --no-save playwright@1.65.1
+          npm audit --audit-level=high
       - run: npx playwright install --with-deps chromium
       - run: node scripts/browser-smoke.mjs
+      - name: Live endpoint and source review (report only on normal CI)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: node scripts/monthly-live-audit.mjs --strict
       - uses: actions/upload-artifact@v4
         if: always()
         with:

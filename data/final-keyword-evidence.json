@@ -14,7 +14,9 @@
       "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": null
     },
     {
       "keyword": "major diameter of 6-32",
@@ -28,7 +30,9 @@
       "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": null
     },
     {
       "keyword": "6-32 major diameter",
@@ -42,7 +46,9 @@
       "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": null
     },
     {
       "keyword": "6 32 major diameter",
@@ -56,7 +62,9 @@
       "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": null
     },
     {
       "keyword": "major diameter 6-32",
@@ -70,7 +78,9 @@
       "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": null
     },
     {
       "keyword": "slip fit tolerance",
@@ -84,7 +94,9 @@
       "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": null
     },
     {
       "keyword": "concentricity gdt",
@@ -98,7 +110,9 @@
       "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
+      "currentScope": "Original edition-aware explanation, no GD&T acceptance or copied diagram"
     },
     {
       "keyword": "h6 tolerance",
@@ -112,7 +126,9 @@
       "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
+      "currentScope": "H6/h6 nominal-band continuous width estimate and exact supplied-width arithmetic"
     },
     {
       "keyword": "acme thread specifications",
@@ -126,7 +142,9 @@
       "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
+      "currentScope": "Ideal general-purpose 29-degree basic geometry and low-lead near-best-wire estimate; no class table"
     },
     {
       "keyword": "acme thread dimensions",
@@ -140,7 +158,9 @@
       "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
+      "currentScope": "Ideal general-purpose 29-degree basic geometry and low-lead near-best-wire estimate; no class table"
     },
     {
       "keyword": "h7 hole tolerance",
@@ -154,7 +174,9 @@
       "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
+      "currentScope": "H7/h7 nominal-band continuous width estimate and exact supplied-width arithmetic"
     },
     {
       "keyword": "h7 tolerance",
@@ -168,7 +190,9 @@
       "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
+      "currentScope": "H7/h7 nominal-band continuous width estimate and exact supplied-width arithmetic"
     },
     {
       "keyword": "tolerance h7",
@@ -182,7 +206,9 @@
       "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
+      "currentScope": "H7/h7 nominal-band continuous width estimate and exact supplied-width arithmetic"
     },
     {
       "keyword": "10 32 major diameter",
@@ -196,7 +222,9 @@
       "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": null
     },
     {
       "keyword": "10-32 thread size",
@@ -210,7 +238,9 @@
       "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": null
     },
     {
       "keyword": "10-32 unf",
@@ -224,7 +254,9 @@
       "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": null
     },
     {
       "keyword": "metal removal rate",
@@ -238,7 +270,9 @@
       "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": null
     },
     {
       "keyword": "metal removal rate formula",
@@ -252,7 +286,9 @@
       "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": null
     },
     {
       "keyword": "tolerance h8",
@@ -266,7 +302,9 @@
       "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
+      "currentScope": "H8/h8 nominal-band continuous width estimate and exact supplied-width arithmetic"
     },
     {
       "keyword": "20x1 5",
@@ -277,7 +315,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": null,
+      "currentScope": null
     },
     {
       "keyword": ".5/2.75",
@@ -288,7 +328,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": null,
+      "currentScope": null
     },
     {
       "keyword": "stellite",
@@ -299,7 +341,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": null,
+      "currentScope": null
     },
     {
       "keyword": "haynes 188",
@@ -310,7 +354,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": null,
+      "currentScope": null
     },
     {
       "keyword": "stellite 6",
@@ -321,7 +367,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": null,
+      "currentScope": null
     },
     {
       "keyword": "g00",
@@ -332,7 +380,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": null,
+      "currentScope": null
     },
     {
       "keyword": "8 32 thread",
@@ -343,7 +393,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": null
     },
     {
       "keyword": "8-32 unc",
@@ -354,7 +406,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": null
     },
     {
       "keyword": "8 32 unc",
@@ -365,7 +419,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": null
     },
     {
       "keyword": "4-40 thread size",
@@ -376,7 +432,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": null
     },
     {
       "keyword": "bsp 1/4 dimensions",
@@ -387,7 +445,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
+      "currentScope": null
     },
     {
       "keyword": "1 4 bspt thread size",
@@ -398,7 +458,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
+      "currentScope": null
     },
     {
       "keyword": "drill feed speed calculator",
@@ -409,7 +471,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": null
     },
     {
       "keyword": "drill spindle speed calculator",
@@ -420,7 +484,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": null
     },
     {
       "keyword": "drill feed and speed calculator",
@@ -431,7 +497,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": null
     },
     {
       "keyword": "drill speed and feed calculator",
@@ -442,7 +510,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": null
     },
     {
       "keyword": "drill feed rate calculator",
@@ -453,7 +523,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": null
     },
     {
       "keyword": "drill feeds and speeds calculator",
@@ -464,7 +536,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": null
     },
     {
       "keyword": "cutting speed feed",
@@ -475,7 +549,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": null
     },
     {
       "keyword": "feeds and speeds",
@@ -486,7 +562,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": null
     },
     {
       "keyword": "speed feed calculator",
@@ -497,7 +575,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": null
     },
     {
       "keyword": "feeds and speeds calculator",
@@ -508,7 +588,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": null
     },
     {
       "keyword": "cutting speeds and feeds calculator",
@@ -519,7 +601,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": null
     },
     {
       "keyword": "speeds and feeds calculator",
@@ -530,7 +614,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": null
     },
     {
       "keyword": "hrc hardness",
@@ -541,7 +627,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
+      "currentScope": "User-supplied calibration interpolation only; prior public reference points excluded."
     },
     {
       "keyword": "1/2-20 thread",
@@ -552,7 +640,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": null
     },
     {
       "keyword": "press fit tolerance chart",
@@ -563,7 +653,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
+      "currentScope": "Independent H/h formula and supplied widths; no press-fit grade chart or table."
     },
     {
       "keyword": "hole shaft tolerance chart",
@@ -574,7 +666,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
+      "currentScope": "Independent H/h formula and supplied widths; no press-fit grade chart or table."
     },
     {
       "keyword": "hole and shaft tolerance chart",
@@ -585,7 +679,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
+      "currentScope": "Independent H/h formula and supplied widths; no press-fit grade chart or table."
     },
     {
       "keyword": "inches in fraction",
@@ -596,7 +692,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": null
     },
     {
       "keyword": "inches to fractions",
@@ -607,7 +705,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": null
     },
     {
       "keyword": "inches fractions",
@@ -618,7 +718,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": null
     },
     {
       "keyword": "inches to fraction",
@@ -629,7 +731,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": null
     },
     {
       "keyword": "inches decimal to fraction",
@@ -640,7 +744,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": null
     },
     {
       "keyword": "inches in decimals to inches in fractions",
@@ -651,7 +757,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": null
     },
     {
       "keyword": "decimal inches to inches",
@@ -662,7 +770,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": null
     },
     {
       "keyword": "3 4 16 thread",
@@ -673,7 +783,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": null
     },
     {
       "keyword": "unef thread",
@@ -684,7 +796,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
+      "currentScope": null
     },
     {
       "keyword": "buttress threads",
@@ -695,7 +809,9 @@
       "evidenceScope": "prior plan mapping only",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
-      "indexApproved": false
+      "indexApproved": false,
+      "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
+      "currentScope": null
     }
   ]
 }

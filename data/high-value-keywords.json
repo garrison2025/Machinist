@@ -12,7 +12,9 @@
       "decision": "MAP",
       "scope": "nominal-dimensions",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "major diameter of 6-32",
@@ -24,7 +26,9 @@
       "decision": "MAP",
       "scope": "nominal-dimensions",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "6-32 major diameter",
@@ -36,7 +40,9 @@
       "decision": "MAP",
       "scope": "nominal-dimensions",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "6 32 major diameter",
@@ -48,7 +54,9 @@
       "decision": "MAP",
       "scope": "nominal-dimensions",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "major diameter 6-32",
@@ -60,7 +68,9 @@
       "decision": "MAP",
       "scope": "nominal-dimensions",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "slip fit tolerance",
@@ -72,7 +82,9 @@
       "decision": "MAP",
       "scope": "manual-formula",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "concentricity gdt",
@@ -84,7 +96,9 @@
       "decision": "MAP",
       "scope": "reference-limited",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
+      "currentScope": "Original edition-aware explanation, no GD&T acceptance or copied diagram"
     },
     {
       "keyword": "h6 tolerance",
@@ -96,7 +110,9 @@
       "decision": "MAP",
       "scope": "standard-limited",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
+      "currentScope": "H6/h6 nominal-band continuous width estimate and exact supplied-width arithmetic"
     },
     {
       "keyword": "acme thread specifications",
@@ -108,7 +124,9 @@
       "decision": "MAP",
       "scope": "basic-plus-wire",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
+      "currentScope": "Ideal general-purpose 29-degree basic geometry and low-lead near-best-wire estimate; no class table"
     },
     {
       "keyword": "acme thread dimensions",
@@ -120,7 +138,9 @@
       "decision": "MAP",
       "scope": "basic-plus-wire",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
+      "currentScope": "Ideal general-purpose 29-degree basic geometry and low-lead near-best-wire estimate; no class table"
     },
     {
       "keyword": "h7 hole tolerance",
@@ -132,7 +152,9 @@
       "decision": "MAP",
       "scope": "standard-limited",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
+      "currentScope": "H7/h7 nominal-band continuous width estimate and exact supplied-width arithmetic"
     },
     {
       "keyword": "h7 tolerance",
@@ -144,7 +166,9 @@
       "decision": "MAP",
       "scope": "standard-limited",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
+      "currentScope": "H7/h7 nominal-band continuous width estimate and exact supplied-width arithmetic"
     },
     {
       "keyword": "tolerance h7",
@@ -156,7 +180,9 @@
       "decision": "MAP",
       "scope": "standard-limited",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
+      "currentScope": "H7/h7 nominal-band continuous width estimate and exact supplied-width arithmetic"
     },
     {
       "keyword": "10 32 major diameter",
@@ -168,7 +194,9 @@
       "decision": "MAP",
       "scope": "nominal-dimensions",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "10-32 thread size",
@@ -180,7 +208,9 @@
       "decision": "MAP",
       "scope": "nominal-dimensions",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "10-32 unf",
@@ -192,7 +222,9 @@
       "decision": "MAP",
       "scope": "nominal-dimensions",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "metal removal rate",
@@ -204,7 +236,9 @@
       "decision": "MAP",
       "scope": "manual-formula",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "metal removal rate formula",
@@ -216,7 +250,9 @@
       "decision": "MAP",
       "scope": "manual-formula",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "tolerance h8",
@@ -228,7 +264,9 @@
       "decision": "MAP",
       "scope": "standard-limited",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
+      "currentScope": "H8/h8 nominal-band continuous width estimate and exact supplied-width arithmetic"
     },
     {
       "keyword": "20x1 5",
@@ -240,7 +278,9 @@
       "decision": "HOLD_INTENT",
       "scope": "unresolved",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": null,
+      "currentScope": null
     },
     {
       "keyword": ".5/2.75",
@@ -252,7 +292,9 @@
       "decision": "HOLD_INTENT",
       "scope": "unresolved",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": null,
+      "currentScope": null
     },
     {
       "keyword": "stellite",
@@ -264,7 +306,9 @@
       "decision": "EXCLUDE_SCOPE",
       "scope": "excluded",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": null,
+      "currentScope": null
     },
     {
       "keyword": "haynes 188",
@@ -276,7 +320,9 @@
       "decision": "EXCLUDE_SCOPE",
       "scope": "excluded",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": null,
+      "currentScope": null
     },
     {
       "keyword": "stellite 6",
@@ -288,7 +334,9 @@
       "decision": "EXCLUDE_SCOPE",
       "scope": "excluded",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": null,
+      "currentScope": null
     },
     {
       "keyword": "g00",
@@ -300,7 +348,9 @@
       "decision": "EXCLUDE_SCOPE",
       "scope": "excluded",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": null,
+      "currentScope": null
     },
     {
       "keyword": "8 32 thread",
@@ -312,7 +362,9 @@
       "decision": "MAP",
       "scope": "nominal-dimensions",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "8-32 unc",
@@ -324,7 +376,9 @@
       "decision": "MAP",
       "scope": "nominal-dimensions",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "8 32 unc",
@@ -336,7 +390,9 @@
       "decision": "MAP",
       "scope": "nominal-dimensions",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "4-40 thread size",
@@ -348,7 +404,9 @@
       "decision": "MAP",
       "scope": "nominal-dimensions",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "bsp 1/4 dimensions",
@@ -360,7 +418,9 @@
       "decision": "MAP",
       "scope": "basic-geometry",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "1 4 bspt thread size",
@@ -372,7 +432,9 @@
       "decision": "MAP",
       "scope": "basic-geometry",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "drill feed speed calculator",
@@ -384,7 +446,9 @@
       "decision": "MAP",
       "scope": "manual-formula",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "drill spindle speed calculator",
@@ -396,7 +460,9 @@
       "decision": "MAP",
       "scope": "manual-formula",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "drill feed and speed calculator",
@@ -408,7 +474,9 @@
       "decision": "MAP",
       "scope": "manual-formula",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "drill speed and feed calculator",
@@ -420,7 +488,9 @@
       "decision": "MAP",
       "scope": "manual-formula",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "drill feed rate calculator",
@@ -432,7 +502,9 @@
       "decision": "MAP",
       "scope": "manual-formula",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "drill feeds and speeds calculator",
@@ -444,7 +516,9 @@
       "decision": "MAP",
       "scope": "manual-formula",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "cutting speed feed",
@@ -456,7 +530,9 @@
       "decision": "MAP",
       "scope": "manual-formula",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "feeds and speeds",
@@ -468,7 +544,9 @@
       "decision": "MAP",
       "scope": "manual-formula",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "speed feed calculator",
@@ -480,7 +558,9 @@
       "decision": "MAP",
       "scope": "manual-formula",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "feeds and speeds calculator",
@@ -492,7 +572,9 @@
       "decision": "MAP",
       "scope": "manual-formula",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "cutting speeds and feeds calculator",
@@ -504,7 +586,9 @@
       "decision": "MAP",
       "scope": "manual-formula",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "speeds and feeds calculator",
@@ -516,7 +600,9 @@
       "decision": "MAP",
       "scope": "manual-formula",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "hrc hardness",
@@ -528,7 +614,9 @@
       "decision": "MAP",
       "scope": "standard-limited",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
+      "currentScope": "User-supplied calibration interpolation only; prior public reference points excluded."
     },
     {
       "keyword": "1/2-20 thread",
@@ -540,7 +628,9 @@
       "decision": "MAP",
       "scope": "nominal-dimensions",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "press fit tolerance chart",
@@ -552,7 +642,9 @@
       "decision": "MAP",
       "scope": "standard-limited",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
+      "currentScope": "Independent H/h formula and supplied widths; no press-fit grade chart or table."
     },
     {
       "keyword": "hole shaft tolerance chart",
@@ -564,7 +656,9 @@
       "decision": "MAP",
       "scope": "standard-limited",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
+      "currentScope": "Independent H/h formula and supplied widths; no press-fit grade chart or table."
     },
     {
       "keyword": "hole and shaft tolerance chart",
@@ -576,7 +670,9 @@
       "decision": "MAP",
       "scope": "standard-limited",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
+      "currentScope": "Independent H/h formula and supplied widths; no press-fit grade chart or table."
     },
     {
       "keyword": "inches in fraction",
@@ -588,7 +684,9 @@
       "decision": "MAP",
       "scope": "manual-formula",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "inches to fractions",
@@ -600,7 +698,9 @@
       "decision": "MAP",
       "scope": "manual-formula",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "inches fractions",
@@ -612,7 +712,9 @@
       "decision": "MAP",
       "scope": "manual-formula",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "inches to fraction",
@@ -624,7 +726,9 @@
       "decision": "MAP",
       "scope": "manual-formula",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "inches decimal to fraction",
@@ -636,7 +740,9 @@
       "decision": "MAP",
       "scope": "manual-formula",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "inches in decimals to inches in fractions",
@@ -648,7 +754,9 @@
       "decision": "MAP",
       "scope": "manual-formula",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "decimal inches to inches",
@@ -660,7 +768,9 @@
       "decision": "MAP",
       "scope": "manual-formula",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "3 4 16 thread",
@@ -672,7 +782,9 @@
       "decision": "MAP",
       "scope": "nominal-dimensions",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "unef thread",
@@ -684,7 +796,9 @@
       "decision": "MAP",
       "scope": "reference-limited",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
+      "currentScope": "Existing scope; separate exact intent review required"
     },
     {
       "keyword": "buttress threads",
@@ -696,7 +810,9 @@
       "decision": "MAP",
       "scope": "reference-limited",
       "liveUsSerpVerified": false,
-      "approved": false
+      "approved": false,
+      "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
+      "currentScope": "Existing scope; separate exact intent review required"
     }
   ]
 }

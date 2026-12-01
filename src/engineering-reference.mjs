@@ -10,7 +10,7 @@ export function hardnessConvert(scale,value,material){if(material!=='non-austeni
 
 export const bspSizes=[["1/8",28,9.728],["1/4",19,13.157],["3/8",19,16.662],["1/2",14,20.955],["3/4",14,26.441],["1-1/4",11,41.910],["1-1/2",11,47.803]];
 export function bspGeometry(size){const a=bspSizes.find(r=>r[0]===size);if(!a)throw Error('Size unavailable');const p=25.4/a[1],h=.640327*p;return {size:a[0],tpi:a[1],major:a[2],pitch:p,pitchDiameter:a[2]-h,minor:a[2]-2*h}}
-export function acmeGeometry(d,tpi,starts){if(!Number.isFinite(d)||!Number.isFinite(tpi)||d<=0||tpi<=0||!Number.isInteger(starts)||starts<1||starts>100)throw Error('Enter positive diameter and TPI, and integer starts 1 to 100');const p=1/tpi;if(d<=p)throw Error('Diameter must exceed pitch');return {p,major:d,pitchDiameter:d-p/2,basicMinor:d-p,height:p/2,lead:starts*p,leadAngle:Math.atan(starts*p/(Math.PI*(d-p/2)))*180/Math.PI}}
+export function acmeGeometry(d,tpi,starts){if(!Number.isFinite(d)||!Number.isFinite(tpi)||d<=0||tpi<=0||!Number.isInteger(starts)||starts<1||starts>100)throw Error('Enter positive diameter and TPI, and integer starts 1 to 100');const p=1/tpi;if(d<=p)throw Error('Diameter must exceed pitch');return {p,major:d,pitchDiameter:d-p/2,basicMinor:d-p,height:p/2,basicFlat:p*(.5-.5*Math.tan(14.5*Math.PI/180)),bestWire:p/(2*Math.cos(14.5*Math.PI/180)),lead:starts*p,leadAngle:Math.atan(starts*p/(Math.PI*(d-p/2)))*180/Math.PI}}
 
 // Soft steel B-scale reference is separate from C-scale reference; HBS uses a steel-ball indenter, not HBW.
 export const softSteelAnchors=[{HRB:55,HV:100,HBS:100},{HRB:60,HV:107,HBS:107},{HRB:70,HV:125,HBS:125},{HRB:80,HV:150,HBS:150},{HRB:90,HV:185,HBS:185},{HRB:95,HV:210,HBS:210},{HRB:100,HV:240,HBS:240}];

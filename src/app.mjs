@@ -19,10 +19,11 @@ if(form){for(const b of document.querySelectorAll('[data-mobile]'))b.addEventLis
 
 
 import {modes,runAdvanced} from './advanced.mjs';
+import {attachResultActions} from './result-actions.mjs';
 for(const form of document.querySelectorAll('form[data-advanced]')){
  const s=modes.find(m=>m.id===form.dataset.advanced),panel=form.closest('[data-mode]'),result=panel.querySelector('[data-mode-results]'),status=panel.querySelector('[data-mode-status]');prepareControls(form,s);
- const render=()=>{result.replaceChildren();try{for(const r of shownResults(form,runAdvanced(s,nativeInputs(form)))){const div=document.createElement('div');div.className='result';const a=document.createElement('span'),b=document.createElement('strong');a.textContent=r.label;b.textContent=fmt(r.value)+' '+r.unit;div.append(a,b);result.append(div)}status.textContent='Mathematical result · not certification'}catch(e){status.textContent=e.message}};
- form.addEventListener('submit',e=>{e.preventDefault();render()});form.addEventListener('input',render);render();
+ const actions=attachResultActions(form,result,status);const render=()=>{result.replaceChildren();try{for(const r of shownResults(form,runAdvanced(s,nativeInputs(form)))){const div=document.createElement('div');div.className='result';const a=document.createElement('span'),b=document.createElement('strong');a.textContent=r.label;b.textContent=fmt(r.value)+' '+r.unit;div.append(a,b);result.append(div)}status.textContent='Mathematical result · not certification'}catch(e){status.textContent=e.message}actions.refresh()};
+ form.addEventListener('submit',e=>{e.preventDefault();render()});form.addEventListener('input',render);form.addEventListener('reset',()=>queueMicrotask(render));render();
 }
 if(form){const svgNS='http://www.w3.org/2000/svg',id=Number(form.dataset.tool),out=document.querySelector('#results');
  const mk=(tag,attrs)=>{const e=document.createElementNS(svgNS,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);return e};

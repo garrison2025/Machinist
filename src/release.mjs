@@ -10,6 +10,7 @@ export function releaseConfig(config,requested,paths){
 export function robotsFor(release,route){return release.approved.has(route)?'index,follow':'noindex,nofollow'}
 export function sitemapFor(release){if(release.profile!=='production')return null;return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+[...release.approved].sort().map(p=>'<url><loc>'+release.origin+p.replaceAll('&','&amp;')+'</loc></url>').join('')+'</urlset>\n'}
 
+export const independentScopePaths=["/fits/h6/","/fits/h7/","/fits/h8/","/fits/h9/","/threads/acme/","/reference/concentricity/","/tools/npt-thread-calculator/","/tools/iso-fits-calculator/"];
 /** Route flags are independent of the requested origin. Prevent configuration-only bypass of
  * known blocked rights/standard modules. Formula/limited pages still need explicit content approval. */
 export function assertRouteGates(release,routes,specs){
@@ -17,6 +18,7 @@ export function assertRouteGates(release,routes,specs){
  for(const p of release.approved){
   const r=routes.find(x=>x.path===p),s=specs.find(x=>p==='/tools/'+x.slug+'/');
   if(r?.gate==='PENDING_NOMINAL_SCOPE_RELEASE'&&!['/threads/4-40-unc/','/threads/6-32-unc/','/threads/8-32-unc/','/threads/10-32-unf/','/threads/1-2-20-unf/','/threads/3-4-16-unf/'].includes(p))throw Error('Nominal scope has no specific review: '+p);
-  if(!r||!['PENDING_BUILD_AND_RELEASE_TESTS','PENDING_NOMINAL_SCOPE_RELEASE'].includes(r.gate)||s?.mode==='blocked')throw Error('Unresolved route gate: '+p);
+  const scoped=r?.gate==='PENDING_INDEPENDENT_SCOPE_RELEASE'&&independentScopePaths.includes(p);
+  if(!r||(!scoped&&!['PENDING_BUILD_AND_RELEASE_TESTS','PENDING_NOMINAL_SCOPE_RELEASE'].includes(r.gate))||(s?.mode==='blocked'&&!scoped))throw Error('Unresolved route gate: '+p);
  }
 }

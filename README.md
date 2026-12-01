@@ -31,3 +31,5 @@ V3.8: six selected Unified 2A/2B pitch-diameter limit pairs, ten planned NPT bas
 V3.9: ACME ideal geometry, seven selected BSP basic dimensions, fractional-inch chart, fit-width chart, 598 query row-ID functional-scope triage, production-build fixture and sensitive-input browser checks. No production domain or ads approved. Full standards, source rights, live US SERP and actual ad-provider acceptance remain separate gates.
 
 V4.0: existing 22 Unified sizes now have class 2/3 pitch diameter references, 15 hole/shaft classes, separate soft-steel HRB/HV/HBS interpolation. No route expansion or runtime dependency. Reference rights and actual production domain/ads remain unapproved; direct HRB/HRC and full standard limits not asserted.
+
+Current 2026-12-01: independent limited public calculations, rights isolation in both public profiles, explicit candidate reviews and local reference exports; no complete automatic standard tables. Formal origin, indexing, live ads and remaining external acceptance still pending. See docs/final-release-readiness.md.
