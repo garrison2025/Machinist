@@ -1,3 +1,5 @@
 import fs from 'node:fs';import assert from 'node:assert/strict';import {specs} from '../src/engine.mjs';
 for(const s of specs){const h=fs.readFileSync('dist/tools/'+s.slug+'/index.html','utf8');assert.ok(h.includes('noindex,nofollow'));assert.ok(h.includes(s.mode==='blocked'?'Standard data not available':'data-tool="'+s.id+'"'));assert.ok(!h.includes('adsbygoogle'))}
 const status=JSON.parse(fs.readFileSync('dist/release-status.json'));assert.equal(status.indexApproved,false);assert.equal(status.adsEnabled,false);assert.equal(status.tools,32);console.log('All 32 preview routes and release isolation checked');
+
+for(const s of JSON.parse(fs.readFileSync('data/basic-unified-threads.json'))){const html=fs.readFileSync('dist'+s.path+'index.html','utf8');assert.ok(html.includes('Basic internal minor diameter'));assert.ok(html.includes('noindex,nofollow'));assert.ok(html.includes('Current class-specific limits remain unapproved'))}console.log('21 nominal/basic thread preview pages checked');

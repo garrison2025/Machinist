@@ -9,3 +9,5 @@ test('MRR milling',()=>near(val(23,{kind:0,d:20,ap:5,ae:10,vf:1000}),50));
 test('position diametric',()=>near(val(20,{x:0,y:0,ax:3,ay:4}),10));
 test('sine',()=>near(val(25,{l:100,a:30,h:50}),50));
 test('route and high-value registry',()=>{const r=JSON.parse(fs.readFileSync('data/route-candidates.json'));const b=JSON.parse(fs.readFileSync('data/high-value-pages.json'));assert.equal(r.length,114);assert.equal(b.length,22);assert.ok(r.every(x=>x.indexApproved===false));assert.ok(b.every(x=>r.some(y=>y.path===x.path)))});
+
+test('21 basic unified thread facts have sources and no production approval',()=>{const rows=JSON.parse(fs.readFileSync('data/basic-unified-threads.json'));assert.equal(rows.length,21);assert.ok(rows.every(r=>r.sources.length===2&&!r.productionApproved&&r.diameter>0&&r.tpi>0));const s=rows.find(x=>x.slug==='6-32-unc');near(s.diameter,.138);assert.equal(s.tpi,32);const u=rows.find(x=>x.slug==='10-32-unf');near(u.diameter,.19);assert.equal(u.tpi,32)});
