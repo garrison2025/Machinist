@@ -324,6 +324,16 @@
       "title": "Public basic tolerance width cross-check",
       "url": "https://engineerunderground.com/resources/mechanical/fits-tolerances/fits-metric-iso-system/",
       "status": "Existing IT6–IT9 width endpoints cross-checked across thirteen bands. Source use does not imply blanket commercial republication rights."
+    },
+    {
+      "title": "NIST official technical-series publication reuse policy",
+      "url": "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications",
+      "status": "NIST employee-authored technical works public-domain in the US with worldwide royalty-free republication grant to extent NIST holds foreign rights; third-party exceptions and attribution apply. NBS H28 cover, foreword, and approval pages inspected; historical context only, no new table copied."
+    },
+    {
+      "title": "ASME copyright permissions",
+      "url": "https://www.asme.org/codes-standards/find-codes-standards/use-of-asme-copyrighted-information",
+      "status": "Permission process for republishing protected standards excerpts. No purchased permission claimed. Pending reference compilations excluded from all generated public builds."
     }
   ]
 }
