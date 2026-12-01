@@ -239,6 +239,21 @@
       "title": "NPT L1 part inspection reference",
       "url": "https://vermontgage.com/support/detail/npt-taper-pipe-thread-inspection",
       "status": "Independent ideal taper displacement added; ±1 turn discussion applies to part L1 inspection, not manufacturing or calibration of gages. Full gage tolerances not approved."
+    },
+    {
+      "title": "Selected metric 6H/6g factual checkpoints",
+      "url": "https://assets.eu.ctfassets.net/0vp0u5uh75zd/2tYqENAuufvdsudjM8Qbrc/b3461eaa59c2203d3a8b9509ac24dacf/096_098_Metric_ISOthreads_Fastening_EN_01_2025.pdf",
+      "status": "Four selected coarse sizes M6 M8 M10 M12, Bossard 2025 p97 image inspected and checked against ELESA+GANTER public technical reference. Own data structure; no full table or manufacturer prose. Numerical normal-engagement reference only, production approval still false."
+    },
+    {
+      "title": "NPT working gage axial reference",
+      "url": "https://law.resource.org/pub/us/cfr/ibr/inc/asme/asme.b01.20.1.2013.pdf",
+      "status": "ASME B1.20.1-2013 public regulatory archive, Table 9 general notes b/d text verified; screenshot retrieval failed due file size. Limited axial L1 arithmetic in preview only. No blanket commercial rights, current-edition equivalence, or full gage tolerance approval."
+    },
+    {
+      "title": "US Copyright Office facts and methods",
+      "url": "https://www.copyright.gov/help/faq/faq-protect.html",
+      "status": "Individual facts and mathematical methods are distinct from protected expression and compilations. Not a legal determination covering all data or jurisdictions."
     }
   ]
 }
