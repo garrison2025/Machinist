@@ -60,3 +60,6 @@ initWorkspace();
 
 import {initLibrary} from './library-ui.mjs';
 initLibrary();
+
+import {initFitReference} from './fit-ui.mjs';
+initFitReference();

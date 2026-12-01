@@ -29,3 +29,5 @@ table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;text
 .reference-table{min-width:540px;table-layout:auto}.reference-table th,.reference-table td{white-space:nowrap}.reference-table a{font-weight:650}.reference-table tbody tr:hover{background:var(--accent-soft)}
 
 .worked-example{margin:18px 0}.worked-example dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px 18px;font-size:13px}.worked-example dt{color:var(--muted)}.worked-example dd{margin:0;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.example-answer{background:var(--accent-soft);color:var(--accent-ink);padding:12px;border-radius:8px}.reference-page dl dd{margin:0 0 12px;color:var(--muted)}
+
+.fit-reference{margin:18px 0}.fit-fields{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;margin:12px 0}.fit-result-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}.fit-reference .preset-note{margin-top:12px!important}@media(max-width:600px){.fit-fields{grid-template-columns:1fr 1fr}.fit-fields label:first-child{grid-column:1/-1}.fit-result-grid{grid-template-columns:1fr}}

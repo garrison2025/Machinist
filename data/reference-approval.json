@@ -117,7 +117,7 @@
       "family": "Fits",
       "standard": "ISO 286-1:2010",
       "url": "https://www.iso.org/standard/45975.html",
-      "scope": "User-supplied deviations and widths; no grade lookup",
+      "scope": "Limited cross-referenced H6–H9/h6–h9/g6/k6/p6 numeric reference, 0<D≤500 mm; other classes require supplied deviations. Full standard tables not approved.",
       "limitsApproved": false
     },
     {
@@ -179,6 +179,11 @@
       "title": "US government copyright guidance",
       "url": "https://www.usa.gov/government-copyright",
       "status": "Government sites may contain third-party copyrighted materials. Access alone does not establish reuse rights."
+    },
+    {
+      "title": "H/h and common shaft reference subset",
+      "url": "https://calibr.pro/tables/iso-tolerance-chart/",
+      "status": "Selected individual numerical values cross-checked against shopmath.org/charts/iso-tolerances and normtorial.com/iso-286-fits/. Own data structure and calculations; no full standards table or third-party code copied. Formal production rights review pending."
     }
   ]
 }

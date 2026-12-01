@@ -1,0 +1,7 @@
+{
+  "approved": false,
+  "origin": null,
+  "approvedRoutes": [],
+  "adsEnabled": false,
+  "reason": "Await custom domain, per-route content/data review, independent numerical acceptance and separate ad isolation approval."
+}

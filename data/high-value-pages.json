@@ -5,7 +5,7 @@
     "keyword": "h6 tolerance",
     "title": "H6 and h6 Tolerance: Hole & Shaft Limits",
     "h1": "H6 Hole and h6 Shaft Tolerance",
-    "description": "Select hole H6 or shaft h6 and a nominal size to view verified deviations and limits.",
+    "description": "Look up limited H/h tolerance widths and common shaft fits by nominal diameter up to 500 mm, with signed deviations and clear limits.",
     "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
     "indexApproved": false
   },
@@ -15,7 +15,7 @@
     "keyword": "h7 tolerance",
     "title": "H7 and h7 Tolerance: Hole & Shaft Limits",
     "h1": "H7 Hole and h7 Shaft Tolerance",
-    "description": "Select hole H7 or shaft h7, enter a nominal size and view verified tolerance limits and a zone diagram.",
+    "description": "Look up limited H/h tolerance widths and common shaft fits by nominal diameter up to 500 mm, with signed deviations and clear limits.",
     "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
     "indexApproved": false
   },
@@ -25,7 +25,7 @@
     "keyword": "h8 tolerance",
     "title": "H8 and h8 Tolerance: Hole & Shaft Limits",
     "h1": "H8 Hole and h8 Shaft Tolerance",
-    "description": "Compare verified H8 hole and h8 shaft tolerance limits by nominal size with a labeled diagram.",
+    "description": "Look up limited H/h tolerance widths and common shaft fits by nominal diameter up to 500 mm, with signed deviations and clear limits.",
     "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
     "indexApproved": false
   },
@@ -145,7 +145,7 @@
     "keyword": "speeds and feeds calculator",
     "title": "Speeds and Feeds Calculator for Machining",
     "h1": "Speeds and Feeds Calculator",
-    "description": "Calculate RPM and feed rate from tool diameter, cutting speed and feed inputs. Compare milling, turning and drilling setups.",
+    "description": "Calculate milling RPM and feed, compare supplied machine limits, and use additional reverse, chip thinning and power modes.",
     "gate": "PENDING_BUILD_AND_RELEASE_TESTS; content/intent/independent test; noindex until approval",
     "indexApproved": false
   },
@@ -155,7 +155,7 @@
     "keyword": "hole tolerance table",
     "title": "Hole and Shaft Tolerance Charts & Fits",
     "h1": "Hole and Shaft Tolerance Reference",
-    "description": "Find verified hole and shaft tolerance grades and compare clearance, transition and interference fits.",
+    "description": "Compare limited H/h and common shaft fit reference values, or calculate from your own drawing deviations.",
     "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
     "indexApproved": false
   },
@@ -205,7 +205,7 @@
     "keyword": "hardness conversion calculator",
     "title": "Hardness Conversion Calculator & HRC Scale",
     "h1": "Hardness Conversion Calculator",
-    "description": "Learn what HRC means and convert hardness scales only for supported materials and verified conversion ranges.",
+    "description": "Understand HRC and interpolate between your own paired hardness calibration measurements; no universal conversion table.",
     "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
     "indexApproved": false
   },

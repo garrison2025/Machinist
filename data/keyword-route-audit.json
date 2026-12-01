@@ -1,0 +1,382 @@
+{
+  "source": "V2.2 Appendix B, 880 deduplicated records",
+  "total": 880,
+  "mapped": 598,
+  "unmapped": 282,
+  "mappedRoutes": 93,
+  "groups": {
+    "/tools/inch-fraction-calculator/": {
+      "count": 76,
+      "holdData": 0
+    },
+    "/threads/acme/": {
+      "count": 12,
+      "holdData": 12
+    },
+    "/threads/1-2-npt/": {
+      "count": 23,
+      "holdData": 23
+    },
+    "/tools/thread-calculator/": {
+      "count": 9,
+      "holdData": 9
+    },
+    "/threads/1-4-npt/": {
+      "count": 20,
+      "holdData": 20
+    },
+    "/tools/speeds-and-feeds-calculator/": {
+      "count": 9,
+      "holdData": 0
+    },
+    "/tools/hardness-conversion-calculator/": {
+      "count": 19,
+      "holdData": 18
+    },
+    "/tools/sine-plate-calculator/": {
+      "count": 1,
+      "holdData": 0
+    },
+    "/threads/unified/": {
+      "count": 18,
+      "holdData": 18
+    },
+    "/tools/metal-removal-rate-calculator/": {
+      "count": 3,
+      "holdData": 0
+    },
+    "/threads/1-8-npt/": {
+      "count": 17,
+      "holdData": 17
+    },
+    "/threads/1-8-bspp/": {
+      "count": 2,
+      "holdData": 2
+    },
+    "/threads/npt/": {
+      "count": 26,
+      "holdData": 26
+    },
+    "/tools/spindle-speed-calculator/": {
+      "count": 1,
+      "holdData": 0
+    },
+    "/threads/8-32-unc/": {
+      "count": 17,
+      "holdData": 17
+    },
+    "/threads/3-4-npt/": {
+      "count": 14,
+      "holdData": 14
+    },
+    "/threads/": {
+      "count": 8,
+      "holdData": 3
+    },
+    "/threads/4-40-unc/": {
+      "count": 17,
+      "holdData": 17
+    },
+    "/fits/h7/": {
+      "count": 7,
+      "holdData": 7
+    },
+    "/threads/3-8-npt/": {
+      "count": 9,
+      "holdData": 9
+    },
+    "/tools/sine-bar-calculator/": {
+      "count": 2,
+      "holdData": 0
+    },
+    "/tools/sfm-to-rpm-calculator/": {
+      "count": 15,
+      "holdData": 0
+    },
+    "/threads/whitworth/": {
+      "count": 2,
+      "holdData": 2
+    },
+    "/threads/2-1-2-npt/": {
+      "count": 3,
+      "holdData": 3
+    },
+    "/threads/1-1-4-npt/": {
+      "count": 6,
+      "holdData": 6
+    },
+    "/tools/drilling-calculator/": {
+      "count": 9,
+      "holdData": 0
+    },
+    "/threads/6-32-unc/": {
+      "count": 15,
+      "holdData": 15
+    },
+    "/threads/10-32-unf/": {
+      "count": 21,
+      "holdData": 21
+    },
+    "/threads/metric/": {
+      "count": 11,
+      "holdData": 11
+    },
+    "/threads/1-1-2-npt/": {
+      "count": 6,
+      "holdData": 6
+    },
+    "/threads/1-4-20-unc/": {
+      "count": 12,
+      "holdData": 12
+    },
+    "/threads/3-4-16-unf/": {
+      "count": 5,
+      "holdData": 5
+    },
+    "/tools/interference-fit-calculator/": {
+      "count": 1,
+      "holdData": 0
+    },
+    "/threads/m10/": {
+      "count": 1,
+      "holdData": 1
+    },
+    "/tools/milling-calculator/": {
+      "count": 3,
+      "holdData": 0
+    },
+    "/tools/feed-rate-calculator/": {
+      "count": 3,
+      "holdData": 0
+    },
+    "/threads/m6/": {
+      "count": 4,
+      "holdData": 4
+    },
+    "/threads/1-2-13-unc/": {
+      "count": 7,
+      "holdData": 7
+    },
+    "/threads/1-2-10-acme-2g/": {
+      "count": 4,
+      "holdData": 4
+    },
+    "/threads/m5/": {
+      "count": 5,
+      "holdData": 5
+    },
+    "/threads/10-24-unc/": {
+      "count": 11,
+      "holdData": 11
+    },
+    "/tools/chip-load-calculator/": {
+      "count": 1,
+      "holdData": 0
+    },
+    "/threads/m2-5/": {
+      "count": 2,
+      "holdData": 2
+    },
+    "/threads/m8/": {
+      "count": 4,
+      "holdData": 4
+    },
+    "/threads/5-8-18-unf/": {
+      "count": 4,
+      "holdData": 4
+    },
+    "/tools/turning-calculator/": {
+      "count": 5,
+      "holdData": 0
+    },
+    "/threads/7-8-14-unf/": {
+      "count": 4,
+      "holdData": 4
+    },
+    "/threads/1-4-28-unf/": {
+      "count": 5,
+      "holdData": 5
+    },
+    "/threads/m12/": {
+      "count": 6,
+      "holdData": 6
+    },
+    "/threads/1-npt/": {
+      "count": 1,
+      "holdData": 1
+    },
+    "/threads/unef/": {
+      "count": 1,
+      "holdData": 1
+    },
+    "/tools/tolerance-calculator/": {
+      "count": 6,
+      "holdData": 0
+    },
+    "/threads/buttress/": {
+      "count": 1,
+      "holdData": 1
+    },
+    "/fits/h6/": {
+      "count": 1,
+      "holdData": 1
+    },
+    "/tools/iso-fits-calculator/": {
+      "count": 6,
+      "holdData": 4
+    },
+    "/threads/3-8-16-unc/": {
+      "count": 7,
+      "holdData": 7
+    },
+    "/tools/metric-thread-calculator/": {
+      "count": 1,
+      "holdData": 1
+    },
+    "/threads/1-4-bspp/": {
+      "count": 3,
+      "holdData": 3
+    },
+    "/threads/bsp/": {
+      "count": 9,
+      "holdData": 9
+    },
+    "/threads/5-16-24-unf/": {
+      "count": 1,
+      "holdData": 1
+    },
+    "/tools/npt-thread-calculator/": {
+      "count": 3,
+      "holdData": 3
+    },
+    "/fits/": {
+      "count": 9,
+      "holdData": 9
+    },
+    "/threads/m2/": {
+      "count": 1,
+      "holdData": 1
+    },
+    "/tools/true-position-calculator/": {
+      "count": 1,
+      "holdData": 0
+    },
+    "/fits/h8/": {
+      "count": 2,
+      "holdData": 2
+    },
+    "/threads/3-8-24-unf/": {
+      "count": 5,
+      "holdData": 5
+    },
+    "/threads/2-56-unc/": {
+      "count": 4,
+      "holdData": 4
+    },
+    "/threads/1-2-bspp/": {
+      "count": 5,
+      "holdData": 5
+    },
+    "/threads/1-2-20-unf/": {
+      "count": 9,
+      "holdData": 9
+    },
+    "/tools/": {
+      "count": 2,
+      "holdData": 0
+    },
+    "/threads/7-16-20-unf/": {
+      "count": 4,
+      "holdData": 4
+    },
+    "/threads/m4/": {
+      "count": 3,
+      "holdData": 3
+    },
+    "/reference/concentricity/": {
+      "count": 1,
+      "holdData": 0
+    },
+    "/threads/m3/": {
+      "count": 2,
+      "holdData": 2
+    },
+    "/threads/m12-x-1-25/": {
+      "count": 1,
+      "holdData": 1
+    },
+    "/threads/1-8-unc/": {
+      "count": 1,
+      "holdData": 1
+    },
+    "/threads/5-16-18-unc/": {
+      "count": 2,
+      "holdData": 2
+    },
+    "/threads/m14-x-1-25/": {
+      "count": 1,
+      "holdData": 1
+    },
+    "/threads/9-16-18-unf/": {
+      "count": 2,
+      "holdData": 2
+    },
+    "/threads/1-16-npt/": {
+      "count": 1,
+      "holdData": 1
+    },
+    "/threads/1-2-bspt/": {
+      "count": 2,
+      "holdData": 2
+    },
+    "/threads/bspp/": {
+      "count": 4,
+      "holdData": 4
+    },
+    "/threads/3-4-10-unc/": {
+      "count": 1,
+      "holdData": 1
+    },
+    "/threads/5-8-11-unc/": {
+      "count": 1,
+      "holdData": 1
+    },
+    "/fits/h9/": {
+      "count": 1,
+      "holdData": 1
+    },
+    "/threads/m20-x-1-5/": {
+      "count": 1,
+      "holdData": 1
+    },
+    "/tools/clearance-fit-calculator/": {
+      "count": 1,
+      "holdData": 0
+    },
+    "/threads/1-8-bspt/": {
+      "count": 1,
+      "holdData": 1
+    },
+    "/threads/3-4-bspp/": {
+      "count": 1,
+      "holdData": 1
+    },
+    "/threads/1-1-4-bspp/": {
+      "count": 1,
+      "holdData": 1
+    },
+    "/threads/1-4-bspt/": {
+      "count": 1,
+      "holdData": 1
+    },
+    "/threads/m18-x-1/": {
+      "count": 1,
+      "holdData": 1
+    },
+    "/tools/bolt-circle-calculator/": {
+      "count": 1,
+      "holdData": 0
+    }
+  },
+  "semanticReview": "Pending per query; route existence and original hold status are not proof of task satisfaction. No proprietary search volume, CPC or full keyword export published."
+}

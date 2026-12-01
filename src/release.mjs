@@ -1,0 +1,11 @@
+// Production is an explicit repository-controlled release, not an environment-variable bypass.
+export function releaseConfig(config,requested,paths){
+ if(!requested||requested==='preview')return {profile:'preview',origin:null,approved:new Set()};
+ if(requested!=='production')throw Error('Unknown release profile');
+ if(config.approved!==true||config.adsEnabled!==false||!Array.isArray(config.approvedRoutes)||!config.approvedRoutes.length)throw Error('Production requires explicit route approval; ads must remain disabled until separate isolation acceptance.');
+ const u=new URL(config.origin);if(u.protocol!=='https:'||u.origin!==config.origin||u.hostname.endsWith('.pages.dev')||u.hostname==='localhost'||!u.hostname.includes('.')||u.username||u.password)throw Error('Approved custom HTTPS origin required');
+ const approved=new Set(config.approvedRoutes);if(approved.size!==config.approvedRoutes.length||[...approved].some(x=>!paths.includes(x)))throw Error('Unknown or duplicate approved route');
+ return {profile:'production',origin:u.origin,approved};
+}
+export function robotsFor(release,route){return release.approved.has(route)?'index,follow':'noindex,nofollow'}
+export function sitemapFor(release){if(release.profile!=='production')return null;return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+[...release.approved].sort().map(p=>'<url><loc>'+release.origin+p.replaceAll('&','&amp;')+'</loc></url>').join('')+'</urlset>\n'}
