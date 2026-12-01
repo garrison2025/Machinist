@@ -103,7 +103,7 @@
       "family": "Unified threads",
       "standard": "ASME B1.1",
       "url": "https://www.asme.org/codes-standards/find-codes-standards?designatorCategory=B1",
-      "scope": "Nominal geometry and six selected 2A/2B pitch-diameter limit references. No other class limits or full standard database.",
+      "scope": "All 22 existing nominal Unified sizes have selected class 2A/2B and 3A/3B pitch diameter reference limits. No complete class or major/minor diameter tables.",
       "limitsApproved": false
     },
     {
@@ -117,7 +117,7 @@
       "family": "Fits",
       "standard": "ISO 286-1:2010",
       "url": "https://www.iso.org/standard/45975.html",
-      "scope": "Limited cross-referenced H6–H9/h6–h9/g6/k6/p6 numeric reference, 0<D≤500 mm; other classes require supplied deviations. Full standard tables not approved.",
+      "scope": "13 size bands, H6–H9 holes and h6–h9/f7/g6/js6/k6/m6/n6/p6 shafts; limited numerical reference. Other classes require supplied deviations.",
       "limitsApproved": false
     },
     {
@@ -145,7 +145,7 @@
       "family": "Hardness",
       "standard": "ASTM E140",
       "url": "https://store.astm.org/standards/e140",
-      "scope": "Five selected HRC/HV and four HBW non-austenitic steel reference checkpoints; bounded interpolation and user calibration. No full ASTM E140 table.",
+      "scope": "Separate non-austenitic steel reference bands: HRC/HV/HBW and HRB/HV/HBS. Bounded sparse interpolation, no direct cross-band HRC/HRB conversion.",
       "limitsApproved": false
     }
   ],
@@ -204,6 +204,31 @@
       "title": "BSP basic nominal dimension checks",
       "url": "https://www.gewindebohrer.de/en/service/technische-daten/thread-type-whitworth-pipe-thread",
       "status": "Selected nominal diameters and pitches corroborated by AmesWeb; other dimensions computed from basic 55° profile."
+    },
+    {
+      "title": "Unified selected class 2 and 3 pitch references",
+      "url": "https://waldengage.com/thread-reference/",
+      "status": "22 existing nominal sizes matched against WESTport ring and plug reference charts. Manufacturer reference values only; full standard edition and redistribution rights not certified."
+    },
+    {
+      "title": "WESTport external reference",
+      "url": "https://westportcorp.com/blogs/thread-ring-gages/standard-pitch-diameter-chart-inch",
+      "status": "Cross-check source for 2A and 3A pitch-diameter reference values."
+    },
+    {
+      "title": "WESTport internal reference",
+      "url": "https://westportcorp.com/blogs/thread-plug-gages/standard-pitch-diameter-chart",
+      "status": "Cross-check source for 2B and 3B pitch-diameter reference values."
+    },
+    {
+      "title": "Soft steel reference checks",
+      "url": "https://www.omispec.com/resources/hardness-conversions/",
+      "status": "Seven factual HRB/HV/HBS checkpoints checked against AOBO Steel. No cross-band HRC or carbide-ball HBW inference."
+    },
+    {
+      "title": "Additional common shaft classes",
+      "url": "https://calibr.pro/tables/iso-tolerance-chart/",
+      "status": "f7, js6, m6, n6 reference deviations cross-checked with normtorial; js6 symmetric width arithmetic. Full standard rights approval remains pending."
     }
   ]
 }

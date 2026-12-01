@@ -1097,7 +1097,7 @@ export const specs=[
     "slug": "hardness-conversion-calculator",
     "name": "Hardness Conversion Calculator",
     "group": "Conversions",
-    "description": "Estimate HRC, HV and HBW for non-austenitic steel using sparse reference points; optional user calibration remains available.",
+    "description": "Estimate HRC, HV and HBW for hardened non-austenitic steel or HRB, HV and HBS for soft steel using separate sparse reference points; optional calibration remains available.",
     "inputs": [],
     "formula": "Conversion blocked pending approved material-specific data.",
     "mode": "blocked"
