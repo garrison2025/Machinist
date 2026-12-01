@@ -299,6 +299,16 @@
       "title": "NPT gage comparison and official scope",
       "url": "https://www.asme.org/codes-standards/find-codes-standards/b1201-pipe-threads-general-purpose-inch",
       "status": "Current catalog lists B1.20.1-2013 (R2018). Added manual interval comparison for controlled gage specifications; no automatic full calibration data or certification."
+    },
+    {
+      "title": "Competitor basic geometry scope",
+      "url": "https://lathecalculator.co.uk/disclaimer/",
+      "status": "Public disclaimer indicates basic thread profile and no standard table reproduction; not evidence of other sites' rights. Six nominal-only candidate scope reviews separately recorded."
+    },
+    {
+      "title": "Cut tap percentage convention",
+      "url": "https://webmachinist.net/tappingformulas.html",
+      "status": "Independently implemented forward/inverse cut-tap geometry with 76.98 constant and metric/inch comparison; no drill inventory data or actual tool recommendation."
     }
   ]
 }

@@ -45,8 +45,8 @@
     "keyword": "10 32 major diameter",
     "title": "10-32 UNF Thread Dimensions & Size",
     "h1": "10-32 UNF Thread Dimensions",
-    "description": "Check 10-32 UNF thread size, pitch and basic diameters, with unit conversion and verified limits when available.",
-    "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
+    "description": "Check the nominal major diameter, pitch and basic 60-degree thread dimensions in inches and millimeters. No class-limit table.",
+    "gate": "PENDING_NOMINAL_SCOPE_RELEASE; basic identity and geometry only; explicit index approval required",
     "indexApproved": false
   },
   {
@@ -55,8 +55,8 @@
     "keyword": "6-32 major diameter",
     "title": "6-32 UNC Thread Dimensions & Major Diameter",
     "h1": "6-32 UNC Thread Dimensions",
-    "description": "Find the basic major and pitch diameters for 6-32 UNC, with inch/mm dimensions and verified limits where available.",
-    "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
+    "description": "Check the nominal major diameter, pitch and basic 60-degree thread dimensions in inches and millimeters. No class-limit table.",
+    "gate": "PENDING_NOMINAL_SCOPE_RELEASE; basic identity and geometry only; explicit index approval required",
     "indexApproved": false
   },
   {
@@ -105,8 +105,8 @@
     "keyword": "4 40 thread dimensions",
     "title": "4-40 UNC Thread Size & Dimensions",
     "h1": "4-40 UNC Thread Dimensions",
-    "description": "Look up 4-40 UNC thread size, pitch and basic dimensions in inches and millimeters.",
-    "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
+    "description": "Check the nominal major diameter, pitch and basic 60-degree thread dimensions in inches and millimeters. No class-limit table.",
+    "gate": "PENDING_NOMINAL_SCOPE_RELEASE; basic identity and geometry only; explicit index approval required",
     "indexApproved": false
   },
   {
@@ -115,8 +115,8 @@
     "keyword": "8-32 major dia",
     "title": "8-32 UNC Thread Size & Dimensions",
     "h1": "8-32 UNC Thread Dimensions",
-    "description": "Look up 8-32 UNC thread size and basic dimensions, with a labeled profile and verified limits when available.",
-    "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
+    "description": "Check the nominal major diameter, pitch and basic 60-degree thread dimensions in inches and millimeters. No class-limit table.",
+    "gate": "PENDING_NOMINAL_SCOPE_RELEASE; basic identity and geometry only; explicit index approval required",
     "indexApproved": false
   },
   {
@@ -165,8 +165,8 @@
     "keyword": "1 2 20 thread dimensions",
     "title": "1/2-20 UNF Thread Dimensions",
     "h1": "1/2-20 UNF Thread Size",
-    "description": "Check 1/2-20 UNF basic dimensions and pitch, with clear inch and metric units.",
-    "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
+    "description": "Check the nominal major diameter, pitch and basic 60-degree thread dimensions in inches and millimeters. No class-limit table.",
+    "gate": "PENDING_NOMINAL_SCOPE_RELEASE; basic identity and geometry only; explicit index approval required",
     "indexApproved": false
   },
   {
@@ -175,8 +175,8 @@
     "keyword": "3 4 16 unf",
     "title": "3/4-16 UNF Thread Dimensions",
     "h1": "3/4-16 UNF Thread Size",
-    "description": "Check the 3/4-16 UNF thread profile and basic dimensions with verified data where available.",
-    "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
+    "description": "Check the nominal major diameter, pitch and basic 60-degree thread dimensions in inches and millimeters. No class-limit table.",
+    "gate": "PENDING_NOMINAL_SCOPE_RELEASE; basic identity and geometry only; explicit index approval required",
     "indexApproved": false
   },
   {

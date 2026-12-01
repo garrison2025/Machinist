@@ -16,6 +16,7 @@ export function assertRouteGates(release,routes,specs){
  if(release.profile!=='production')return;
  for(const p of release.approved){
   const r=routes.find(x=>x.path===p),s=specs.find(x=>p==='/tools/'+x.slug+'/');
-  if(!r||r.gate!=='PENDING_BUILD_AND_RELEASE_TESTS'||s?.mode==='blocked')throw Error('Unresolved route gate: '+p);
+  if(r?.gate==='PENDING_NOMINAL_SCOPE_RELEASE'&&!['/threads/4-40-unc/','/threads/6-32-unc/','/threads/8-32-unc/','/threads/10-32-unf/','/threads/1-2-20-unf/','/threads/3-4-16-unf/'].includes(p))throw Error('Nominal scope has no specific review: '+p);
+  if(!r||!['PENDING_BUILD_AND_RELEASE_TESTS','PENDING_NOMINAL_SCOPE_RELEASE'].includes(r.gate)||s?.mode==='blocked')throw Error('Unresolved route gate: '+p);
  }
 }

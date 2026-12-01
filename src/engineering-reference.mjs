@@ -100,6 +100,17 @@ export function metricClassEstimate(d,p){
  const td=(180*p**(2/3)-3.15/Math.sqrt(p))/1000,td2=90*p**.4*mean**.1/1000,TD1=(p<=.8?433*p-190*p**1.22:230*p**.7)/1000,TD2=1.32*td2;
  return {band:[bands[i-1],bands[i]],mean,es,externalMajor:[d+es-td,d+es],externalPitch:[mid+es-td2,mid+es],internalMinor:[minor,minor+TD1],internalPitch:[mid,mid+TD2]};
 }
+/** Cutting-tap geometry convention, not actual drill/tool recommendation.
+ * Metric form uses 76.98; inputs and outputs are in the selected length unit.
+ * Percent denotes theoretical thread height, not axial engagement or strength. */
+export function cuttingTapPercent(d,p,mode,value){
+ if(![d,p,value].every(x=>typeof x==='number'&&Number.isFinite(x)&&x>0)||d<=1.299*p||!['drill','percent'].includes(mode))throw Error('Enter valid positive diameter, pitch and value for a 60-degree cutting tap');
+ const percentage=mode==='drill'?value:76.98*(d-value)/p;
+ if(percentage<=0||percentage>100+1e-10)throw Error('Theoretical thread percentage must be greater than 0 and no more than 100');
+ const percent=Math.min(100,percentage),hole=mode==='drill'?d-percent*p/76.98:value;
+ if(hole<=0||hole>=d)throw Error('Calculated hole must be positive and smaller than nominal diameter');
+ return {percent,hole,pitch:p,diameter:d};
+}
  // Selected individually cross-checked factual limits, not a comprehensive standards table.
  // Bossard 2025 p97 and ELESA+GANTER technical data / Fabdigit, normal engagement.
  export const metricCheckpoints=[

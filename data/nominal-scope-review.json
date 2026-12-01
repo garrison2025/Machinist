@@ -1,0 +1,86 @@
+[
+  {
+    "path": "/threads/4-40-unc/",
+    "slug": "4-40-unc",
+    "diameter": 0.112,
+    "tpi": 40,
+    "scope": "nominal size and independently derived basic 60-degree geometry only",
+    "sources": [
+      "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm",
+      "https://mlc.org.uk/guides/unc-unf-thread-chart"
+    ],
+    "verifiedDate": "2026-12-01",
+    "classDataApproved": false,
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/6-32-unc/",
+    "slug": "6-32-unc",
+    "diameter": 0.138,
+    "tpi": 32,
+    "scope": "nominal size and independently derived basic 60-degree geometry only",
+    "sources": [
+      "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm",
+      "https://mlc.org.uk/guides/unc-unf-thread-chart"
+    ],
+    "verifiedDate": "2026-12-01",
+    "classDataApproved": false,
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/8-32-unc/",
+    "slug": "8-32-unc",
+    "diameter": 0.164,
+    "tpi": 32,
+    "scope": "nominal size and independently derived basic 60-degree geometry only",
+    "sources": [
+      "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm",
+      "https://mlc.org.uk/guides/unc-unf-thread-chart"
+    ],
+    "verifiedDate": "2026-12-01",
+    "classDataApproved": false,
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/10-32-unf/",
+    "slug": "10-32-unf",
+    "diameter": 0.19,
+    "tpi": 32,
+    "scope": "nominal size and independently derived basic 60-degree geometry only",
+    "sources": [
+      "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm",
+      "https://mlc.org.uk/guides/unc-unf-thread-chart"
+    ],
+    "verifiedDate": "2026-12-01",
+    "classDataApproved": false,
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/1-2-20-unf/",
+    "slug": "1-2-20-unf",
+    "diameter": 0.5,
+    "tpi": 20,
+    "scope": "nominal size and independently derived basic 60-degree geometry only",
+    "sources": [
+      "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm",
+      "https://mlc.org.uk/guides/unc-unf-thread-chart"
+    ],
+    "verifiedDate": "2026-12-01",
+    "classDataApproved": false,
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/3-4-16-unf/",
+    "slug": "3-4-16-unf",
+    "diameter": 0.75,
+    "tpi": 16,
+    "scope": "nominal size and independently derived basic 60-degree geometry only",
+    "sources": [
+      "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm",
+      "https://mlc.org.uk/guides/unc-unf-thread-chart"
+    ],
+    "verifiedDate": "2026-12-01",
+    "classDataApproved": false,
+    "indexApproved": false
+  }
+]
