@@ -131,14 +131,14 @@
       "family": "BSPP/BSPT",
       "standard": "ISO 228-1 / ISO 7-1",
       "url": "https://www.iso.org/standard/33777.html",
-      "scope": "Nominal identification; no limits or compatibility approval",
+      "scope": "Seven selected basic 55° dimensions; R values at basic gauge plane only. No tolerance or sealing approval.",
       "limitsApproved": false
     },
     {
       "family": "ACME",
       "standard": "ASME B1.5",
       "url": "https://www.asme.org/codes-standards/find-codes-standards/b1-5-acme-screw-threads",
-      "scope": "Designation and profile only",
+      "scope": "Ideal basic 29° profile and lead calculation. No class allowances, load, actual root or certification.",
       "limitsApproved": false
     },
     {
@@ -199,6 +199,11 @@
       "title": "Non-austenitic steel hardness reference",
       "url": "https://www.struers.com/-/media/Struers-media-library/Knowledge/Hardness-Testing/Hardness-Conversion-Poster-2025.pdf?lm=20250123T082321Z",
       "status": "Five sparse HRC/HV checkpoints and four HBW checkpoints cross-checked with manufacturer poster and public comparison. Interpolation is approximate, no extrapolation or materials outside the stated scope. Not a full standard dataset."
+    },
+    {
+      "title": "BSP basic nominal dimension checks",
+      "url": "https://www.gewindebohrer.de/en/service/technische-daten/thread-type-whitworth-pipe-thread",
+      "status": "Selected nominal diameters and pitches corroborated by AmesWeb; other dimensions computed from basic 55° profile."
     }
   ]
 }

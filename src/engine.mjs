@@ -144,9 +144,9 @@ export const specs=[
     "slug": "npt-thread-calculator",
     "name": "NPT Thread Calculator",
     "group": "Threads",
-    "description": "NPT nominal size, gauge plane and limit dimensions require independently verified standard data.",
+    "description": "Calculate basic reference-plane geometry for ten NPT sizes; complete gauge limits are not supplied.",
     "inputs": [],
-    "formula": "No numerical NPT results until data approval.",
+    "formula": "Basic NPT reference-plane calculations are available above; full gauge and tolerance data remain unavailable.",
     "mode": "blocked"
   },
   {
@@ -1097,7 +1097,7 @@ export const specs=[
     "slug": "hardness-conversion-calculator",
     "name": "Hardness Conversion Calculator",
     "group": "Conversions",
-    "description": "HRC is a Rockwell hardness scale. Standard table lookup is unavailable; interpolate between your own paired calibration measurements in the additional mode.",
+    "description": "Estimate HRC, HV and HBW for non-austenitic steel using sparse reference points; optional user calibration remains available.",
     "inputs": [],
     "formula": "Conversion blocked pending approved material-specific data.",
     "mode": "blocked"

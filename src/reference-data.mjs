@@ -180,7 +180,7 @@ export const pipePresets=[
     "path": "/threads/1-16-npt/",
     "name": "1/16 NPT",
     "tpi": 27,
-    "scope": "Nominal identification and pitch only. No gauge-plane diameter, engagement, tolerance or compatibility approval.",
+    "scope": "Nominal identification and basic reference-plane geometry are provided below. No gauge tolerance, sealing or compatibility approval.",
     "sources": [
       "https://www.noramark.com/resources/charts/npt-pipe-thread-dimensions/",
       "https://www.swagelok.com/downloads/webcatalogs/EN/MS-13-77.pdf"
@@ -192,7 +192,7 @@ export const pipePresets=[
     "path": "/threads/1-8-npt/",
     "name": "1/8 NPT",
     "tpi": 27,
-    "scope": "Nominal identification and pitch only. No gauge-plane diameter, engagement, tolerance or compatibility approval.",
+    "scope": "Nominal identification and basic reference-plane geometry are provided below. No gauge tolerance, sealing or compatibility approval.",
     "sources": [
       "https://www.noramark.com/resources/charts/npt-pipe-thread-dimensions/",
       "https://www.swagelok.com/downloads/webcatalogs/EN/MS-13-77.pdf"
@@ -204,7 +204,7 @@ export const pipePresets=[
     "path": "/threads/1-4-npt/",
     "name": "1/4 NPT",
     "tpi": 18,
-    "scope": "Nominal identification and pitch only. No gauge-plane diameter, engagement, tolerance or compatibility approval.",
+    "scope": "Nominal identification and basic reference-plane geometry are provided below. No gauge tolerance, sealing or compatibility approval.",
     "sources": [
       "https://www.noramark.com/resources/charts/npt-pipe-thread-dimensions/",
       "https://www.swagelok.com/downloads/webcatalogs/EN/MS-13-77.pdf"
@@ -216,7 +216,7 @@ export const pipePresets=[
     "path": "/threads/3-8-npt/",
     "name": "3/8 NPT",
     "tpi": 18,
-    "scope": "Nominal identification and pitch only. No gauge-plane diameter, engagement, tolerance or compatibility approval.",
+    "scope": "Nominal identification and basic reference-plane geometry are provided below. No gauge tolerance, sealing or compatibility approval.",
     "sources": [
       "https://www.noramark.com/resources/charts/npt-pipe-thread-dimensions/",
       "https://www.swagelok.com/downloads/webcatalogs/EN/MS-13-77.pdf"
@@ -228,7 +228,7 @@ export const pipePresets=[
     "path": "/threads/1-2-npt/",
     "name": "1/2 NPT",
     "tpi": 14,
-    "scope": "Nominal identification and pitch only. No gauge-plane diameter, engagement, tolerance or compatibility approval.",
+    "scope": "Nominal identification and basic reference-plane geometry are provided below. No gauge tolerance, sealing or compatibility approval.",
     "sources": [
       "https://www.noramark.com/resources/charts/npt-pipe-thread-dimensions/",
       "https://www.swagelok.com/downloads/webcatalogs/EN/MS-13-77.pdf"
@@ -240,7 +240,7 @@ export const pipePresets=[
     "path": "/threads/3-4-npt/",
     "name": "3/4 NPT",
     "tpi": 14,
-    "scope": "Nominal identification and pitch only. No gauge-plane diameter, engagement, tolerance or compatibility approval.",
+    "scope": "Nominal identification and basic reference-plane geometry are provided below. No gauge tolerance, sealing or compatibility approval.",
     "sources": [
       "https://www.noramark.com/resources/charts/npt-pipe-thread-dimensions/",
       "https://www.swagelok.com/downloads/webcatalogs/EN/MS-13-77.pdf"
@@ -252,7 +252,7 @@ export const pipePresets=[
     "path": "/threads/1-npt/",
     "name": "1 NPT",
     "tpi": 11.5,
-    "scope": "Nominal identification and pitch only. No gauge-plane diameter, engagement, tolerance or compatibility approval.",
+    "scope": "Nominal identification and basic reference-plane geometry are provided below. No gauge tolerance, sealing or compatibility approval.",
     "sources": [
       "https://www.noramark.com/resources/charts/npt-pipe-thread-dimensions/",
       "https://www.swagelok.com/downloads/webcatalogs/EN/MS-13-77.pdf"
@@ -264,7 +264,7 @@ export const pipePresets=[
     "path": "/threads/1-1-4-npt/",
     "name": "1 1/4 NPT",
     "tpi": 11.5,
-    "scope": "Nominal identification and pitch only. No gauge-plane diameter, engagement, tolerance or compatibility approval.",
+    "scope": "Nominal identification and basic reference-plane geometry are provided below. No gauge tolerance, sealing or compatibility approval.",
     "sources": [
       "https://www.noramark.com/resources/charts/npt-pipe-thread-dimensions/",
       "https://www.swagelok.com/downloads/webcatalogs/EN/MS-13-77.pdf"
@@ -276,7 +276,7 @@ export const pipePresets=[
     "path": "/threads/1-1-2-npt/",
     "name": "1 1/2 NPT",
     "tpi": 11.5,
-    "scope": "Nominal identification and pitch only. No gauge-plane diameter, engagement, tolerance or compatibility approval.",
+    "scope": "Nominal identification and basic reference-plane geometry are provided below. No gauge tolerance, sealing or compatibility approval.",
     "sources": [
       "https://www.noramark.com/resources/charts/npt-pipe-thread-dimensions/",
       "https://www.swagelok.com/downloads/webcatalogs/EN/MS-13-77.pdf"
@@ -288,7 +288,7 @@ export const pipePresets=[
     "path": "/threads/2-1-2-npt/",
     "name": "2 1/2 NPT",
     "tpi": 8,
-    "scope": "Nominal identification and pitch only. No gauge-plane diameter, engagement, tolerance or compatibility approval.",
+    "scope": "Nominal identification and basic reference-plane geometry are provided below. No gauge tolerance, sealing or compatibility approval.",
     "sources": [
       "https://www.noramark.com/resources/charts/npt-pipe-thread-dimensions/",
       "https://www.swagelok.com/downloads/webcatalogs/EN/MS-13-77.pdf"

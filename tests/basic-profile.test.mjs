@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {bspGeometry,acmeGeometry} from '../src/engineering-reference.mjs';
+test('ACME independent basic example',()=>{const v=acmeGeometry(.5,10,1);assert.equal(v.p,.1);assert.equal(v.pitchDiameter,.45);assert.equal(v.basicMinor,.4);assert.equal(v.height,.05);assert.equal(acmeGeometry(.5,10,2).lead,.2);assert.throws(()=>acmeGeometry(.1,10,1));assert.throws(()=>acmeGeometry(.5,10,1.5));});
+test('BSP selected reference dimensions',()=>{const r=bspGeometry('1/4');assert.equal(r.major,13.157);assert.ok(Math.abs(r.pitchDiameter-12.301)<.001);assert.ok(Math.abs(r.minor-11.445)<.001);const q=bspGeometry('1/2');assert.ok(Math.abs(q.minor-18.631)<.001);assert.throws(()=>bspGeometry('999'))});
