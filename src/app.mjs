@@ -57,3 +57,6 @@ trigger.addEventListener('click',openQuick);quick.querySelector('#close-quick').
 
 import {initWorkspace} from './workspace.mjs';
 initWorkspace();
+
+import {initLibrary} from './library-ui.mjs';
+initLibrary();
