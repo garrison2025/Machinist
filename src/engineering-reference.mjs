@@ -44,6 +44,41 @@ export function acmeWire(tpi,wire,value,direction){
  return {pitch:p,bestWire:best,pitchDiameter:e,measurement:m,leadAngle:angle};
 }
 
+/** Independent unrounded UN class model, normal UNC/UNF engagement basis LE=D.
+ * Scope: nominal dimensions supplied by user, not a designation/class certificate.
+ * No external root limits, plating, special LE or standard rounding. Internal minor range is an unrounded historical-formula estimate. */
+export function unifiedClassEstimate(d,tpi,grade){
+ if(![d,tpi].every(x=>typeof x==='number'&&Number.isFinite(x))||d<.086||d>1||!Number.isInteger(tpi)||tpi<8||tpi>56||!['2','3'].includes(grade))throw Error('Reference scope: 0.086–1 in, 8–56 integer TPI, class 2 or 3');
+ const p=1/tpi,mid=d-3*Math.sqrt(3)*p/8,minor=d-5*Math.sqrt(3)*p/8;
+ if(minor<=0||d/p<3)throw Error('Outside the supported basic profile proportions');
+ const base=.0015*Math.cbrt(d)+.0015*Math.sqrt(d)+.015*Math.cbrt(p*p),allowance=grade==='2'?.3*base:0;
+ const extTol=base*(grade==='2'?1:.75),intTol=base*(grade==='2'?1.3:.975),majorTol=.06*Math.cbrt(p*p);
+ const externalMajor=[d-allowance-majorTol,d-allowance],externalPitch=[mid-allowance-extTol,mid-allowance],internalPitch=[mid,mid+intTol];
+ if(externalMajor[0]<=externalPitch[1]||externalPitch[0]<=0)throw Error('Unsupported calculated profile');
+ const small=.05*Math.cbrt(p*p)+.03*p/d-.002,lowerWidth=grade==='2'?.25*p-.4*p*p:tpi>=13?.23*p-1.5*p*p:.12*p;
+ const minorWidth=grade==='2'&&d>=.25?lowerWidth:Math.min(.394*p,Math.max(lowerWidth,small));
+ const internalMinor=[minor,minor+minorWidth];
+ return {p,engagement:d,basicPitch:mid,base,allowance,externalMajor,externalPitch,internalPitch,internalMinor,minorWidth};
+}
+/** Observed L1 datum offset, a positional comparison only, not part or gage certification.
+ * Signed offset follows the shop's selected positive axial convention. */
+export function nptObservedL1(slug,mode,value){
+ if(!['turns','in','mm'].includes(mode)||typeof value!=='number'||!Number.isFinite(value))throw Error('Enter a finite signed observation and valid unit');
+ const r=nptGeometry(slug),turns=mode==='turns'?value:mode==='in'?value/r.p:value/(r.p*25.4);
+ if(Math.abs(turns)>10)throw Error('Observation outside ±10-turn display range; verify measurement');
+ // Snap only machine-epsilon conversion drift at the one-turn boundary, not measurement uncertainty.
+ const normalized=Math.abs(Math.abs(turns)-1)<=4*Number.EPSILON?Math.sign(turns):turns;
+ return {turns:normalized,axial:normalized*r.p,diameterChange:normalized*r.p/16,within:Math.abs(normalized)<=1,remainingTurns:1-Math.abs(normalized)};
+}
+/** Independent unrounded ISO metric grade 6H/6g geometry estimate.
+ * Historical width relationships, not current normative limits; no engagement qualification. */
+export function metricClassEstimate(d,p){
+ if(![d,p].every(x=>typeof x==='number'&&Number.isFinite(x))||d<1.6||d>22.4||p<.35||p>2.5||p>.8&&p<1||d<=1.082532*p)throw Error('Supported estimate: 1.6–22.4 mm, pitch 0.35–0.8 or 1–2.5 mm');
+ const bands=[1.4,2.8,5.6,11.2,22.4],i=bands.findIndex((v,i)=>i>0&&d<=v),mean=Math.sqrt(bands[i-1]*bands[i]);
+ const es=-(15+11*p)/1000,mid=d-3*Math.sqrt(3)*p/8,minor=d-5*Math.sqrt(3)*p/8;
+ const td=(180*p**(2/3)-3.15/Math.sqrt(p))/1000,td2=90*p**.4*mean**.1/1000,TD1=(p<=.8?433*p-190*p**1.22:230*p**.7)/1000,TD2=1.32*td2;
+ return {band:[bands[i-1],bands[i]],mean,es,externalMajor:[d+es-td,d+es],externalPitch:[mid+es-td2,mid+es],internalMinor:[minor,minor+TD1],internalPitch:[mid,mid+TD2]};
+}
  // Selected individually cross-checked factual limits, not a comprehensive standards table.
  // Bossard 2025 p97 and ELESA+GANTER technical data / Fabdigit, normal engagement.
  export const metricCheckpoints=[

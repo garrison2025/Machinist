@@ -254,6 +254,31 @@
       "title": "US Copyright Office facts and methods",
       "url": "https://www.copyright.gov/help/faq/faq-protect.html",
       "status": "Individual facts and mathematical methods are distinct from protected expression and compilations. Not a legal determination covering all data or jurisdictions."
+    },
+    {
+      "title": "Independent Unified class 2/3 arithmetic",
+      "url": "https://waldengage.com/tools/pitch-diameter-calculator/",
+      "status": "Formula explanation cross-checked with C&W Manufacturing public 1/4-20 worked example. 176 comparisons against 22 existing reference sizes; maximum absolute discrepancy 0.0001073493 in, NOT exact table reproduction. Independent unrounded estimate, not inspection limits. Standard rounding, internal minor and root, coatings and special engagement excluded; complete rights and class certification remain pending."
+    },
+    {
+      "title": "Independent UNC worked example",
+      "url": "https://cw-mfg.com/resources/unified-thread-calculator",
+      "status": "1/4-20: 2A major 0.2408–0.2489, 2A pitch 0.2127–0.2164 and 2B pitch 0.2175–0.2224 in. Unrounded 2A major lower estimate displays 0.2407 versus staged-rounded 0.2408; the other five endpoints display the published values to four decimal places. Approximate formula only."
+    },
+    {
+      "title": "Observed NPT L1 datum comparison",
+      "url": "https://vermontgage.com/support/detail/npt-taper-pipe-thread-inspection",
+      "status": "Adds signed measured axial or turn offset comparison against ordinary +/-1 turn datum position; no complete part acceptance, gage calibration, or pressure rating."
+    },
+    {
+      "title": "Current metric standards and independent width model",
+      "url": "https://www.roymech.co.uk/Useful_Tables/Screws/iso-metric-thread-tolerances/",
+      "status": "Historical continuous grade-6 width relationships and geometric mean diameter bands; all 13 existing combinations have an estimate. ISO 965-1:2026 current scope https://www.iso.org/standard/87889.html; estimates are NOT normative rounded table limits or engagement qualification."
+    },
+    {
+      "title": "Unified internal minor historical formula",
+      "url": "https://studylib.net/doc/27511551/asme-b1.1-2003",
+      "status": "5.8.2(c), class 2B and 3B at normal engagement, independent unrounded formula implementation; current edition and final rounding not certified. C&W 1/4-20 class 2B sample used as comparison."
     }
   ]
 }
