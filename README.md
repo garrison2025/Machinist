@@ -33,3 +33,5 @@ V3.9: ACME ideal geometry, seven selected BSP basic dimensions, fractional-inch 
 V4.0: existing 22 Unified sizes now have class 2/3 pitch diameter references, 15 hole/shaft classes, separate soft-steel HRB/HV/HBS interpolation. No route expansion or runtime dependency. Reference rights and actual production domain/ads remain unapproved; direct HRB/HRC and full standard limits not asserted.
 
 Current 2026-12-01: independent limited public calculations, rights isolation in both public profiles, explicit candidate reviews and local reference exports; no complete automatic standard tables. Formal origin, indexing, live ads and remaining external acceptance still pending. See docs/final-release-readiness.md.
+
+SEO/GEO policy and release checks: [docs/seo-geo-acceptance.md](docs/seo-geo-acceptance.md). Preview stays noindex; production requires the confirmed custom domain and explicit route approvals.
