@@ -269,6 +269,16 @@
       "title": "Observed NPT L1 datum comparison",
       "url": "https://vermontgage.com/support/detail/npt-taper-pipe-thread-inspection",
       "status": "Adds signed measured axial or turn offset comparison against ordinary +/-1 turn datum position; no complete part acceptance, gage calibration, or pressure rating."
+    },
+    {
+      "title": "Current metric standards and independent width model",
+      "url": "https://www.roymech.co.uk/Useful_Tables/Screws/iso-metric-thread-tolerances/",
+      "status": "Historical continuous grade-6 width relationships and geometric mean diameter bands; all 13 existing combinations have an estimate. ISO 965-1:2026 current scope https://www.iso.org/standard/87889.html; estimates are NOT normative rounded table limits or engagement qualification."
+    },
+    {
+      "title": "Unified internal minor historical formula",
+      "url": "https://studylib.net/doc/27511551/asme-b1.1-2003",
+      "status": "5.8.2(c), class 2B and 3B at normal engagement, independent unrounded formula implementation; current edition and final rounding not certified. C&W 1/4-20 class 2B sample used as comparison."
     }
   ]
 }
