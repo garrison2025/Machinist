@@ -8,7 +8,7 @@ const extra=[[-6,2,4],[-10,4,8],[-13,6,10],[-16,7,12],[-20,8,15],[-25,9,17],[-30
 export const references=['https://shopmath.org/charts/iso-tolerances','https://calibr.pro/tables/iso-tolerance-chart/','https://normtorial.com/iso-286-fits/'];
 export function fitLookup(size,hole,shaft){
  if(typeof size!=='number'||!Number.isFinite(size)||size<=0||size>500||!holeClasses.includes(hole)||!shaftClasses.includes(shaft))throw Error('Supported scope: positive nominal size up to 500 mm, H6–H9 and h6–h9/f7/g6/js6/k6/m6/n6/p6.');
- const i=bands.findIndex(b=>size<=b[0]),b=bands[i],w=b[Number(hole[1])-5],sw=b[Number(shaft[1])-5];
+ const i=bands.findIndex(b=>size<=b[0]),b=bands[i],w=b[Number(hole[1])-5],sw=b[Number(shaft.at(-1))-5];
  let sl,su;switch(shaft[0]){case 'h':sl=-sw;su=0;break;case 'g':su=b[5];sl=su-sw;break;case 'k':sl=b[6];su=sl+sw;break;case 'p':sl=b[7];su=sl+sw;break;case 'f':su=extra[i][0];sl=su-sw;break;case 'j':sl=-sw/2;su=sw/2;break;case 'm':sl=extra[i][1];su=sl+sw;break;case 'n':sl=extra[i][2];su=sl+sw;break;}
  if(size+sl/1000<=0)throw Error('Calculated shaft limit is not positive; check applicability of this nominal size.');
  const min=su===0?0:-su,max=w-sl;return {lowerBand:i?bands[i-1][0]:0,upperBand:b[0],hole,shaft,holeDeviations:[0,w],shaftDeviations:[sl,su],holeLimits:[size,size+w/1000],shaftLimits:[size+sl/1000,size+su/1000],clearance:[min,max],type:min===0&&max===0?'Line-to-line':min>=0?'Clearance (zero boundary included)':max<=0?'Interference (zero boundary included)':'Transition'};
