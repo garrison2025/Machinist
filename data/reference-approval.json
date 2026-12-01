@@ -263,7 +263,7 @@
     {
       "title": "Independent UNC worked example",
       "url": "https://cw-mfg.com/resources/unified-thread-calculator",
-      "status": "1/4-20: 2A major 0.2408–0.2489, 2A pitch 0.2127–0.2164 and 2B pitch 0.2175–0.2224 in. Compared at published precision; approximate formula only."
+      "status": "1/4-20: 2A major 0.2408–0.2489, 2A pitch 0.2127–0.2164 and 2B pitch 0.2175–0.2224 in. Unrounded 2A major lower estimate displays 0.2407 versus staged-rounded 0.2408; the other five endpoints display the published values to four decimal places. Approximate formula only."
     },
     {
       "title": "Observed NPT L1 datum comparison",

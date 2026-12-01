@@ -63,7 +63,9 @@ export function nptObservedL1(slug,mode,value){
  if(!['turns','in','mm'].includes(mode)||typeof value!=='number'||!Number.isFinite(value))throw Error('Enter a finite signed observation and valid unit');
  const r=nptGeometry(slug),turns=mode==='turns'?value:mode==='in'?value/r.p:value/(r.p*25.4);
  if(Math.abs(turns)>10)throw Error('Observation outside ±10-turn display range; verify measurement');
- return {turns,axial:turns*r.p,diameterChange:turns*r.p/16,within:Math.abs(turns)<=1,remainingTurns:1-Math.abs(turns)};
+ // Snap only machine-epsilon conversion drift at the one-turn boundary, not measurement uncertainty.
+ const normalized=Math.abs(Math.abs(turns)-1)<=4*Number.EPSILON?Math.sign(turns):turns;
+ return {turns:normalized,axial:normalized*r.p,diameterChange:normalized*r.p/16,within:Math.abs(normalized)<=1,remainingTurns:1-Math.abs(normalized)};
 }
  // Selected individually cross-checked factual limits, not a comprehensive standards table.
  // Bossard 2025 p97 and ELESA+GANTER technical data / Fabdigit, normal engagement.
