@@ -7,3 +7,5 @@ Second increment: 21 cross-referenced nominal UNC/UNF size previews, basic calcu
 Third increment: 11 enhanced formula modes inside the existing 32 tools, including ideal three-wire, H/h user-supplied widths, chip thinning, ball geometry, power/torque, reverse circle, manual taper, and conversion. Graphics for bolt circle, tolerance-zone and fit limits. These are not full standard lookup modes or production/competitor acceptance.
 
 Fourth increment: all 22 high-value candidate routes now generated as noindex previews, including five source-linked thread series references and in-tab result comparison. Candidate page presence does not imply approved dimensional tables, SEO intent review, or production release.
+
+Browser CI: Playwright Chromium installed only in CI, desktop/mobile route and form checks, no third-party requests, screenshots uploaded. Browser acceptance is separate from real-device and independent engineering reference testing.
