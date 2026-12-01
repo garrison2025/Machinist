@@ -2,6 +2,7 @@ import {fieldUnit,imperialLabel,displayValue,nativeValue,resultView,csvReport} f
 const states=new WeakMap();
 const inputs=f=>[...f.querySelectorAll('input[name],select[name]')];
 export const getState=f=>states.get(f);
+export function setNativeInputs(f,raw){const st=states.get(f);if(!st)return;for(const field of st.spec.inputs){if(!Object.hasOwn(raw,field.id))continue;const e=f.elements.namedItem(field.id),v=Number(raw[field.id]);if(!e||!Number.isFinite(v))continue;e.value=String(displayValue(field,v,st.imperial));st.snap.delete(field.id);if(st.imperial&&fieldUnit(field))st.snap.set(field.id,{native:v,display:e.value})}f.dispatchEvent(new Event('input',{bubbles:true}))}
 export const nativeInputs=f=>{const st=states.get(f),raw=Object.fromEntries(new FormData(f));if(!st)return raw;for(const field of st.spec.inputs){const e=f.elements.namedItem(field.id),snap=st.snap.get(field.id);if(st.imperial&&fieldUnit(field))raw[field.id]=snap&&snap.display===e.value?snap.native:nativeValue(field,e.value,true)}return raw};
 export const displayInputs=(f,spec)=>spec.inputs.map(x=>{const e=f.elements.namedItem(x.id),label=e?.id?f.querySelector('label[for="'+e.id+'"]'):null;const text=label?.textContent||[...e?.parentElement?.childNodes||[]].find(n=>n.nodeType===3)?.textContent||(states.get(f)?.imperial?imperialLabel(x):x.label);return [text,e?.tagName==='SELECT'?e.selectedOptions[0]?.textContent:e?.value??'']});
 export const shownResults=(f,rows)=>resultView(rows,!!states.get(f)?.imperial);

@@ -13,3 +13,5 @@ Browser CI: Playwright Chromium installed only in CI, desktop/mobile route and f
 UI V3: Modern Industrial Workbench. New home, six work centers, featured tools, searchable/filterable library, responsive navigation, sticky desktop input panel, live result dashboard, schematic diagrams, mobile actions, and persisted theme. Calculations, candidate routes, noindex and data gates remain unchanged. No added runtime dependencies.
 
 V3.1: global quick search, per-form metric/imperial input adapter preserving native values, actual enum selects, CSV export. Fixed-unit tools and unsupported compound-unit forms retain labeled native units. No formula engine or SEO gates changed.
+
+V3.2: linked nominal thread presets from existing 21 reference pages, native-unit batch calculation for 28 tools, CSV export, compact field grids, advanced-mode shortcuts, and added schematic geometry views. No additional standard tables or release approval.
