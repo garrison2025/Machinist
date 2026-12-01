@@ -60,6 +60,27 @@ export function unifiedClassEstimate(d,tpi,grade){
  const internalMinor=[minor,minor+minorWidth];
  return {p,engagement:d,basicPitch:mid,base,allowance,externalMajor,externalPitch,internalPitch,internalMinor,minorWidth};
 }
+/** Staged inch rounding model described in the public C&W worked example.
+ * Independently calculated; four selected reference endpoints disagree by 0.0001 in.
+ * It is not a certified reproduction of the current standard. */
+export function unifiedStagedEstimate(d,tpi,grade){
+ const r=unifiedClassEstimate(d,tpi,grade),round=(x,n)=>Math.round(x*10**n)/10**n;
+ const base=round(r.base,6),mid=round(r.basicPitch,4),allowance=grade==='2'?round(.3*base,4):0;
+ const majorWidth=round(.06*Math.cbrt(r.p*r.p),4),extTol=base*(grade==='2'?1:.75),intTol=base*(grade==='2'?1.3:.975);
+ const externalMajor=[round(d-allowance-majorWidth,4),round(d-allowance,4)];
+ const externalPitch=[round(mid-allowance-extTol,4),round(mid-allowance,4)];
+ const internalPitch=[mid,round(mid+intTol,4)];
+ return {...r,base,basicPitch:mid,allowance,externalMajor,externalPitch,internalPitch};
+}
+/** Compare actual gauge dimensions to user-supplied signed tolerances in the same unit.
+ * This is only a numerical interval comparison, not automatic standard/gage approval. */
+export function gaugeIntervalCheck(nominal,lowerDeviation,upperDeviation,measured){
+ if(![nominal,lowerDeviation,upperDeviation,measured].every(x=>typeof x==='number'&&Number.isFinite(x))||nominal<=0||measured<=0||lowerDeviation>upperDeviation)throw Error('Enter positive nominal and measured dimensions and ordered signed deviations');
+ const lower=nominal+lowerDeviation,upper=nominal+upperDeviation;
+ if(lower<=0||!Number.isFinite(upper))throw Error('Invalid dimensional limits');
+ const delta=measured-nominal,lowMargin=measured-lower,highMargin=upper-measured;
+ return {lower,upper,delta,lowMargin,highMargin,within:measured>=lower&&measured<=upper};
+}
 /** Observed L1 datum offset, a positional comparison only, not part or gage certification.
  * Signed offset follows the shop's selected positive axial convention. */
 export function nptObservedL1(slug,mode,value){

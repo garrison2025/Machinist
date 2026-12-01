@@ -1,0 +1,701 @@
+{
+  "date": "2026-12-01",
+  "method": "V2.2 supplied historical US Semrush data, page-cluster public search evidence; no geo-controlled US ranking or live competitor operation asserted",
+  "records": [
+    {
+      "keyword": "6-32 major dia",
+      "target": "/threads/6-32-unc/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 344",
+      "publicClusterEvidence": [
+        "https://lcamic.com/technical-resources/thread-specification/6-32-unc-thread-dimensions",
+        "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm"
+      ],
+      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "major diameter of 6-32",
+      "target": "/threads/6-32-unc/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 482",
+      "publicClusterEvidence": [
+        "https://lcamic.com/technical-resources/thread-specification/6-32-unc-thread-dimensions",
+        "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm"
+      ],
+      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "6-32 major diameter",
+      "target": "/threads/6-32-unc/",
+      "decision": "MAP",
+      "originalMetricsSource": "2026-12-01 SERP screenshot",
+      "publicClusterEvidence": [
+        "https://lcamic.com/technical-resources/thread-specification/6-32-unc-thread-dimensions",
+        "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm"
+      ],
+      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "6 32 major diameter",
+      "target": "/threads/6-32-unc/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 457",
+      "publicClusterEvidence": [
+        "https://lcamic.com/technical-resources/thread-specification/6-32-unc-thread-dimensions",
+        "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm"
+      ],
+      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "major diameter 6-32",
+      "target": "/threads/6-32-unc/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 593",
+      "publicClusterEvidence": [
+        "https://lcamic.com/technical-resources/thread-specification/6-32-unc-thread-dimensions",
+        "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm"
+      ],
+      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "slip fit tolerance",
+      "target": "/tools/clearance-fit-calculator/",
+      "decision": "MAP",
+      "originalMetricsSource": "2026-12-01 SERP screenshot",
+      "publicClusterEvidence": [
+        "https://machiningcharts.com/fits/slip-fit/",
+        "https://www.noramark.com/resources/fit-tolerance-calculator/"
+      ],
+      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "concentricity gdt",
+      "target": "/reference/concentricity/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 572",
+      "publicClusterEvidence": [
+        "https://www.gdandtbasics.com/concentricity-and-asme2018/",
+        "https://coplain.com/tools/gdt-symbols/concentricity"
+      ],
+      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "h6 tolerance",
+      "target": "/fits/h6/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 366",
+      "publicClusterEvidence": [
+        "https://cncvia.com/en/tools/fits/",
+        "https://calibr.pro/tables/iso-tolerance-chart/"
+      ],
+      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "acme thread specifications",
+      "target": "/threads/acme/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 112",
+      "publicClusterEvidence": [
+        "https://threadcalc.com/calculator/acme/",
+        "https://webmachinist.net/acmethreadsthreadingcalculator.html"
+      ],
+      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "acme thread dimensions",
+      "target": "/threads/acme/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 599",
+      "publicClusterEvidence": [
+        "https://threadcalc.com/calculator/acme/",
+        "https://webmachinist.net/acmethreadsthreadingcalculator.html"
+      ],
+      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "h7 hole tolerance",
+      "target": "/fits/h7/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 367",
+      "publicClusterEvidence": [
+        "https://www.noramark.com/resources/fit-tolerance-calculator/",
+        "https://drawcad.org/iso-fit-calculator"
+      ],
+      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "h7 tolerance",
+      "target": "/fits/h7/",
+      "decision": "MAP",
+      "originalMetricsSource": "2026-12-01 SERP screenshot",
+      "publicClusterEvidence": [
+        "https://www.noramark.com/resources/fit-tolerance-calculator/",
+        "https://drawcad.org/iso-fit-calculator"
+      ],
+      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "tolerance h7",
+      "target": "/fits/h7/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 391",
+      "publicClusterEvidence": [
+        "https://www.noramark.com/resources/fit-tolerance-calculator/",
+        "https://drawcad.org/iso-fit-calculator"
+      ],
+      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "10 32 major diameter",
+      "target": "/threads/10-32-unf/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 146",
+      "publicClusterEvidence": [
+        "https://lcamic.com/technical-resources/thread-specification/10-32-unf-thread-dimensions",
+        "https://mlc.org.uk/guides/10-32-screw-dimensions"
+      ],
+      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "10-32 thread size",
+      "target": "/threads/10-32-unf/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 782",
+      "publicClusterEvidence": [
+        "https://lcamic.com/technical-resources/thread-specification/10-32-unf-thread-dimensions",
+        "https://mlc.org.uk/guides/10-32-screw-dimensions"
+      ],
+      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "10-32 unf",
+      "target": "/threads/10-32-unf/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 175",
+      "publicClusterEvidence": [
+        "https://lcamic.com/technical-resources/thread-specification/10-32-unf-thread-dimensions",
+        "https://mlc.org.uk/guides/10-32-screw-dimensions"
+      ],
+      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "metal removal rate",
+      "target": "/tools/metal-removal-rate-calculator/",
+      "decision": "MAP",
+      "originalMetricsSource": "2026-12-01 SERP screenshot",
+      "publicClusterEvidence": [
+        "https://www.machiningdoctor.com/calculators/metal-removal-rate/",
+        "https://webmachinist.net/metalremovalratecalculators.html"
+      ],
+      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "metal removal rate formula",
+      "target": "/tools/metal-removal-rate-calculator/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 694",
+      "publicClusterEvidence": [
+        "https://www.machiningdoctor.com/calculators/metal-removal-rate/",
+        "https://webmachinist.net/metalremovalratecalculators.html"
+      ],
+      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "tolerance h8",
+      "target": "/fits/h8/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 954",
+      "publicClusterEvidence": [
+        "https://cncvia.com/en/tools/fits/",
+        "https://calibr.pro/tables/iso-tolerance-chart/"
+      ],
+      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "20x1 5",
+      "target": null,
+      "decision": "HOLD_INTENT",
+      "originalMetricsSource": "Original report row 131",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": ".5/2.75",
+      "target": null,
+      "decision": "HOLD_INTENT",
+      "originalMetricsSource": "Original report row 962",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "stellite",
+      "target": null,
+      "decision": "EXCLUDE_SCOPE",
+      "originalMetricsSource": "Original report row 426",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "haynes 188",
+      "target": null,
+      "decision": "EXCLUDE_SCOPE",
+      "originalMetricsSource": "Original report row 952",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "stellite 6",
+      "target": null,
+      "decision": "EXCLUDE_SCOPE",
+      "originalMetricsSource": "Original report row 983",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "g00",
+      "target": null,
+      "decision": "EXCLUDE_SCOPE",
+      "originalMetricsSource": "Original report row 37",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "8 32 thread",
+      "target": "/threads/8-32-unc/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 66",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "8-32 unc",
+      "target": "/threads/8-32-unc/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 878",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "8 32 unc",
+      "target": "/threads/8-32-unc/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 542",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "4-40 thread size",
+      "target": "/threads/4-40-unc/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 529",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "bsp 1/4 dimensions",
+      "target": "/threads/bsp/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 405",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "1 4 bspt thread size",
+      "target": "/threads/1-4-bspt/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 913",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "drill feed speed calculator",
+      "target": "/tools/drilling-calculator/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 829",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "drill spindle speed calculator",
+      "target": "/tools/drilling-calculator/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 126",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "drill feed and speed calculator",
+      "target": "/tools/drilling-calculator/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 718",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "drill speed and feed calculator",
+      "target": "/tools/drilling-calculator/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 219",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "drill feed rate calculator",
+      "target": "/tools/drilling-calculator/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 605",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "drill feeds and speeds calculator",
+      "target": "/tools/drilling-calculator/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 386",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "cutting speed feed",
+      "target": "/tools/speeds-and-feeds-calculator/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 181",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "feeds and speeds",
+      "target": "/tools/speeds-and-feeds-calculator/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 612",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "speed feed calculator",
+      "target": "/tools/speeds-and-feeds-calculator/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 99",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "feeds and speeds calculator",
+      "target": "/tools/speeds-and-feeds-calculator/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 197",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "cutting speeds and feeds calculator",
+      "target": "/tools/speeds-and-feeds-calculator/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 458",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "speeds and feeds calculator",
+      "target": "/tools/speeds-and-feeds-calculator/",
+      "decision": "MAP",
+      "originalMetricsSource": "2026-12-01 SERP screenshot",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "hrc hardness",
+      "target": "/tools/hardness-conversion-calculator/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 356",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "1/2-20 thread",
+      "target": "/threads/1-2-20-unf/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 963",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "press fit tolerance chart",
+      "target": "/fits/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 888",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "hole shaft tolerance chart",
+      "target": "/fits/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 787",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "hole and shaft tolerance chart",
+      "target": "/fits/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 685",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "inches in fraction",
+      "target": "/tools/inch-fraction-calculator/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 530",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "inches to fractions",
+      "target": "/tools/inch-fraction-calculator/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 276",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "inches fractions",
+      "target": "/tools/inch-fraction-calculator/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 657",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "inches to fraction",
+      "target": "/tools/inch-fraction-calculator/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 543",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "inches decimal to fraction",
+      "target": "/tools/inch-fraction-calculator/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 58",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "inches in decimals to inches in fractions",
+      "target": "/tools/inch-fraction-calculator/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 554",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "decimal inches to inches",
+      "target": "/tools/inch-fraction-calculator/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 326",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "3 4 16 thread",
+      "target": "/threads/3-4-16-unf/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 172",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "unef thread",
+      "target": "/threads/unef/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 331",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    },
+    {
+      "keyword": "buttress threads",
+      "target": "/threads/buttress/",
+      "decision": "MAP",
+      "originalMetricsSource": "Original report row 335",
+      "publicClusterEvidence": [],
+      "evidenceScope": "prior plan mapping only",
+      "usTopTenVerified": false,
+      "competitorInteractionVerified": false,
+      "indexApproved": false
+    }
+  ]
+}
