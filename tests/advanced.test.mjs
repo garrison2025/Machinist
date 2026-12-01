@@ -1,0 +1,10 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {modes,runAdvanced} from '../src/advanced.mjs';
+const m=id=>modes.find(x=>x.id===id),v=(id,o,i=0)=>runAdvanced(m(id),o)[i].value,near=(a,b)=>assert.ok(Math.abs(a-b)<1e-8*Math.max(1,Math.abs(b)),a+' != '+b);
+for(const s of modes)test('advanced '+s.id,()=>{let o=Object.fromEntries(s.inputs.map(f=>[f.id,f.value]));assert.ok(runAdvanced(s,o).length);assert.throws(()=>runAdvanced(s,{...o,[s.inputs[0].id]:''}))});
+test('wire nominal ideal',()=>near(v('three-wire',{p:1,e:9,w:1/Math.sqrt(3),m:10}),9+Math.sqrt(3)/2));
+test('chip thinning 10% engagement',()=>near(v('radial-thinning',{d:10,ae:1,fz:.1,target:.06},1),.6));
+test('ball diameter',()=>near(v('ball-effective',{d:10,ap:5}),10));
+test('power estimate',()=>near(v('power-torque',{q:60,kc:1000,n:1000,eff:1}),1));
+test('three point circle',()=>near(v('circle-reverse',{x1:50,y1:0,x2:0,y2:50,x3:-50,y3:0},2),100));
+test('reject collinear circle',()=>assert.throws(()=>v('circle-reverse',{x1:0,y1:0,x2:1,y2:1,x3:2,y3:2})));
+test('hole and shaft basis',()=>near(v('hole-shaft-basis',{d:25,h:.021,s:.013},5),.034));
