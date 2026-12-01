@@ -254,6 +254,21 @@
       "title": "US Copyright Office facts and methods",
       "url": "https://www.copyright.gov/help/faq/faq-protect.html",
       "status": "Individual facts and mathematical methods are distinct from protected expression and compilations. Not a legal determination covering all data or jurisdictions."
+    },
+    {
+      "title": "Independent Unified class 2/3 arithmetic",
+      "url": "https://waldengage.com/tools/pitch-diameter-calculator/",
+      "status": "Formula explanation cross-checked with C&W Manufacturing public 1/4-20 worked example. 176 comparisons against 22 existing reference sizes; maximum absolute discrepancy 0.0001073493 in, NOT exact table reproduction. Independent unrounded estimate, not inspection limits. Standard rounding, internal minor and root, coatings and special engagement excluded; complete rights and class certification remain pending."
+    },
+    {
+      "title": "Independent UNC worked example",
+      "url": "https://cw-mfg.com/resources/unified-thread-calculator",
+      "status": "1/4-20: 2A major 0.2408–0.2489, 2A pitch 0.2127–0.2164 and 2B pitch 0.2175–0.2224 in. Compared at published precision; approximate formula only."
+    },
+    {
+      "title": "Observed NPT L1 datum comparison",
+      "url": "https://vermontgage.com/support/detail/npt-taper-pipe-thread-inspection",
+      "status": "Adds signed measured axial or turn offset comparison against ordinary +/-1 turn datum position; no complete part acceptance, gage calibration, or pressure rating."
     }
   ]
 }

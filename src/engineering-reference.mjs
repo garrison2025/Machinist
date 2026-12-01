@@ -44,6 +44,27 @@ export function acmeWire(tpi,wire,value,direction){
  return {pitch:p,bestWire:best,pitchDiameter:e,measurement:m,leadAngle:angle};
 }
 
+/** Independent unrounded UN class model, normal UNC/UNF engagement basis LE=D.
+ * Scope: nominal dimensions supplied by user, not a designation/class certificate.
+ * No internal minor or external root limits, plating, special LE or standard rounding. */
+export function unifiedClassEstimate(d,tpi,grade){
+ if(![d,tpi].every(x=>typeof x==='number'&&Number.isFinite(x))||d<.086||d>1||!Number.isInteger(tpi)||tpi<8||tpi>56||!['2','3'].includes(grade))throw Error('Reference scope: 0.086–1 in, 8–56 integer TPI, class 2 or 3');
+ const p=1/tpi,mid=d-3*Math.sqrt(3)*p/8,minor=d-5*Math.sqrt(3)*p/8;
+ if(minor<=0||d/p<3)throw Error('Outside the supported basic profile proportions');
+ const base=.0015*Math.cbrt(d)+.0015*Math.sqrt(d)+.015*Math.cbrt(p*p),allowance=grade==='2'?.3*base:0;
+ const extTol=base*(grade==='2'?1:.75),intTol=base*(grade==='2'?1.3:.975),majorTol=.06*Math.cbrt(p*p);
+ const externalMajor=[d-allowance-majorTol,d-allowance],externalPitch=[mid-allowance-extTol,mid-allowance],internalPitch=[mid,mid+intTol];
+ if(externalMajor[0]<=externalPitch[1]||externalPitch[0]<=0)throw Error('Unsupported calculated profile');
+ return {p,engagement:d,basicPitch:mid,base,allowance,externalMajor,externalPitch,internalPitch};
+}
+/** Observed L1 datum offset, a positional comparison only, not part or gage certification.
+ * Signed offset follows the shop's selected positive axial convention. */
+export function nptObservedL1(slug,mode,value){
+ if(!['turns','in','mm'].includes(mode)||typeof value!=='number'||!Number.isFinite(value))throw Error('Enter a finite signed observation and valid unit');
+ const r=nptGeometry(slug),turns=mode==='turns'?value:mode==='in'?value/r.p:value/(r.p*25.4);
+ if(Math.abs(turns)>10)throw Error('Observation outside ±10-turn display range; verify measurement');
+ return {turns,axial:turns*r.p,diameterChange:turns*r.p/16,within:Math.abs(turns)<=1,remainingTurns:1-Math.abs(turns)};
+}
  // Selected individually cross-checked factual limits, not a comprehensive standards table.
  // Bossard 2025 p97 and ELESA+GANTER technical data / Fabdigit, normal engagement.
  export const metricCheckpoints=[

@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-01",
+  "scope": "UN class 2/3 independent unrounded estimates; 176 endpoint comparisons against existing manufacturer-based reference checkpoints. No table-equivalence claim.",
+  "maxDifferenceIn": 0.00010734929397016035,
+  "referenceCount": 22,
+  "comparisons": 176,
+  "liveCompetitorInteractiveVerified": false,
+  "productionClassDataApproved": false,
+  "sourceUrls": [
+    "https://waldengage.com/tools/pitch-diameter-calculator/",
+    "https://cw-mfg.com/resources/unified-thread-calculator",
+    "https://vermontgage.com/support/detail/npt-taper-pipe-thread-inspection"
+  ]
+}
