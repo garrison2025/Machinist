@@ -1,0 +1,55 @@
+{
+  "reviewDate": "2026-12-01",
+  "nominal": [
+    {
+      "name": "1 1/4-7 UNC",
+      "d": 1.25,
+      "tpi": 7,
+      "sources": [
+        "https://www.micro-components.com/resources/threads/size/1-1-4-in-7-unc/",
+        "https://www.efunda.com/designstandards/screws/unified.cfm"
+      ]
+    },
+    {
+      "name": "1 1/4-12 UNF",
+      "d": 1.25,
+      "tpi": 12,
+      "sources": [
+        "https://www.m.gewinde-normen.de/en/unified-fine-thread.html",
+        "https://www.micro-components.com/resources/threads/unified-fine-thread/"
+      ]
+    },
+    {
+      "name": "1 1/2-12 UNF",
+      "d": 1.5,
+      "tpi": 12,
+      "sources": [
+        "https://www.m.gewinde-normen.de/en/unified-fine-thread.html",
+        "https://www.trfastenings.com/knowledge-base/thread-geometries/unified-fine-unf"
+      ]
+    }
+  ],
+  "drills": [
+    {
+      "slug": "1-8-npt",
+      "name": "1/8-27 NPT",
+      "label": "R",
+      "inch": 0.339,
+      "sources": [
+        "https://cust.trucutmfg.com/tapchart.php",
+        "https://premsaindustries.com/en/resources/npt-thread-chart"
+      ]
+    },
+    {
+      "slug": "1-2-npt",
+      "name": "1/2-14 NPT",
+      "label": "23/32",
+      "inch": 0.71875,
+      "sources": [
+        "https://cust.trucutmfg.com/tapchart.php",
+        "https://premsaindustries.com/en/resources/npt-thread-chart"
+      ]
+    }
+  ],
+  "limits": "Individual nominal designation and manufacturer-reported drill facts, not a complete chart, not a universal recommendation. Toolmaker and process determine actual drill. No modern standard limit data."
+}

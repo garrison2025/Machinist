@@ -3,10 +3,9 @@
   "method": "All 598 mapped original Appendix B source rows reviewed by task/nominal-versus-specification intent; current bounded functional coverage only, independent of live search ranking and index release.",
   "total": 598,
   "counts": {
-    "scope-match": 331,
-    "limited": 244,
-    "review": 11,
-    "unsupported": 10,
+    "scope-match": 345,
+    "limited": 248,
+    "unsupported": 3,
     "designation-conflict": 2
   },
   "records": [
@@ -494,16 +493,16 @@
     {
       "sourceRow": 61,
       "path": "/tools/inch-fraction-calculator/",
-      "state": "review",
-      "reason": "Ambiguous query: retain in hold, do not optimize a standalone page without exact search intent.",
+      "state": "scope-match",
+      "reason": "Explicit decimal inches to rounded fraction and metric length.",
       "serpRechecked": false,
-      "currentScope": "Ambiguous query: retain in hold, do not optimize a standalone page without exact search intent.",
+      "currentScope": "Explicit decimal inches to rounded fraction and metric length.",
       "scopeReviewDate": "2026-12-01",
       "releaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
       "exactQueryReviewPending": false,
       "previousState": "review",
-      "reviewBasis": "V2.2 Appendix B original keyword text by sourceRow; local feature scope, not live SERP",
-      "disposition": "hold-intent"
+      "reviewBasis": "Original V2.2 Appendix B row and public manufacturer/competitor evidence, bounded scope only; no US ranking claim.",
+      "disposition": "task-scope-match"
     },
     {
       "sourceRow": 64,
@@ -1100,16 +1099,16 @@
     {
       "sourceRow": 139,
       "path": "/tools/inch-fraction-calculator/",
-      "state": "review",
-      "reason": "Ambiguous query: retain in hold, do not optimize a standalone page without exact search intent.",
+      "state": "scope-match",
+      "reason": "Decimal-to-inches with explicit input units and nearest fraction.",
       "serpRechecked": false,
-      "currentScope": "Ambiguous query: retain in hold, do not optimize a standalone page without exact search intent.",
+      "currentScope": "Decimal-to-inches with explicit input units and nearest fraction.",
       "scopeReviewDate": "2026-12-01",
       "releaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
       "exactQueryReviewPending": false,
       "previousState": "review",
-      "reviewBasis": "V2.2 Appendix B original keyword text by sourceRow; local feature scope, not live SERP",
-      "disposition": "hold-intent"
+      "reviewBasis": "Original V2.2 Appendix B row and public manufacturer/competitor evidence, bounded scope only; no US ranking claim.",
+      "disposition": "task-scope-match"
     },
     {
       "sourceRow": 140,
@@ -1480,16 +1479,16 @@
     {
       "sourceRow": 186,
       "path": "/threads/1-2-npt/",
-      "state": "unsupported",
-      "reason": "NPT tap-drill choice requires verified drill/process data; do not substitute the parallel cutting-tap formula.",
+      "state": "limited",
+      "reason": "1/2-14 NPT manufacturer-reported 23/32 drill reference; process-specific.",
       "serpRechecked": false,
-      "currentScope": "NPT tap-drill choice requires verified drill/process data; do not substitute the parallel cutting-tap formula.",
+      "currentScope": "1/2-14 NPT manufacturer-reported 23/32 drill reference; process-specific.",
       "scopeReviewDate": "2026-12-01",
       "releaseGate": "BLOCKED_DATA_AND_RIGHTS",
       "exactQueryReviewPending": false,
-      "previousState": "limited",
-      "reviewBasis": "V2.2 Appendix B original keyword text by sourceRow; local feature scope, not live SERP",
-      "disposition": "hold-data-or-scope"
+      "previousState": "unsupported",
+      "reviewBasis": "Original V2.2 Appendix B row and public manufacturer/competitor evidence, bounded scope only; no US ranking claim.",
+      "disposition": "limited-scope-candidate"
     },
     {
       "sourceRow": 187,
@@ -1691,16 +1690,16 @@
     {
       "sourceRow": 212,
       "path": "/tools/inch-fraction-calculator/",
-      "state": "review",
-      "reason": "Ambiguous query: retain in hold, do not optimize a standalone page without exact search intent.",
+      "state": "scope-match",
+      "reason": "Decimal-to-inches with explicit input units and nearest fraction.",
       "serpRechecked": false,
-      "currentScope": "Ambiguous query: retain in hold, do not optimize a standalone page without exact search intent.",
+      "currentScope": "Decimal-to-inches with explicit input units and nearest fraction.",
       "scopeReviewDate": "2026-12-01",
       "releaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
       "exactQueryReviewPending": false,
       "previousState": "review",
-      "reviewBasis": "V2.2 Appendix B original keyword text by sourceRow; local feature scope, not live SERP",
-      "disposition": "hold-intent"
+      "reviewBasis": "Original V2.2 Appendix B row and public manufacturer/competitor evidence, bounded scope only; no US ranking claim.",
+      "disposition": "task-scope-match"
     },
     {
       "sourceRow": 213,
@@ -2155,16 +2154,16 @@
     {
       "sourceRow": 264,
       "path": "/tools/inch-fraction-calculator/",
-      "state": "review",
-      "reason": "Ambiguous query: retain in hold, do not optimize a standalone page without exact search intent.",
+      "state": "scope-match",
+      "reason": "Decimal-to-inches with explicit input units and nearest fraction.",
       "serpRechecked": false,
-      "currentScope": "Ambiguous query: retain in hold, do not optimize a standalone page without exact search intent.",
+      "currentScope": "Decimal-to-inches with explicit input units and nearest fraction.",
       "scopeReviewDate": "2026-12-01",
       "releaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
       "exactQueryReviewPending": false,
       "previousState": "review",
-      "reviewBasis": "V2.2 Appendix B original keyword text by sourceRow; local feature scope, not live SERP",
-      "disposition": "hold-intent"
+      "reviewBasis": "Original V2.2 Appendix B row and public manufacturer/competitor evidence, bounded scope only; no US ranking claim.",
+      "disposition": "task-scope-match"
     },
     {
       "sourceRow": 266,
@@ -2620,16 +2619,16 @@
     {
       "sourceRow": 320,
       "path": "/tools/inch-fraction-calculator/",
-      "state": "review",
-      "reason": "Ambiguous query: retain in hold, do not optimize a standalone page without exact search intent.",
+      "state": "scope-match",
+      "reason": "Explicit decimal inches to rounded fraction and metric length.",
       "serpRechecked": false,
-      "currentScope": "Ambiguous query: retain in hold, do not optimize a standalone page without exact search intent.",
+      "currentScope": "Explicit decimal inches to rounded fraction and metric length.",
       "scopeReviewDate": "2026-12-01",
       "releaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
       "exactQueryReviewPending": false,
       "previousState": "review",
-      "reviewBasis": "V2.2 Appendix B original keyword text by sourceRow; local feature scope, not live SERP",
-      "disposition": "hold-intent"
+      "reviewBasis": "Original V2.2 Appendix B row and public manufacturer/competitor evidence, bounded scope only; no US ranking claim.",
+      "disposition": "task-scope-match"
     },
     {
       "sourceRow": 321,
@@ -2676,16 +2675,16 @@
     {
       "sourceRow": 326,
       "path": "/tools/inch-fraction-calculator/",
-      "state": "review",
-      "reason": "Ambiguous query: retain in hold, do not optimize a standalone page without exact search intent.",
+      "state": "scope-match",
+      "reason": "Decimal inches to fractional inches, rounding error shown.",
       "serpRechecked": false,
-      "currentScope": "Ambiguous query: retain in hold, do not optimize a standalone page without exact search intent.",
+      "currentScope": "Decimal inches to fractional inches, rounding error shown.",
       "scopeReviewDate": "2026-12-01",
       "releaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
       "exactQueryReviewPending": false,
       "previousState": "review",
-      "reviewBasis": "V2.2 Appendix B original keyword text by sourceRow; local feature scope, not live SERP",
-      "disposition": "hold-intent"
+      "reviewBasis": "Original V2.2 Appendix B row and public manufacturer/competitor evidence, bounded scope only; no US ranking claim.",
+      "disposition": "task-scope-match"
     },
     {
       "sourceRow": 327,
@@ -2804,16 +2803,16 @@
     {
       "sourceRow": 338,
       "path": "/tools/inch-fraction-calculator/",
-      "state": "review",
-      "reason": "Ambiguous query: retain in hold, do not optimize a standalone page without exact search intent.",
+      "state": "scope-match",
+      "reason": "Decimal inches, fraction and millimeter conversion.",
       "serpRechecked": false,
-      "currentScope": "Ambiguous query: retain in hold, do not optimize a standalone page without exact search intent.",
+      "currentScope": "Decimal inches, fraction and millimeter conversion.",
       "scopeReviewDate": "2026-12-01",
       "releaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
       "exactQueryReviewPending": false,
       "previousState": "review",
-      "reviewBasis": "V2.2 Appendix B original keyword text by sourceRow; local feature scope, not live SERP",
-      "disposition": "hold-intent"
+      "reviewBasis": "Original V2.2 Appendix B row and public manufacturer/competitor evidence, bounded scope only; no US ranking claim.",
+      "disposition": "task-scope-match"
     },
     {
       "sourceRow": 344,
@@ -2960,17 +2959,17 @@
     {
       "sourceRow": 364,
       "path": "/threads/unified/",
-      "state": "unsupported",
-      "reason": "Requested nominal size is not included in 22-size library; no new size or route added without reviewed data.",
+      "state": "scope-match",
+      "reason": "1 1/2-12 UNF nominal facts and basic calculated dimensions on unified hub.",
       "serpRechecked": false,
-      "currentScope": "Requested nominal size is not included in 22-size library; no new size or route added without reviewed data.",
+      "currentScope": "1 1/2-12 UNF nominal facts and basic calculated dimensions on unified hub.",
       "scopeReviewDate": "2026-12-01",
       "releaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
       "exactQueryReviewPending": false,
       "priorReason": "Basic geometry and selected Unified pitch limits; complete class limits absent",
-      "previousState": "limited",
-      "reviewBasis": "V2.2 Appendix B original keyword text by sourceRow; local feature scope, not live SERP",
-      "disposition": "hold-data-or-scope"
+      "previousState": "unsupported",
+      "reviewBasis": "Original V2.2 Appendix B row and public manufacturer/competitor evidence, bounded scope only; no US ranking claim.",
+      "disposition": "task-scope-match"
     },
     {
       "sourceRow": 365,
@@ -3359,17 +3358,17 @@
     {
       "sourceRow": 408,
       "path": "/threads/unified/",
-      "state": "unsupported",
-      "reason": "Requested nominal size is not included in 22-size library; no new size or route added without reviewed data.",
+      "state": "scope-match",
+      "reason": "1 1/2-12 UNF nominal facts and basic calculated dimensions on unified hub.",
       "serpRechecked": false,
-      "currentScope": "Requested nominal size is not included in 22-size library; no new size or route added without reviewed data.",
+      "currentScope": "1 1/2-12 UNF nominal facts and basic calculated dimensions on unified hub.",
       "scopeReviewDate": "2026-12-01",
       "releaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
       "exactQueryReviewPending": false,
       "priorReason": "Basic geometry and selected Unified pitch limits; complete class limits absent",
-      "previousState": "limited",
-      "reviewBasis": "V2.2 Appendix B original keyword text by sourceRow; local feature scope, not live SERP",
-      "disposition": "hold-data-or-scope"
+      "previousState": "unsupported",
+      "reviewBasis": "Original V2.2 Appendix B row and public manufacturer/competitor evidence, bounded scope only; no US ranking claim.",
+      "disposition": "task-scope-match"
     },
     {
       "sourceRow": 409,
@@ -3389,17 +3388,17 @@
     {
       "sourceRow": 411,
       "path": "/threads/unified/",
-      "state": "unsupported",
-      "reason": "Requested nominal size is not included in 22-size library; no new size or route added without reviewed data.",
+      "state": "scope-match",
+      "reason": "1 1/4-7 UNC nominal facts and basic calculated dimensions on unified hub.",
       "serpRechecked": false,
-      "currentScope": "Requested nominal size is not included in 22-size library; no new size or route added without reviewed data.",
+      "currentScope": "1 1/4-7 UNC nominal facts and basic calculated dimensions on unified hub.",
       "scopeReviewDate": "2026-12-01",
       "releaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
       "exactQueryReviewPending": false,
       "priorReason": "Basic geometry and selected Unified pitch limits; complete class limits absent",
-      "previousState": "limited",
-      "reviewBasis": "V2.2 Appendix B original keyword text by sourceRow; local feature scope, not live SERP",
-      "disposition": "hold-data-or-scope"
+      "previousState": "unsupported",
+      "reviewBasis": "Original V2.2 Appendix B row and public manufacturer/competitor evidence, bounded scope only; no US ranking claim.",
+      "disposition": "task-scope-match"
     },
     {
       "sourceRow": 412,
@@ -4633,16 +4632,16 @@
     {
       "sourceRow": 557,
       "path": "/threads/m12/",
-      "state": "review",
-      "reason": "Ambiguous query: retain in hold, do not optimize a standalone page without exact search intent.",
+      "state": "scope-match",
+      "reason": "M12 nominal diameter and pitch variants; existing M12 and M12 x 1.25 pages.",
       "serpRechecked": false,
-      "currentScope": "Ambiguous query: retain in hold, do not optimize a standalone page without exact search intent.",
+      "currentScope": "M12 nominal diameter and pitch variants; existing M12 and M12 x 1.25 pages.",
       "scopeReviewDate": "2026-12-01",
       "releaseGate": "BLOCKED_DATA_AND_RIGHTS",
       "exactQueryReviewPending": false,
-      "previousState": "limited",
-      "reviewBasis": "V2.2 Appendix B original keyword text by sourceRow; local feature scope, not live SERP",
-      "disposition": "hold-intent"
+      "previousState": "review",
+      "reviewBasis": "Original V2.2 Appendix B row and public manufacturer/competitor evidence, bounded scope only; no US ranking claim.",
+      "disposition": "task-scope-match"
     },
     {
       "sourceRow": 559,
@@ -4945,16 +4944,16 @@
     {
       "sourceRow": 590,
       "path": "/tools/inch-fraction-calculator/",
-      "state": "review",
-      "reason": "Ambiguous query: retain in hold, do not optimize a standalone page without exact search intent.",
+      "state": "scope-match",
+      "reason": "Decimal-to-inch conversion with explicit units.",
       "serpRechecked": false,
-      "currentScope": "Ambiguous query: retain in hold, do not optimize a standalone page without exact search intent.",
+      "currentScope": "Decimal-to-inch conversion with explicit units.",
       "scopeReviewDate": "2026-12-01",
       "releaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
       "exactQueryReviewPending": false,
       "previousState": "review",
-      "reviewBasis": "V2.2 Appendix B original keyword text by sourceRow; local feature scope, not live SERP",
-      "disposition": "hold-intent"
+      "reviewBasis": "Original V2.2 Appendix B row and public manufacturer/competitor evidence, bounded scope only; no US ranking claim.",
+      "disposition": "task-scope-match"
     },
     {
       "sourceRow": 591,
@@ -5691,16 +5690,16 @@
     {
       "sourceRow": 677,
       "path": "/threads/m2-5/",
-      "state": "review",
-      "reason": "Ambiguous query: retain in hold, do not optimize a standalone page without exact search intent.",
+      "state": "limited",
+      "reason": "M2.5 nominal metric size answered in machining context; short query remains ambiguous outside machining.",
       "serpRechecked": false,
-      "currentScope": "Ambiguous query: retain in hold, do not optimize a standalone page without exact search intent.",
+      "currentScope": "M2.5 nominal metric size answered in machining context; short query remains ambiguous outside machining.",
       "scopeReviewDate": "2026-12-01",
       "releaseGate": "BLOCKED_DATA_AND_RIGHTS",
       "exactQueryReviewPending": false,
-      "previousState": "limited",
-      "reviewBasis": "V2.2 Appendix B original keyword text by sourceRow; local feature scope, not live SERP",
-      "disposition": "hold-intent"
+      "previousState": "review",
+      "reviewBasis": "Original V2.2 Appendix B row and public manufacturer/competitor evidence, bounded scope only; no US ranking claim.",
+      "disposition": "limited-scope-candidate"
     },
     {
       "sourceRow": 680,
@@ -6002,16 +6001,16 @@
     {
       "sourceRow": 715,
       "path": "/tools/inch-fraction-calculator/",
-      "state": "review",
-      "reason": "Ambiguous query: retain in hold, do not optimize a standalone page without exact search intent.",
+      "state": "scope-match",
+      "reason": "Decimal-to-inch conversion with explicit units.",
       "serpRechecked": false,
-      "currentScope": "Ambiguous query: retain in hold, do not optimize a standalone page without exact search intent.",
+      "currentScope": "Decimal-to-inch conversion with explicit units.",
       "scopeReviewDate": "2026-12-01",
       "releaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
       "exactQueryReviewPending": false,
       "previousState": "review",
-      "reviewBasis": "V2.2 Appendix B original keyword text by sourceRow; local feature scope, not live SERP",
-      "disposition": "hold-intent"
+      "reviewBasis": "Original V2.2 Appendix B row and public manufacturer/competitor evidence, bounded scope only; no US ranking claim.",
+      "disposition": "task-scope-match"
     },
     {
       "sourceRow": 718,
@@ -6878,16 +6877,16 @@
     {
       "sourceRow": 828,
       "path": "/threads/1-8-npt/",
-      "state": "unsupported",
-      "reason": "NPT tap-drill choice requires verified drill/process data; do not substitute the parallel cutting-tap formula.",
+      "state": "limited",
+      "reason": "1/8-27 NPT manufacturer-reported R drill reference; process-specific.",
       "serpRechecked": false,
-      "currentScope": "NPT tap-drill choice requires verified drill/process data; do not substitute the parallel cutting-tap formula.",
+      "currentScope": "1/8-27 NPT manufacturer-reported R drill reference; process-specific.",
       "scopeReviewDate": "2026-12-01",
       "releaseGate": "BLOCKED_DATA_AND_RIGHTS",
       "exactQueryReviewPending": false,
-      "previousState": "limited",
-      "reviewBasis": "V2.2 Appendix B original keyword text by sourceRow; local feature scope, not live SERP",
-      "disposition": "hold-data-or-scope"
+      "previousState": "unsupported",
+      "reviewBasis": "Original V2.2 Appendix B row and public manufacturer/competitor evidence, bounded scope only; no US ranking claim.",
+      "disposition": "limited-scope-candidate"
     },
     {
       "sourceRow": 829,
@@ -7246,17 +7245,17 @@
     {
       "sourceRow": 863,
       "path": "/threads/unified/",
-      "state": "unsupported",
-      "reason": "Requested nominal size is not included in 22-size library; no new size or route added without reviewed data.",
+      "state": "scope-match",
+      "reason": "1 1/4-12 UNF nominal facts and basic calculated dimensions on unified hub.",
       "serpRechecked": false,
-      "currentScope": "Requested nominal size is not included in 22-size library; no new size or route added without reviewed data.",
+      "currentScope": "1 1/4-12 UNF nominal facts and basic calculated dimensions on unified hub.",
       "scopeReviewDate": "2026-12-01",
       "releaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
       "exactQueryReviewPending": false,
       "priorReason": "Basic geometry and selected Unified pitch limits; complete class limits absent",
-      "previousState": "limited",
-      "reviewBasis": "V2.2 Appendix B original keyword text by sourceRow; local feature scope, not live SERP",
-      "disposition": "hold-data-or-scope"
+      "previousState": "unsupported",
+      "reviewBasis": "Original V2.2 Appendix B row and public manufacturer/competitor evidence, bounded scope only; no US ranking claim.",
+      "disposition": "task-scope-match"
     },
     {
       "sourceRow": 866,
@@ -7914,16 +7913,16 @@
     {
       "sourceRow": 925,
       "path": "/threads/1-8-npt/",
-      "state": "unsupported",
-      "reason": "NPT tap-drill choice requires verified drill/process data; do not substitute the parallel cutting-tap formula.",
+      "state": "limited",
+      "reason": "1/8-27 NPT manufacturer-reported R drill reference; process-specific.",
       "serpRechecked": false,
-      "currentScope": "NPT tap-drill choice requires verified drill/process data; do not substitute the parallel cutting-tap formula.",
+      "currentScope": "1/8-27 NPT manufacturer-reported R drill reference; process-specific.",
       "scopeReviewDate": "2026-12-01",
       "releaseGate": "BLOCKED_DATA_AND_RIGHTS",
       "exactQueryReviewPending": false,
-      "previousState": "limited",
-      "reviewBasis": "V2.2 Appendix B original keyword text by sourceRow; local feature scope, not live SERP",
-      "disposition": "hold-data-or-scope"
+      "previousState": "unsupported",
+      "reviewBasis": "Original V2.2 Appendix B row and public manufacturer/competitor evidence, bounded scope only; no US ranking claim.",
+      "disposition": "limited-scope-candidate"
     },
     {
       "sourceRow": 926,

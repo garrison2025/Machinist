@@ -81,6 +81,12 @@
       "status": "publish",
       "publicScope": "Independent implementation of original 1926 NBS formulas (bounded B/C overlap); no modern standard table, no copied experimental tables.",
       "basis": "NBS Petrenko Technologic Paper 334 §XII, public government research; mathematical methods; historical test context explicitly disclosed."
+    },
+    {
+      "category": "Supplementary isolated nominal and manufacturer drill facts",
+      "status": "publish",
+      "publicScope": "Three nominal diameter/pitch combinations and two source-specific drill references; no reproduction of a full chart or protected presentation.",
+      "basis": "Individually corroborated numeric facts with explicit sources and process limitations; no implied general manufacturing approval."
     }
   ],
   "excludedMarkers": [
