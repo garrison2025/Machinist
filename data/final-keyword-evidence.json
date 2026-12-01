@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "method": "V2.2 supplied historical US Semrush data, page-cluster public search evidence; no geo-controlled US ranking or live competitor operation asserted",
+  "method": "52 exact original queries submitted in four public search batches on 2026-12-01; returned results aggregated into 22 destination clusters and supplemental targeted lookups, not independently retained exact-query SERP positions. Mixed locale results including Taiwan. All US top-ten verification flags remain false. Original V2.2 metrics retained.",
   "records": [
     {
       "keyword": "6-32 major dia",
@@ -8,15 +8,19 @@
       "decision": "MAP",
       "originalMetricsSource": "Original report row 344",
       "publicClusterEvidence": [
-        "https://lcamic.com/technical-resources/thread-specification/6-32-unc-thread-dimensions",
-        "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm"
+        "https://mlc.org.uk/guides/6-32-screw-dimensions",
+        "https://www.partxt.com/sizes/6-32/",
+        "https://noxmetals.com/resources/thread-pitch-reference"
       ],
-      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Nominal 0.138 in and 32 TPI; competitor results also offer tap drill/head/limits. Major-diameter intent directly met.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "major diameter of 6-32",
@@ -24,15 +28,19 @@
       "decision": "MAP",
       "originalMetricsSource": "Original report row 482",
       "publicClusterEvidence": [
-        "https://lcamic.com/technical-resources/thread-specification/6-32-unc-thread-dimensions",
-        "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm"
+        "https://mlc.org.uk/guides/6-32-screw-dimensions",
+        "https://www.partxt.com/sizes/6-32/",
+        "https://noxmetals.com/resources/thread-pitch-reference"
       ],
-      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Nominal 0.138 in and 32 TPI; competitor results also offer tap drill/head/limits. Major-diameter intent directly met.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "6-32 major diameter",
@@ -40,15 +48,19 @@
       "decision": "MAP",
       "originalMetricsSource": "2026-12-01 SERP screenshot",
       "publicClusterEvidence": [
-        "https://lcamic.com/technical-resources/thread-specification/6-32-unc-thread-dimensions",
-        "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm"
+        "https://mlc.org.uk/guides/6-32-screw-dimensions",
+        "https://www.partxt.com/sizes/6-32/",
+        "https://noxmetals.com/resources/thread-pitch-reference"
       ],
-      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Nominal 0.138 in and 32 TPI; competitor results also offer tap drill/head/limits. Major-diameter intent directly met.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "6 32 major diameter",
@@ -56,15 +68,19 @@
       "decision": "MAP",
       "originalMetricsSource": "Original report row 457",
       "publicClusterEvidence": [
-        "https://lcamic.com/technical-resources/thread-specification/6-32-unc-thread-dimensions",
-        "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm"
+        "https://mlc.org.uk/guides/6-32-screw-dimensions",
+        "https://www.partxt.com/sizes/6-32/",
+        "https://noxmetals.com/resources/thread-pitch-reference"
       ],
-      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Nominal 0.138 in and 32 TPI; competitor results also offer tap drill/head/limits. Major-diameter intent directly met.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "major diameter 6-32",
@@ -72,15 +88,19 @@
       "decision": "MAP",
       "originalMetricsSource": "Original report row 593",
       "publicClusterEvidence": [
-        "https://lcamic.com/technical-resources/thread-specification/6-32-unc-thread-dimensions",
-        "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm"
+        "https://mlc.org.uk/guides/6-32-screw-dimensions",
+        "https://www.partxt.com/sizes/6-32/",
+        "https://noxmetals.com/resources/thread-pitch-reference"
       ],
-      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Nominal 0.138 in and 32 TPI; competitor results also offer tap drill/head/limits. Major-diameter intent directly met.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "slip fit tolerance",
@@ -89,14 +109,17 @@
       "originalMetricsSource": "2026-12-01 SERP screenshot",
       "publicClusterEvidence": [
         "https://machiningcharts.com/fits/slip-fit/",
-        "https://www.noramark.com/resources/fit-tolerance-calculator/"
+        "https://saolamfg.com/guides/slip-fit-tolerance-ansi-fits"
       ],
-      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Slip fit requests pair-specific clearance and often preferred fit tables. Supplied-limit and H/f/g formula modes useful; no universal or exact preferred table.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "concentricity gdt",
@@ -104,15 +127,19 @@
       "decision": "MAP",
       "originalMetricsSource": "Original report row 572",
       "publicClusterEvidence": [
-        "https://www.gdandtbasics.com/concentricity-and-asme2018/",
-        "https://coplain.com/tools/gdt-symbols/concentricity"
+        "https://www.gdandtbasics.com/concentricity/",
+        "https://coplain.com/tools/gdt-symbols/concentricity",
+        "https://www.machiningdoctor.com/gdt-reference-guide/concentricity/"
       ],
-      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
-      "currentScope": "Original edition-aware explanation, no GD&T acceptance or copied diagram"
+      "currentScope": "Original edition-aware explanation, no GD&T acceptance or copied diagram",
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Legacy GD&T explanation, datum and edition-specific control. Direct educational intent covered.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "h6 tolerance",
@@ -120,15 +147,18 @@
       "decision": "MAP",
       "originalMetricsSource": "Original report row 366",
       "publicClusterEvidence": [
-        "https://cncvia.com/en/tools/fits/",
-        "https://calibr.pro/tables/iso-tolerance-chart/"
+        "https://sfp.tw/en/tol/shaft/h6.html",
+        "https://cncvia.com/en/tools/fits/"
       ],
-      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
-      "currentScope": "H6/h6 nominal-band continuous width estimate and exact supplied-width arithmetic"
+      "currentScope": "H6/h6 nominal-band continuous width estimate and exact supplied-width arithmetic",
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Lowercase shaft h6 versus uppercase hole H6; exact size band values requested. Formula only.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "acme thread specifications",
@@ -136,15 +166,19 @@
       "decision": "MAP",
       "originalMetricsSource": "Original report row 112",
       "publicClusterEvidence": [
-        "https://threadcalc.com/calculator/acme/",
-        "https://webmachinist.net/acmethreadsthreadingcalculator.html"
+        "https://www.dependableacme.com/internal-and-external-thread-dimensions/",
+        "https://www.micro-components.com/resources/threads/acme-thread/",
+        "https://mechanitec.ca/acme-thread-basic-dimensions/"
       ],
-      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
-      "currentScope": "Ideal general-purpose 29-degree basic geometry and low-lead near-best-wire estimate; no class table"
+      "currentScope": "Ideal general-purpose 29-degree basic geometry and low-lead near-best-wire estimate; no class table",
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Mixed basic geometry and full class specifications. Basic 29-degree/ideal wire covered, normative class limits absent.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "acme thread dimensions",
@@ -152,15 +186,19 @@
       "decision": "MAP",
       "originalMetricsSource": "Original report row 599",
       "publicClusterEvidence": [
-        "https://threadcalc.com/calculator/acme/",
-        "https://webmachinist.net/acmethreadsthreadingcalculator.html"
+        "https://www.dependableacme.com/internal-and-external-thread-dimensions/",
+        "https://www.micro-components.com/resources/threads/acme-thread/",
+        "https://mechanitec.ca/acme-thread-basic-dimensions/"
       ],
-      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
-      "currentScope": "Ideal general-purpose 29-degree basic geometry and low-lead near-best-wire estimate; no class table"
+      "currentScope": "Ideal general-purpose 29-degree basic geometry and low-lead near-best-wire estimate; no class table",
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Mixed basic geometry and full class specifications. Basic 29-degree/ideal wire covered, normative class limits absent.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "h7 hole tolerance",
@@ -168,15 +206,19 @@
       "decision": "MAP",
       "originalMetricsSource": "Original report row 367",
       "publicClusterEvidence": [
-        "https://www.noramark.com/resources/fit-tolerance-calculator/",
-        "https://drawcad.org/iso-fit-calculator"
+        "https://machiningcharts.com/h7-tolerance/",
+        "https://kezuriba.net/en/fits/hole-h7/",
+        "https://breakingchips.com/tolerances/h7-hole/"
       ],
-      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
-      "currentScope": "H7/h7 nominal-band continuous width estimate and exact supplied-width arithmetic"
+      "currentScope": "H7/h7 nominal-band continuous width estimate and exact supplied-width arithmetic",
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Exact hole limits/table dominate public cluster. Formula and supplied limits are useful but not exact rounded table.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "h7 tolerance",
@@ -184,15 +226,19 @@
       "decision": "MAP",
       "originalMetricsSource": "2026-12-01 SERP screenshot",
       "publicClusterEvidence": [
-        "https://www.noramark.com/resources/fit-tolerance-calculator/",
-        "https://drawcad.org/iso-fit-calculator"
+        "https://machiningcharts.com/h7-tolerance/",
+        "https://kezuriba.net/en/fits/hole-h7/",
+        "https://breakingchips.com/tolerances/h7-hole/"
       ],
-      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
-      "currentScope": "H7/h7 nominal-band continuous width estimate and exact supplied-width arithmetic"
+      "currentScope": "H7/h7 nominal-band continuous width estimate and exact supplied-width arithmetic",
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Exact hole limits/table dominate public cluster. Formula and supplied limits are useful but not exact rounded table.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "tolerance h7",
@@ -200,15 +246,19 @@
       "decision": "MAP",
       "originalMetricsSource": "Original report row 391",
       "publicClusterEvidence": [
-        "https://www.noramark.com/resources/fit-tolerance-calculator/",
-        "https://drawcad.org/iso-fit-calculator"
+        "https://machiningcharts.com/h7-tolerance/",
+        "https://kezuriba.net/en/fits/hole-h7/",
+        "https://breakingchips.com/tolerances/h7-hole/"
       ],
-      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
-      "currentScope": "H7/h7 nominal-band continuous width estimate and exact supplied-width arithmetic"
+      "currentScope": "H7/h7 nominal-band continuous width estimate and exact supplied-width arithmetic",
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Exact hole limits/table dominate public cluster. Formula and supplied limits are useful but not exact rounded table.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "10 32 major diameter",
@@ -217,14 +267,18 @@
       "originalMetricsSource": "Original report row 146",
       "publicClusterEvidence": [
         "https://lcamic.com/technical-resources/thread-specification/10-32-unf-thread-dimensions",
-        "https://mlc.org.uk/guides/10-32-screw-dimensions"
+        "https://mlc.org.uk/guides/10-32-screw-dimensions",
+        "https://refmanual.com/threads/unf/10-32/"
       ],
-      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Nominal 0.190 in / 32 TPI and fine designation direct; thread tolerances estimated only.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "10-32 thread size",
@@ -233,14 +287,18 @@
       "originalMetricsSource": "Original report row 782",
       "publicClusterEvidence": [
         "https://lcamic.com/technical-resources/thread-specification/10-32-unf-thread-dimensions",
-        "https://mlc.org.uk/guides/10-32-screw-dimensions"
+        "https://mlc.org.uk/guides/10-32-screw-dimensions",
+        "https://refmanual.com/threads/unf/10-32/"
       ],
-      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Nominal 0.190 in / 32 TPI and fine designation direct; thread tolerances estimated only.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "10-32 unf",
@@ -249,14 +307,18 @@
       "originalMetricsSource": "Original report row 175",
       "publicClusterEvidence": [
         "https://lcamic.com/technical-resources/thread-specification/10-32-unf-thread-dimensions",
-        "https://mlc.org.uk/guides/10-32-screw-dimensions"
+        "https://mlc.org.uk/guides/10-32-screw-dimensions",
+        "https://refmanual.com/threads/unf/10-32/"
       ],
-      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Nominal 0.190 in / 32 TPI and fine designation direct; thread tolerances estimated only.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "metal removal rate",
@@ -265,14 +327,18 @@
       "originalMetricsSource": "2026-12-01 SERP screenshot",
       "publicClusterEvidence": [
         "https://www.machiningdoctor.com/calculators/metal-removal-rate/",
+        "https://www.mactool.com/questions/how-is-metal-removal-rate-calculated/",
         "https://webmachinist.net/metalremovalratecalculators.html"
       ],
-      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Milling/turning/drilling removal volume per time from supplied geometry and feed. Independent arithmetic scope matches.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "metal removal rate formula",
@@ -281,14 +347,18 @@
       "originalMetricsSource": "Original report row 694",
       "publicClusterEvidence": [
         "https://www.machiningdoctor.com/calculators/metal-removal-rate/",
+        "https://www.mactool.com/questions/how-is-metal-removal-rate-calculated/",
         "https://webmachinist.net/metalremovalratecalculators.html"
       ],
-      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Milling/turning/drilling removal volume per time from supplied geometry and feed. Independent arithmetic scope matches.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "tolerance h8",
@@ -296,15 +366,19 @@
       "decision": "MAP",
       "originalMetricsSource": "Original report row 954",
       "publicClusterEvidence": [
-        "https://cncvia.com/en/tools/fits/",
-        "https://calibr.pro/tables/iso-tolerance-chart/"
+        "https://sfp.tw/en/tol/shaft/h8.html",
+        "https://machiningcharts.com/iso-286/",
+        "https://sfp.tw/en/tol/index.html?q=30H8"
       ],
-      "evidenceScope": "same-task cluster only, not a separate exact-query SERP",
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
-      "currentScope": "H8/h8 nominal-band continuous width estimate and exact supplied-width arithmetic"
+      "currentScope": "H8/h8 nominal-band continuous width estimate and exact supplied-width arithmetic",
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Upper/lowercase and diameter-band numerical limits; estimate only.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "20x1 5",
@@ -389,429 +463,654 @@
       "target": "/threads/8-32-unc/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 66",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://lcamic.com/technical-resources/thread-specification/8-32-unc-thread-dimensions",
+        "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm",
+        "https://www.partxt.com/standards/threads/8-32/"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Nominal 0.164 in and 32 TPI direct; class limits estimated only.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "8-32 unc",
       "target": "/threads/8-32-unc/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 878",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://lcamic.com/technical-resources/thread-specification/8-32-unc-thread-dimensions",
+        "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm",
+        "https://www.partxt.com/standards/threads/8-32/"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Nominal 0.164 in and 32 TPI direct; class limits estimated only.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "8 32 unc",
       "target": "/threads/8-32-unc/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 542",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://lcamic.com/technical-resources/thread-specification/8-32-unc-thread-dimensions",
+        "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm",
+        "https://www.partxt.com/standards/threads/8-32/"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Nominal 0.164 in and 32 TPI direct; class limits estimated only.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "4-40 thread size",
       "target": "/threads/4-40-unc/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 529",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://lcamic.com/technical-resources/thread-specification/4-40-unc-thread-dimensions",
+        "https://mlc.org.uk/guides/4-40-screw-dimensions"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Nominal 0.112 in and 40 TPI direct; class limits estimated only.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "bsp 1/4 dimensions",
       "target": "/threads/bsp/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 405",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://amesweb.info/Screws/BSP-Thread-Chart.aspx",
+        "https://spraytech.com.au/references/thread-sizes/"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "BSPP versus BSPT and nominal-versus-actual diameter. Basic dimensions only.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "1 4 bspt thread size",
       "target": "/threads/1-4-bspt/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 913",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://spraytech.com.au/references/thread-sizes/",
+        "https://www.midstate-sales.com/resources/thread-identification",
+        "https://uniacero.com/uniacero/bspt-thread-chart/"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Tapered thread identification and basic reference dimensions; full gauge limits unavailable.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "drill feed speed calculator",
       "target": "/tools/drilling-calculator/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 829",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://mfgworkbench.com/drilling-speed-feed-calculator/",
+        "https://www.cnccookbook.com/drill-feeds-speeds-calculator/",
+        "https://webmachinist.net/drillingcalculators.html"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "RPM/feed/time from given cutting data match; competitors may recommend material-specific settings, which are intentionally omitted.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "drill spindle speed calculator",
       "target": "/tools/drilling-calculator/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 126",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://mfgworkbench.com/drilling-speed-feed-calculator/",
+        "https://www.cnccookbook.com/drill-feeds-speeds-calculator/",
+        "https://webmachinist.net/drillingcalculators.html"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "RPM/feed/time from given cutting data match; competitors may recommend material-specific settings, which are intentionally omitted.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "drill feed and speed calculator",
       "target": "/tools/drilling-calculator/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 718",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://mfgworkbench.com/drilling-speed-feed-calculator/",
+        "https://www.cnccookbook.com/drill-feeds-speeds-calculator/",
+        "https://webmachinist.net/drillingcalculators.html"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "RPM/feed/time from given cutting data match; competitors may recommend material-specific settings, which are intentionally omitted.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "drill speed and feed calculator",
       "target": "/tools/drilling-calculator/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 219",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://mfgworkbench.com/drilling-speed-feed-calculator/",
+        "https://www.cnccookbook.com/drill-feeds-speeds-calculator/",
+        "https://webmachinist.net/drillingcalculators.html"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "RPM/feed/time from given cutting data match; competitors may recommend material-specific settings, which are intentionally omitted.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "drill feed rate calculator",
       "target": "/tools/drilling-calculator/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 605",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://mfgworkbench.com/drilling-speed-feed-calculator/",
+        "https://www.cnccookbook.com/drill-feeds-speeds-calculator/",
+        "https://webmachinist.net/drillingcalculators.html"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "RPM/feed/time from given cutting data match; competitors may recommend material-specific settings, which are intentionally omitted.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "drill feeds and speeds calculator",
       "target": "/tools/drilling-calculator/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 386",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://mfgworkbench.com/drilling-speed-feed-calculator/",
+        "https://www.cnccookbook.com/drill-feeds-speeds-calculator/",
+        "https://webmachinist.net/drillingcalculators.html"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "RPM/feed/time from given cutting data match; competitors may recommend material-specific settings, which are intentionally omitted.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "cutting speed feed",
       "target": "/tools/speeds-and-feeds-calculator/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 181",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://www.hifreetools.com/science/speeds-and-feeds-calculator",
+        "https://qtool.io/feeds-and-speeds-calculator.html",
+        "https://doneinbrowser.com/feeds-and-speeds-calculator/"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Formula-based calculator from supplied surface speed and chip load directly relevant; material recommendations excluded.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "feeds and speeds",
       "target": "/tools/speeds-and-feeds-calculator/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 612",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://www.hifreetools.com/science/speeds-and-feeds-calculator",
+        "https://qtool.io/feeds-and-speeds-calculator.html",
+        "https://doneinbrowser.com/feeds-and-speeds-calculator/"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Formula-based calculator from supplied surface speed and chip load directly relevant; material recommendations excluded.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "speed feed calculator",
       "target": "/tools/speeds-and-feeds-calculator/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 99",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://www.hifreetools.com/science/speeds-and-feeds-calculator",
+        "https://qtool.io/feeds-and-speeds-calculator.html",
+        "https://doneinbrowser.com/feeds-and-speeds-calculator/"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Formula-based calculator from supplied surface speed and chip load directly relevant; material recommendations excluded.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "feeds and speeds calculator",
       "target": "/tools/speeds-and-feeds-calculator/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 197",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://www.hifreetools.com/science/speeds-and-feeds-calculator",
+        "https://qtool.io/feeds-and-speeds-calculator.html",
+        "https://doneinbrowser.com/feeds-and-speeds-calculator/"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Formula-based calculator from supplied surface speed and chip load directly relevant; material recommendations excluded.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "cutting speeds and feeds calculator",
       "target": "/tools/speeds-and-feeds-calculator/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 458",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://www.hifreetools.com/science/speeds-and-feeds-calculator",
+        "https://qtool.io/feeds-and-speeds-calculator.html",
+        "https://doneinbrowser.com/feeds-and-speeds-calculator/"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Formula-based calculator from supplied surface speed and chip load directly relevant; material recommendations excluded.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "speeds and feeds calculator",
       "target": "/tools/speeds-and-feeds-calculator/",
       "decision": "MAP",
       "originalMetricsSource": "2026-12-01 SERP screenshot",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://www.hifreetools.com/science/speeds-and-feeds-calculator",
+        "https://qtool.io/feeds-and-speeds-calculator.html",
+        "https://doneinbrowser.com/feeds-and-speeds-calculator/"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Formula-based calculator from supplied surface speed and chip load directly relevant; material recommendations excluded.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "hrc hardness",
       "target": "/tools/hardness-conversion-calculator/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 356",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://www.nist.gov/publications/certification-report-srm-2810a-2811a-and-2812a-rockwell-c-scale-hardness-low-medium-and",
+        "https://www.efunda.com/units/hardness/convert_hardness.cfm?Cat=Steel&HD=HRC",
+        "https://nsm-ny.com/hardness-conversion-calculator/"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
-      "currentScope": "User-supplied calibration interpolation only; prior public reference points excluded."
+      "currentScope": "User-supplied calibration interpolation only; prior public reference points excluded.",
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "HRC definition supported; competing converters offer modern conversions, not equivalent to historical Bn. Keep standard-data gate.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "1/2-20 thread",
       "target": "/threads/1-2-20-unf/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 963",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://lcamic.com/technical-resources/thread-specification/1-2-20-unf-thread-dimensions",
+        "https://refmanual.com/threads/unf/1-2-20/"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Nominal 0.500 in and 20 TPI direct; class estimate not standard table.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "press fit tolerance chart",
       "target": "/fits/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 888",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://www.noramark.com/resources/fit-tolerance-calculator/",
+        "https://cmd.hexagon.com/en/press-fit-tolerance-chart.html",
+        "https://drawcad.org/iso-fit-calculator"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
-      "currentScope": "Independent H/h formula and supplied widths; no press-fit grade chart or table."
+      "currentScope": "Independent H/h formula and supplied widths; no press-fit grade chart or table.",
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Preferred press/transition combinations and exact standard charts expected; estimated IT widths and supplied limits only.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "hole shaft tolerance chart",
       "target": "/fits/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 787",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://www.noramark.com/resources/fit-tolerance-calculator/",
+        "https://cmd.hexagon.com/en/press-fit-tolerance-chart.html",
+        "https://drawcad.org/iso-fit-calculator"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
-      "currentScope": "Independent H/h formula and supplied widths; no press-fit grade chart or table."
+      "currentScope": "Independent H/h formula and supplied widths; no press-fit grade chart or table.",
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Preferred press/transition combinations and exact standard charts expected; estimated IT widths and supplied limits only.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "hole and shaft tolerance chart",
       "target": "/fits/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 685",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://www.noramark.com/resources/fit-tolerance-calculator/",
+        "https://cmd.hexagon.com/en/press-fit-tolerance-chart.html",
+        "https://drawcad.org/iso-fit-calculator"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
-      "currentScope": "Independent H/h formula and supplied widths; no press-fit grade chart or table."
+      "currentScope": "Independent H/h formula and supplied widths; no press-fit grade chart or table.",
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Preferred press/transition combinations and exact standard charts expected; estimated IT widths and supplied limits only.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "inches in fraction",
       "target": "/tools/inch-fraction-calculator/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 530",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://www.inchcalculator.com/inch-fraction-calculator/",
+        "https://easyunits.com/tools/inch-fractions/",
+        "https://calculately.io/converters/inches-to-fraction-converter"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Decimal/fraction/mm conversions and rounding precision. Plain decimal-inch phrase ambiguous; hold if input/output direction unclear.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "inches to fractions",
       "target": "/tools/inch-fraction-calculator/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 276",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://www.inchcalculator.com/inch-fraction-calculator/",
+        "https://easyunits.com/tools/inch-fractions/",
+        "https://calculately.io/converters/inches-to-fraction-converter"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Decimal/fraction/mm conversions and rounding precision. Plain decimal-inch phrase ambiguous; hold if input/output direction unclear.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "inches fractions",
       "target": "/tools/inch-fraction-calculator/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 657",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://www.inchcalculator.com/inch-fraction-calculator/",
+        "https://easyunits.com/tools/inch-fractions/",
+        "https://calculately.io/converters/inches-to-fraction-converter"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Decimal/fraction/mm conversions and rounding precision. Plain decimal-inch phrase ambiguous; hold if input/output direction unclear.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "inches to fraction",
       "target": "/tools/inch-fraction-calculator/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 543",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://www.inchcalculator.com/inch-fraction-calculator/",
+        "https://easyunits.com/tools/inch-fractions/",
+        "https://calculately.io/converters/inches-to-fraction-converter"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Decimal/fraction/mm conversions and rounding precision. Plain decimal-inch phrase ambiguous; hold if input/output direction unclear.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "inches decimal to fraction",
       "target": "/tools/inch-fraction-calculator/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 58",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://www.inchcalculator.com/inch-fraction-calculator/",
+        "https://easyunits.com/tools/inch-fractions/",
+        "https://calculately.io/converters/inches-to-fraction-converter"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Decimal/fraction/mm conversions and rounding precision. Plain decimal-inch phrase ambiguous; hold if input/output direction unclear.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "inches in decimals to inches in fractions",
       "target": "/tools/inch-fraction-calculator/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 554",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://www.inchcalculator.com/inch-fraction-calculator/",
+        "https://easyunits.com/tools/inch-fractions/",
+        "https://calculately.io/converters/inches-to-fraction-converter"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Decimal/fraction/mm conversions and rounding precision. Plain decimal-inch phrase ambiguous; hold if input/output direction unclear.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "decimal inches to inches",
       "target": "/tools/inch-fraction-calculator/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 326",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://www.inchcalculator.com/inch-fraction-calculator/",
+        "https://easyunits.com/tools/inch-fractions/",
+        "https://calculately.io/converters/inches-to-fraction-converter"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Decimal/fraction/mm conversions and rounding precision. Plain decimal-inch phrase ambiguous; hold if input/output direction unclear.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "3 4 16 thread",
       "target": "/threads/3-4-16-unf/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 172",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://lcamic.com/technical-resources/thread-specification/3-4-16-unf-thread-dimensions",
+        "https://www.partxt.com/standards/threads/3-4-16/"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Nominal 0.750 in and 16 TPI direct; class estimate only.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "unef thread",
       "target": "/threads/unef/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 331",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://www.trfastenings.com/knowledge-base/thread-geometries/unified-extra-fine-unef",
+        "https://lcamic.com/technical-resources/thread-charts/unef-threads-charts"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "Extra-fine definition plus preferred size lists. Existing reference explanation only, no complete size table.",
+      "publicSearchQuerySubmitted": true
     },
     {
       "keyword": "buttress threads",
       "target": "/threads/buttress/",
       "decision": "MAP",
       "originalMetricsSource": "Original report row 335",
-      "publicClusterEvidence": [],
-      "evidenceScope": "prior plan mapping only",
+      "publicClusterEvidence": [
+        "https://www.asme.org/codes-standards/find-codes-standards/buttress-inch-screw-threads-7-45-form-with-0-6-pitch-basic-height-of-thread-engagement",
+        "https://webstore.ansi.org/standards/asme/asmeb11973r2025"
+      ],
+      "evidenceScope": "52 exact queries submitted in 4 public search batches; results aggregated by 22 destination clusters, not per-query rank",
       "usTopTenVerified": false,
       "competitorInteractionVerified": false,
       "indexApproved": false,
       "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
-      "currentScope": null
+      "currentScope": null,
+      "publicEvidenceDate": "2026-12-01",
+      "intentFinding": "B1.9 1973 reaffirmed 2025 asymmetric profile; public standard scope only; size/limits/load tables not reproduced.",
+      "publicSearchQuerySubmitted": true
     }
   ]
 }
