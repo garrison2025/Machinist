@@ -9,3 +9,13 @@ export function releaseConfig(config,requested,paths){
 }
 export function robotsFor(release,route){return release.approved.has(route)?'index,follow':'noindex,nofollow'}
 export function sitemapFor(release){if(release.profile!=='production')return null;return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+[...release.approved].sort().map(p=>'<url><loc>'+release.origin+p.replaceAll('&','&amp;')+'</loc></url>').join('')+'</urlset>\n'}
+
+/** Route flags are independent of the requested origin. Prevent configuration-only bypass of
+ * known blocked rights/standard modules. Formula/limited pages still need explicit content approval. */
+export function assertRouteGates(release,routes,specs){
+ if(release.profile!=='production')return;
+ for(const p of release.approved){
+  const r=routes.find(x=>x.path===p),s=specs.find(x=>p==='/tools/'+x.slug+'/');
+  if(!r||r.gate!=='PENDING_BUILD_AND_RELEASE_TESTS'||s?.mode==='blocked')throw Error('Unresolved route gate: '+p);
+ }
+}

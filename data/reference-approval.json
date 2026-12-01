@@ -279,6 +279,26 @@
       "title": "Unified internal minor historical formula",
       "url": "https://studylib.net/doc/27511551/asme-b1.1-2003",
       "status": "5.8.2(c), class 2B and 3B at normal engagement, independent unrounded formula implementation; current edition and final rounding not certified. C&W 1/4-20 class 2B sample used as comparison."
+    },
+    {
+      "title": "DLA federal reference scope and active status",
+      "url": "https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=53604",
+      "status": "Verified catalog active 2026-12-01: H28/2 revision B 1991 validated 2024; H28/7 revision A 1984 and H28/21 revision B 1984 validated 2024. Distribution A is not proof that incorporated third-party standards are freely redistributable. No full current standards or tables imported."
+    },
+    {
+      "title": "Current ISO copyright policy",
+      "url": "https://www.iso.org/copyright.html",
+      "status": "Publication reproduction requires applicable permission. Independent mathematical implementation is separate from wholesale table republication. Do not infer blanket rights."
+    },
+    {
+      "title": "Staged rounding reference",
+      "url": "https://cw-mfg.com/resources/unified-thread-calculator",
+      "status": "Public 1/4-20 worked example used for independent staged model. 172/176 selected pitch endpoints agree at four decimals; four differ by 0.0001 in. Not a current-edition normative reproduction."
+    },
+    {
+      "title": "NPT gage comparison and official scope",
+      "url": "https://www.asme.org/codes-standards/find-codes-standards/b1201-pipe-threads-general-purpose-inch",
+      "status": "Current catalog lists B1.20.1-2013 (R2018). Added manual interval comparison for controlled gage specifications; no automatic full calibration data or certification."
     }
   ]
 }
