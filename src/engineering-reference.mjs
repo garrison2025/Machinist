@@ -153,6 +153,16 @@ export function decimalLengthReference(value,unit,denom){
  const fraction=rem?(whole?whole+' ':'')+a+'/'+b:String(whole);
  return {inches,mm:inches*25.4,fraction,rounded:n/denom,error:n/denom-inches};
 }
+/** Published research approximation (Zuback and DebRoy, Materials 2018, Eq. 4).
+ * 35–50 HRC is a deliberately narrow site policy, not a published validation range.
+ * For iron-based research comparison only; no ASTM E140 or universal metal conversion. */
+export function researchVickersRockwell(scale,value,context){
+ if(context!=='iron-research'||!['HRC','HV'].includes(scale)||typeof value!=='number'||!Number.isFinite(value))throw Error('Select iron-based research comparison and a finite HRC or HV reading');
+ const lower=111*Math.exp(.0316*35),upper=111*Math.exp(.0316*50);
+ if(scale==='HRC'&&(value<35||value>50)||scale==='HV'&&(value<lower-1e-9||value>upper+1e-9))throw Error('Outside site-selected research range: HRC 35–50 or equivalent model HV');
+ const hrc=scale==='HRC'?value:Math.log(value/111)/.0316,hv=scale==='HV'?value:111*Math.exp(.0316*hrc);
+ return {HRC:Math.max(35,Math.min(50,hrc)),HV:hv};
+}
  // Selected individually cross-checked factual limits, not a comprehensive standards table.
  // Bossard 2025 p97 and ELESA+GANTER technical data / Fabdigit, normal engagement.
  export const metricCheckpoints=[

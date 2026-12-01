@@ -252,7 +252,7 @@
     "type": "规格候选",
     "keyword": "1 4 bspt thread size",
     "priority": "A",
-    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "gate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
     "indexApproved": false
   },
   {
@@ -484,7 +484,7 @@
     "type": "规格候选",
     "keyword": "british pipe thread chart",
     "priority": "A",
-    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "gate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
     "indexApproved": false
   },
   {
@@ -500,7 +500,7 @@
     "type": "规格候选",
     "keyword": "buttress threads",
     "priority": "B",
-    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "gate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
     "indexApproved": false
   },
   {
@@ -628,7 +628,7 @@
     "type": "规格候选",
     "keyword": "unef thread",
     "priority": "B",
-    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "gate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
     "indexApproved": false
   },
   {
@@ -716,7 +716,7 @@
     "type": "核心工具",
     "keyword": "hardness conversion calculator",
     "priority": "B",
-    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "gate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
     "indexApproved": false
   },
   {
