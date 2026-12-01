@@ -1,0 +1,236 @@
+[
+  {
+    "path": "/",
+    "description": "Free machining calculators for milling feeds and speeds, spindle RPM, material removal rate, thread dimensions, and hole and shaft fits.",
+    "heading": "Choose a machining calculation",
+    "body": "Start with the measurements you have. Use the milling calculator for RPM and table feed, the thread reference for nominal diameters and pitch, or the fit calculator for signed clearance between measured parts.",
+    "links": [
+      [
+        "/tools/speeds-and-feeds-calculator/",
+        "Calculate milling RPM and table feed"
+      ],
+      [
+        "/threads/",
+        "Find a thread size by designation"
+      ],
+      [
+        "/fits/",
+        "Compare clearance, transition and interference fits"
+      ]
+    ]
+  },
+  {
+    "path": "/tools/",
+    "description": "Find 32 machining calculators for spindle speed, feed rate, thread geometry, hole and shaft limits, inspection geometry and unit conversions.",
+    "heading": "Start from the result you need",
+    "body": "If you only need RPM, use the spindle speed calculator. To calculate the volume removed during a cut, choose a process in the material removal rate calculator. To turn a nominal size and signed deviations into upper and lower dimensions, use the tolerance calculator.",
+    "links": [
+      [
+        "/tools/spindle-speed-calculator/",
+        "Calculate spindle RPM"
+      ],
+      [
+        "/tools/metal-removal-rate-calculator/",
+        "Calculate material removed per minute"
+      ],
+      [
+        "/tools/tolerance-calculator/",
+        "Calculate upper and lower dimensional limits"
+      ]
+    ]
+  },
+  {
+    "path": "/threads/",
+    "description": "Look up UNC, UNF, metric and NPT thread designations. Find nominal major diameter and pitch, and calculate basic thread geometry in inches or millimeters.",
+    "heading": "Read a thread designation before entering dimensions",
+    "body": "Unified inch threads use a diameter designation and threads per inch. Metric designations use nominal diameter and pitch in millimeters. An NPT trade size is a pipe designation, so use its reference page to identify the size before comparing dimensions.",
+    "links": [
+      [
+        "/threads/unified/",
+        "Find UNC and UNF nominal sizes"
+      ],
+      [
+        "/threads/metric/",
+        "Find metric thread sizes and pitch"
+      ],
+      [
+        "/threads/npt/",
+        "Find NPT nominal pipe sizes"
+      ]
+    ]
+  },
+  {
+    "path": "/threads/6-32-unc/",
+    "heading": "How to identify a #6-32 UNC thread",
+    "body": "In #6-32 UNC, #6 is the screw size designation and 32 is the number of threads per inch. Dividing one inch by 32 gives a pitch of 0.03125 in. Use the cutting-tap calculator for a theoretical hole estimate. Take class-specific acceptance limits from the applicable controlled standard.",
+    "links": [
+      [
+        "/tools/unc-thread-calculator/",
+        "Calculate UNC basic pitch and minor diameters"
+      ],
+      [
+        "/tools/tap-drill-calculator/",
+        "Estimate a cutting tap drill size"
+      ],
+      [
+        "/threads/8-32-unc/",
+        "Compare the larger #8-32 UNC thread"
+      ]
+    ]
+  },
+  {
+    "path": "/threads/10-32-unf/",
+    "heading": "How to distinguish #10-32 UNF from #10-24 UNC",
+    "body": "The #10 designates the same nominal major diameter in both series. Measure or identify the pitch to distinguish them: #10-32 has 32 TPI and #10-24 has 24 TPI. Use the UNF calculator for basic profile dimensions after identifying the thread.",
+    "links": [
+      [
+        "/tools/unf-thread-calculator/",
+        "Calculate a UNF basic thread profile"
+      ],
+      [
+        "/threads/unified/",
+        "Compare UNC and UNF nominal sizes"
+      ]
+    ]
+  },
+  {
+    "path": "/fits/",
+    "description": "Use 25 mm worked examples to compare H7/g6, H7/k6 and H7/p6 fits. Check clearance or interference from your own hole and shaft limits.",
+    "heading": "Choose the fit calculation for your drawing",
+    "body": "If the drawing gives a nominal size and signed deviations, first calculate the dimensional limits. Use the resulting hole and shaft intervals to classify the fit. The 25 mm examples on this page illustrate the method for one size.",
+    "links": [
+      [
+        "/tools/tolerance-calculator/",
+        "Convert signed deviations into dimensional limits"
+      ],
+      [
+        "/tools/clearance-fit-calculator/",
+        "Calculate minimum and maximum clearance"
+      ],
+      [
+        "/tools/interference-fit-calculator/",
+        "Check diametral interference"
+      ]
+    ]
+  },
+  {
+    "path": "/tools/clearance-fit-calculator/",
+    "description": "Calculate minimum and maximum clearance from entered hole and shaft limits. Interpret slip, transition and interference fits using signed results.",
+    "heading": "How to read the signed clearance result",
+    "body": "Compare the smallest hole to the largest shaft for the minimum clearance, and the largest hole to the smallest shaft for the maximum. A range that crosses zero can produce either clearance or interference, depending on the parts. Use consistent units for all four limits.",
+    "links": [
+      [
+        "/tools/tolerance-calculator/",
+        "Calculate the four limits from signed deviations"
+      ],
+      [
+        "/fits/",
+        "Compare worked fit examples"
+      ],
+      [
+        "/tools/interference-fit-calculator/",
+        "View minimum and maximum interference"
+      ]
+    ]
+  },
+  {
+    "path": "/tools/speeds-and-feeds-calculator/",
+    "description": "Calculate milling spindle RPM and table feed from cutter diameter, cutting speed, tooth count and feed per tooth. Supports metric and inch inputs.",
+    "heading": "Which speed and feed values go into the calculator?",
+    "body": "Cutting speed is the surface speed at the effective cutting diameter. Feed per tooth is the advance assigned to one tooth. Enter both with the effective diameter and the number of cutting teeth to calculate RPM and table feed. Use the machine-limit fields to compare against limits you already know.",
+    "links": [
+      [
+        "/tools/spindle-speed-calculator/",
+        "Calculate RPM from cutting speed and diameter only"
+      ],
+      [
+        "/tools/chip-load-calculator/",
+        "Work backward from RPM and table feed to feed per tooth"
+      ],
+      [
+        "/tools/drilling-calculator/",
+        "Calculate drilling feed per revolution"
+      ]
+    ],
+    "source": [
+      "https://cdn.sandvik.coromant.com/files/sitecollectiondocuments/services/metal-cutting-e-learning/formulas-and-definitions/formulas-and-definitions-for-milling-metric-enu.pdf",
+      "Sandvik Coromant milling formulas"
+    ]
+  },
+  {
+    "path": "/tools/spindle-speed-calculator/",
+    "description": "Calculate spindle RPM from effective cutting diameter and surface speed. Enter diameter and speed in mm and m/min or in inches and SFM.",
+    "heading": "When to use this RPM calculator",
+    "body": "Use this tool when you know cutting speed and effective diameter and only need spindle RPM. For an inch-based conversion in the reverse direction, use SFM to RPM. When you also need milling table feed, use the speeds and feeds calculator.",
+    "links": [
+      [
+        "/tools/sfm-to-rpm-calculator/",
+        "Convert between SFM and RPM"
+      ],
+      [
+        "/tools/speeds-and-feeds-calculator/",
+        "Calculate milling RPM and table feed together"
+      ]
+    ],
+    "source": [
+      "https://cdn.sandvik.coromant.com/files/sitecollectiondocuments/services/metal-cutting-e-learning/formulas-and-definitions/formulas-and-definitions-for-milling-metric-enu.pdf",
+      "Sandvik Coromant spindle-speed formula"
+    ]
+  },
+  {
+    "path": "/tools/metal-removal-rate-calculator/",
+    "description": "Calculate metal removal rate for milling, turning or drilling in cm³/min and in³/min. Enter the cut dimensions and feed for your process.",
+    "heading": "Which dimensions does each MRR method use?",
+    "body": "For milling, enter axial depth, radial width and table feed. For turning, use the outer diameter, radial depth and axial feed. For drilling into solid stock, enter diameter and axial feed. The same feed can give a different removal rate because the cut cross-section changes.",
+    "links": [
+      [
+        "/tools/milling-calculator/",
+        "Calculate milling feed and metal removal together"
+      ],
+      [
+        "/tools/turning-calculator/",
+        "Calculate turning feed and removal rate"
+      ],
+      [
+        "/tools/drilling-calculator/",
+        "Calculate drilling feed and solid-hole removal"
+      ]
+    ],
+    "source": [
+      "https://cdn.sandvik.coromant.com/files/sitecollectiondocuments/services/metal-cutting-e-learning/formulas-and-definitions/formulas-and-definitions-for-milling-metric-enu.pdf",
+      "Sandvik Coromant milling removal-rate formula"
+    ]
+  },
+  {
+    "path": "/tools/drilling-calculator/",
+    "description": "Calculate drilling spindle RPM, axial feed, ideal metal removal rate and net cutting time from drill diameter, speed, feed per revolution and travel.",
+    "heading": "Distinguish feed per revolution from feed rate",
+    "body": "Enter feed per revolution as a distance for one spindle turn. Multiplying it by RPM gives axial feed per minute. The net cutting time uses the travel you enter and omits separate machine motions such as peck retracts or tool changes.",
+    "links": [
+      [
+        "/tools/spindle-speed-calculator/",
+        "Calculate drill RPM only"
+      ],
+      [
+        "/tools/metal-removal-rate-calculator/",
+        "Calculate removal rate from known axial feed"
+      ]
+    ]
+  },
+  {
+    "path": "/tools/sfm-to-rpm-calculator/",
+    "description": "Convert SFM to spindle RPM using the effective diameter in inches, or calculate SFM from a known RPM and diameter.",
+    "heading": "Which diameter belongs in the SFM equation?",
+    "body": "Use the effective diameter at the cutting point. The equation converts circumference times revolutions per minute from inches per minute to feet per minute. To enter cutting speed in meters per minute, use the spindle speed calculator.",
+    "links": [
+      [
+        "/tools/spindle-speed-calculator/",
+        "Calculate RPM using metric cutting speed"
+      ],
+      [
+        "/tools/cutting-speed-calculator/",
+        "Calculate surface speed from RPM and diameter"
+      ]
+    ]
+  }
+]
