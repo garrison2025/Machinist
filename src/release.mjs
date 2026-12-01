@@ -1,3 +1,8 @@
+export function deploymentProfile(config,env) {
+ if(env.CF_PAGES==='1')return env.CF_PAGES_BRANCH==='main'&&config.approved===true?'production':'preview';
+ return env.RELEASE_PROFILE;
+}
+
 // Production is an explicit repository-controlled release, not an environment-variable bypass.
 export function releaseConfig(config,requested,paths){
  if(!requested||requested==='preview')return {profile:'preview',origin:null,approved:new Set()};
