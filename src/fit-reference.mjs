@@ -9,5 +9,5 @@ export function fitLookup(size,hole,shaft){
  const i=bands.findIndex(b=>size<=b[0]),b=bands[i],w=b[Number(hole[1])-5],sw=b[Number(shaft[1])-5];
  let sl,su;switch(shaft[0]){case 'h':sl=-sw;su=0;break;case 'g':su=b[5];sl=su-sw;break;case 'k':sl=b[6];su=sl+sw;break;case 'p':sl=b[7];su=sl+sw;break;}
  if(size+sl/1000<=0)throw Error('Calculated shaft limit is not positive; check applicability of this nominal size.');
- const min=-su,max=w-sl;return {lowerBand:i?bands[i-1][0]:0,upperBand:b[0],hole,shaft,holeDeviations:[0,w],shaftDeviations:[sl,su],holeLimits:[size,size+w/1000],shaftLimits:[size+sl/1000,size+su/1000],clearance:[min,max],type:min===0&&max===0?'Line-to-line':min>=0?'Clearance (zero boundary included)':max<=0?'Interference (zero boundary included)':'Transition'};
+ const min=su===0?0:-su,max=w-sl;return {lowerBand:i?bands[i-1][0]:0,upperBand:b[0],hole,shaft,holeDeviations:[0,w],shaftDeviations:[sl,su],holeLimits:[size,size+w/1000],shaftLimits:[size+sl/1000,size+su/1000],clearance:[min,max],type:min===0&&max===0?'Line-to-line':min>=0?'Clearance (zero boundary included)':max<=0?'Interference (zero boundary included)':'Transition'};
 }
