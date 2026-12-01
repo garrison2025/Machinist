@@ -124,6 +124,27 @@ export function hhFitFromWidths(d,holeWidth,shaftWidth){
  if(![d,holeWidth,shaftWidth].every(x=>typeof x==='number'&&Number.isFinite(x))||d<=0||d>500||holeWidth<=0||shaftWidth<=0||shaftWidth>=1000*d)throw Error('Enter valid positive diameter (up to 500 mm) and widths in micrometers; shaft lower limit must be positive');
  return {hole:[d,d+holeWidth/1000],shaft:[d-shaftWidth/1000,d],holeDeviations:[0,holeWidth],shaftDeviations:[-shaftWidth,0],clearance:[0,holeWidth+shaftWidth]};
 }
+/** NBS Technologic Paper 334 (Petrenko, 1926), section XII (1).
+ * Historical ball/cone experiment only, not modern HBW, HRBW or ASTM E140.
+ * Restrict HRB to 55–100 and HRC to 20–40; do not bridge the published discontinuity at 40.
+ * Return only available values and never extrapolate the narrow B/C overlap. */
+export function historicalRockwellEstimate(scale,value,material){
+ if(material!=='historical-steel'||!['HRB','HRC','Bn'].includes(scale)||typeof value!=='number'||!Number.isFinite(value))throw Error('Select historical steel and a finite supported value');
+ const inRange=(v,l,h)=>v>=l-1e-9&&v<=h+1e-9,lo=7300/(130-55),hi=1420000/60**2;
+ if(scale==='HRB'&&!inRange(value,55,100)||scale==='HRC'&&!inRange(value,20,40)||scale==='Bn'&&!inRange(value,lo,hi))throw Error('Outside historical model range: HRB 55–100, HRC 20–40, or their historical Brinell range');
+ const bn=scale==='HRB'?7300/(130-value):scale==='HRC'?1420000/(100-value)**2:value;
+ const b=130-7300/bn,c=100-Math.sqrt(1420000/bn);
+ return {Bn:bn,HRB:inRange(b,55,100)?Math.max(55,Math.min(100,b)):null,HRC:inRange(c,20,40)?Math.max(20,Math.min(40,c)):null};
+}
+/** Continuous clearance fit model: H hole, f/g/h shaft, IT6–9 only.
+ * Fundamental deviations and widths are formula estimates, not tabulated limits. */
+export function clearanceGradeEstimate(d,holeGrade,shaftLetter,shaftGrade){
+ const h=fitWidthEstimate(d,holeGrade),s=fitWidthEstimate(d,shaftGrade);
+ if(!['f','g','h'].includes(shaftLetter))throw Error('Choose f, g or h shaft position');
+ const es=shaftLetter==='f'?-5.5*h.mean**.41:shaftLetter==='g'?-2.5*h.mean**.34:0,ei=es-s.width;
+ if(d+ei/1000<=0)throw Error('Invalid shaft size');
+ return {band:h.band,mean:h.mean,hole:[d,d+h.width/1000],shaft:[d+ei/1000,d+es/1000],holeDeviations:[0,h.width],shaftDeviations:[ei,es],clearance:[-es,h.width-ei]};
+}
  // Selected individually cross-checked factual limits, not a comprehensive standards table.
  // Bossard 2025 p97 and ELESA+GANTER technical data / Fabdigit, normal engagement.
  export const metricCheckpoints=[

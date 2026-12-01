@@ -334,6 +334,16 @@
       "title": "ASME copyright permissions",
       "url": "https://www.asme.org/codes-standards/find-codes-standards/use-of-asme-copyrighted-information",
       "status": "Permission process for republishing protected standards excerpts. No purchased permission claimed. Pending reference compilations excluded from all generated public builds."
+    },
+    {
+      "title": "Historical hardness equation independent implementation",
+      "url": "https://nvlpubs.nist.gov/nistpubs/nbstechnologic/nbstechnologicpaperT334.pdf",
+      "status": "Section XII (a/b) retrieved as searchable text; rendered screenshot unavailable. Restricted HRB 55–100 and HRC 20–40; high-C discontinuity not implemented. No HV or modern carbide-ball equivalence or data table. Current ASTM E140-26 remains unlicensed; supplier overlap independently corroborated."
+    },
+    {
+      "title": "Clearance fit formula deviation",
+      "url": "https://anowysis.com/analysis-tools/mechanical/tolerances/limits-and-fits/method/",
+      "status": "Independent f/g/h formula estimate using diameter band geometric mean, IT6–IT9; no tabulated standard widths or press-fit grade selection."
     }
   ]
 }

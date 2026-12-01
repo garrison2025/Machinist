@@ -14,7 +14,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Direct nominal/basic geometry and class estimate per size; no certified table.",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Nominal 0.138 in and 32 TPI; competitor results also offer tap drill/head/limits. Major-diameter intent directly met."
     },
     {
       "keyword": "major diameter of 6-32",
@@ -28,7 +33,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Direct nominal/basic geometry and class estimate per size; no certified table.",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Nominal 0.138 in and 32 TPI; competitor results also offer tap drill/head/limits. Major-diameter intent directly met."
     },
     {
       "keyword": "6-32 major diameter",
@@ -42,7 +52,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Direct nominal/basic geometry and class estimate per size; no certified table.",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Nominal 0.138 in and 32 TPI; competitor results also offer tap drill/head/limits. Major-diameter intent directly met."
     },
     {
       "keyword": "6 32 major diameter",
@@ -56,7 +71,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Direct nominal/basic geometry and class estimate per size; no certified table.",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Nominal 0.138 in and 32 TPI; competitor results also offer tap drill/head/limits. Major-diameter intent directly met."
     },
     {
       "keyword": "major diameter 6-32",
@@ -70,7 +90,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Direct nominal/basic geometry and class estimate per size; no certified table.",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Nominal 0.138 in and 32 TPI; competitor results also offer tap drill/head/limits. Major-diameter intent directly met."
     },
     {
       "keyword": "slip fit tolerance",
@@ -84,7 +109,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Existing scope; separate exact intent review required",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Slip fit requests pair-specific clearance and often preferred fit tables. Supplied-limit and H/f/g formula modes useful; no universal or exact preferred table."
     },
     {
       "keyword": "concentricity gdt",
@@ -98,7 +128,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
-      "currentScope": "Original edition-aware explanation, no GD&T acceptance or copied diagram"
+      "currentScope": "Original edition-aware explanation, no GD&T acceptance or copied diagram",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Legacy GD&T explanation, datum and edition-specific control. Direct educational intent covered."
     },
     {
       "keyword": "h6 tolerance",
@@ -112,7 +147,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
-      "currentScope": "H6/h6 nominal-band continuous width estimate and exact supplied-width arithmetic"
+      "currentScope": "H/h and H/f/g estimated widths/clearance plus manual limits; no normative chart.",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Lowercase shaft h6 versus uppercase hole H6; exact size band values requested. Formula only."
     },
     {
       "keyword": "acme thread specifications",
@@ -126,7 +166,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
-      "currentScope": "Ideal general-purpose 29-degree basic geometry and low-lead near-best-wire estimate; no class table"
+      "currentScope": "Ideal general-purpose 29-degree basic geometry and low-lead near-best-wire estimate; no class table",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Mixed basic geometry and full class specifications. Basic 29-degree/ideal wire covered, normative class limits absent."
     },
     {
       "keyword": "acme thread dimensions",
@@ -140,7 +185,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
-      "currentScope": "Ideal general-purpose 29-degree basic geometry and low-lead near-best-wire estimate; no class table"
+      "currentScope": "Ideal general-purpose 29-degree basic geometry and low-lead near-best-wire estimate; no class table",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Mixed basic geometry and full class specifications. Basic 29-degree/ideal wire covered, normative class limits absent."
     },
     {
       "keyword": "h7 hole tolerance",
@@ -154,7 +204,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
-      "currentScope": "H7/h7 nominal-band continuous width estimate and exact supplied-width arithmetic"
+      "currentScope": "H/h and H/f/g estimated widths/clearance plus manual limits; no normative chart.",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Exact hole limits/table dominate public cluster. Formula and supplied limits are useful but not exact rounded table."
     },
     {
       "keyword": "h7 tolerance",
@@ -168,7 +223,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
-      "currentScope": "H7/h7 nominal-band continuous width estimate and exact supplied-width arithmetic"
+      "currentScope": "H/h and H/f/g estimated widths/clearance plus manual limits; no normative chart.",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Exact hole limits/table dominate public cluster. Formula and supplied limits are useful but not exact rounded table."
     },
     {
       "keyword": "tolerance h7",
@@ -182,7 +242,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
-      "currentScope": "H7/h7 nominal-band continuous width estimate and exact supplied-width arithmetic"
+      "currentScope": "H/h and H/f/g estimated widths/clearance plus manual limits; no normative chart.",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Exact hole limits/table dominate public cluster. Formula and supplied limits are useful but not exact rounded table."
     },
     {
       "keyword": "10 32 major diameter",
@@ -196,7 +261,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Direct nominal/basic geometry and class estimate per size; no certified table.",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Nominal 0.190 in / 32 TPI and fine designation direct; thread tolerances estimated only."
     },
     {
       "keyword": "10-32 thread size",
@@ -210,7 +280,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Direct nominal/basic geometry and class estimate per size; no certified table.",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Nominal 0.190 in / 32 TPI and fine designation direct; thread tolerances estimated only."
     },
     {
       "keyword": "10-32 unf",
@@ -224,7 +299,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Direct nominal/basic geometry and class estimate per size; no certified table.",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Nominal 0.190 in / 32 TPI and fine designation direct; thread tolerances estimated only."
     },
     {
       "keyword": "metal removal rate",
@@ -238,7 +318,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Existing scope; separate exact intent review required",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Milling/turning/drilling removal volume per time from supplied geometry and feed. Independent arithmetic scope matches."
     },
     {
       "keyword": "metal removal rate formula",
@@ -252,7 +337,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Existing scope; separate exact intent review required",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Milling/turning/drilling removal volume per time from supplied geometry and feed. Independent arithmetic scope matches."
     },
     {
       "keyword": "tolerance h8",
@@ -266,7 +356,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
-      "currentScope": "H8/h8 nominal-band continuous width estimate and exact supplied-width arithmetic"
+      "currentScope": "H/h and H/f/g estimated widths/clearance plus manual limits; no normative chart.",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Upper/lowercase and diameter-band numerical limits; estimate only."
     },
     {
       "keyword": "20x1 5",
@@ -280,7 +375,8 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": null,
-      "currentScope": null
+      "currentScope": null,
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof"
     },
     {
       "keyword": ".5/2.75",
@@ -294,7 +390,8 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": null,
-      "currentScope": null
+      "currentScope": null,
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof"
     },
     {
       "keyword": "stellite",
@@ -308,7 +405,8 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": null,
-      "currentScope": null
+      "currentScope": null,
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof"
     },
     {
       "keyword": "haynes 188",
@@ -322,7 +420,8 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": null,
-      "currentScope": null
+      "currentScope": null,
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof"
     },
     {
       "keyword": "stellite 6",
@@ -336,7 +435,8 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": null,
-      "currentScope": null
+      "currentScope": null,
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof"
     },
     {
       "keyword": "g00",
@@ -350,7 +450,8 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": null,
-      "currentScope": null
+      "currentScope": null,
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof"
     },
     {
       "keyword": "8 32 thread",
@@ -364,7 +465,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Direct nominal/basic geometry and class estimate per size; no certified table.",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Nominal 0.164 in and 32 TPI direct; class limits estimated only."
     },
     {
       "keyword": "8-32 unc",
@@ -378,7 +484,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Direct nominal/basic geometry and class estimate per size; no certified table.",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Nominal 0.164 in and 32 TPI direct; class limits estimated only."
     },
     {
       "keyword": "8 32 unc",
@@ -392,7 +503,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Direct nominal/basic geometry and class estimate per size; no certified table.",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Nominal 0.164 in and 32 TPI direct; class limits estimated only."
     },
     {
       "keyword": "4-40 thread size",
@@ -406,7 +522,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Direct nominal/basic geometry and class estimate per size; no certified table.",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Nominal 0.112 in and 40 TPI direct; class limits estimated only."
     },
     {
       "keyword": "bsp 1/4 dimensions",
@@ -420,7 +541,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Existing scope; separate exact intent review required",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "BSPP versus BSPT and nominal-versus-actual diameter. Basic dimensions only."
     },
     {
       "keyword": "1 4 bspt thread size",
@@ -434,7 +560,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Existing scope; separate exact intent review required",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Tapered thread identification and basic reference dimensions; full gauge limits unavailable."
     },
     {
       "keyword": "drill feed speed calculator",
@@ -448,7 +579,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Existing scope; separate exact intent review required",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "RPM/feed/time from given cutting data match; competitors may recommend material-specific settings, which are intentionally omitted."
     },
     {
       "keyword": "drill spindle speed calculator",
@@ -462,7 +598,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Existing scope; separate exact intent review required",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "RPM/feed/time from given cutting data match; competitors may recommend material-specific settings, which are intentionally omitted."
     },
     {
       "keyword": "drill feed and speed calculator",
@@ -476,7 +617,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Existing scope; separate exact intent review required",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "RPM/feed/time from given cutting data match; competitors may recommend material-specific settings, which are intentionally omitted."
     },
     {
       "keyword": "drill speed and feed calculator",
@@ -490,7 +636,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Existing scope; separate exact intent review required",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "RPM/feed/time from given cutting data match; competitors may recommend material-specific settings, which are intentionally omitted."
     },
     {
       "keyword": "drill feed rate calculator",
@@ -504,7 +655,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Existing scope; separate exact intent review required",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "RPM/feed/time from given cutting data match; competitors may recommend material-specific settings, which are intentionally omitted."
     },
     {
       "keyword": "drill feeds and speeds calculator",
@@ -518,7 +674,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Existing scope; separate exact intent review required",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "RPM/feed/time from given cutting data match; competitors may recommend material-specific settings, which are intentionally omitted."
     },
     {
       "keyword": "cutting speed feed",
@@ -532,7 +693,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Existing scope; separate exact intent review required",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Formula-based calculator from supplied surface speed and chip load directly relevant; material recommendations excluded."
     },
     {
       "keyword": "feeds and speeds",
@@ -546,7 +712,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Existing scope; separate exact intent review required",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Formula-based calculator from supplied surface speed and chip load directly relevant; material recommendations excluded."
     },
     {
       "keyword": "speed feed calculator",
@@ -560,7 +731,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Existing scope; separate exact intent review required",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Formula-based calculator from supplied surface speed and chip load directly relevant; material recommendations excluded."
     },
     {
       "keyword": "feeds and speeds calculator",
@@ -574,7 +750,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Existing scope; separate exact intent review required",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Formula-based calculator from supplied surface speed and chip load directly relevant; material recommendations excluded."
     },
     {
       "keyword": "cutting speeds and feeds calculator",
@@ -588,7 +769,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Existing scope; separate exact intent review required",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Formula-based calculator from supplied surface speed and chip load directly relevant; material recommendations excluded."
     },
     {
       "keyword": "speeds and feeds calculator",
@@ -602,7 +788,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Existing scope; separate exact intent review required",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Formula-based calculator from supplied surface speed and chip load directly relevant; material recommendations excluded."
     },
     {
       "keyword": "hrc hardness",
@@ -616,7 +807,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
-      "currentScope": "User-supplied calibration interpolation only; prior public reference points excluded."
+      "currentScope": "Historical NBS Rockwell–Brinell comparison + supplied calibration; no modern E140 lookup.",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "HRC definition supported; competing converters offer modern conversions, not equivalent to historical Bn. Keep standard-data gate."
     },
     {
       "keyword": "1/2-20 thread",
@@ -630,7 +826,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Direct nominal/basic geometry and class estimate per size; no certified table.",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Nominal 0.500 in and 20 TPI direct; class estimate not standard table."
     },
     {
       "keyword": "press fit tolerance chart",
@@ -644,7 +845,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
-      "currentScope": "Independent H/h formula and supplied widths; no press-fit grade chart or table."
+      "currentScope": "H/h and H/f/g estimated widths/clearance plus manual limits; no normative chart.",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Preferred press/transition combinations and exact standard charts expected; estimated IT widths and supplied limits only."
     },
     {
       "keyword": "hole shaft tolerance chart",
@@ -658,7 +864,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
-      "currentScope": "Independent H/h formula and supplied widths; no press-fit grade chart or table."
+      "currentScope": "H/h and H/f/g estimated widths/clearance plus manual limits; no normative chart.",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Preferred press/transition combinations and exact standard charts expected; estimated IT widths and supplied limits only."
     },
     {
       "keyword": "hole and shaft tolerance chart",
@@ -672,7 +883,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
-      "currentScope": "Independent H/h formula and supplied widths; no press-fit grade chart or table."
+      "currentScope": "H/h and H/f/g estimated widths/clearance plus manual limits; no normative chart.",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Preferred press/transition combinations and exact standard charts expected; estimated IT widths and supplied limits only."
     },
     {
       "keyword": "inches in fraction",
@@ -686,7 +902,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Existing scope; separate exact intent review required",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Decimal/fraction/mm conversions and rounding precision. Plain decimal-inch phrase ambiguous; hold if input/output direction unclear."
     },
     {
       "keyword": "inches to fractions",
@@ -700,7 +921,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Existing scope; separate exact intent review required",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Decimal/fraction/mm conversions and rounding precision. Plain decimal-inch phrase ambiguous; hold if input/output direction unclear."
     },
     {
       "keyword": "inches fractions",
@@ -714,7 +940,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Existing scope; separate exact intent review required",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Decimal/fraction/mm conversions and rounding precision. Plain decimal-inch phrase ambiguous; hold if input/output direction unclear."
     },
     {
       "keyword": "inches to fraction",
@@ -728,7 +959,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Existing scope; separate exact intent review required",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Decimal/fraction/mm conversions and rounding precision. Plain decimal-inch phrase ambiguous; hold if input/output direction unclear."
     },
     {
       "keyword": "inches decimal to fraction",
@@ -742,7 +978,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Existing scope; separate exact intent review required",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Decimal/fraction/mm conversions and rounding precision. Plain decimal-inch phrase ambiguous; hold if input/output direction unclear."
     },
     {
       "keyword": "inches in decimals to inches in fractions",
@@ -756,7 +997,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Existing scope; separate exact intent review required",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Decimal/fraction/mm conversions and rounding precision. Plain decimal-inch phrase ambiguous; hold if input/output direction unclear."
     },
     {
       "keyword": "decimal inches to inches",
@@ -770,7 +1016,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_BUILD_AND_RELEASE_TESTS",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Existing scope; separate exact intent review required",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Decimal/fraction/mm conversions and rounding precision. Plain decimal-inch phrase ambiguous; hold if input/output direction unclear."
     },
     {
       "keyword": "3 4 16 thread",
@@ -784,7 +1035,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "PENDING_NOMINAL_SCOPE_RELEASE",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Direct nominal/basic geometry and class estimate per size; no certified table.",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Nominal 0.750 in and 16 TPI direct; class estimate only."
     },
     {
       "keyword": "unef thread",
@@ -798,7 +1054,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Existing scope; separate exact intent review required",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "Extra-fine definition plus preferred size lists. Existing reference explanation only, no complete size table."
     },
     {
       "keyword": "buttress threads",
@@ -812,7 +1073,12 @@
       "liveUsSerpVerified": false,
       "approved": false,
       "currentReleaseGate": "BLOCKED_DATA_AND_RIGHTS",
-      "currentScope": "Existing scope; separate exact intent review required"
+      "currentScope": "Existing scope; separate exact intent review required",
+      "intentReview": "Original V2.2 keyword text assessed against current feature scope; no geo-controlled SERP proof",
+      "publicSearchQuerySubmitted": true,
+      "publicSearchEvidenceDate": "2026-12-01",
+      "publicSearchScope": "Aggregated public result clusters; not a US geolocated ranking",
+      "intentFinding": "B1.9 1973 reaffirmed 2025 asymmetric profile; public standard scope only; size/limits/load tables not reproduced."
     }
   ]
 }
