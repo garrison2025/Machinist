@@ -52,7 +52,7 @@
     "type": "目录/参考",
     "keyword": "hole tolerance table",
     "priority": "B",
-    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "gate": "PENDING_INDEPENDENT_SCOPE_RELEASE",
     "indexApproved": false
   },
   {

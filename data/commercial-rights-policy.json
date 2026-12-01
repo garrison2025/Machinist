@@ -93,6 +93,12 @@
       "status": "publish",
       "publicScope": "Independent implementation of 2018 Materials equation 4 with site-limited 35–50 HRC research comparison; no conversion table.",
       "basis": "Mathematical relationship, attribution to Zuback and DebRoy and linked research; not a standard table or material-specific acceptance claim."
+    },
+    {
+      "category": "Isolated 25 mm fit examples",
+      "status": "publish",
+      "publicScope": "Three worked dimensional examples with independently calculated outcomes and exact arithmetic for user-provided data; no full standard table",
+      "basis": "Individual dimensional facts cross-checked in multiple public references; original presentation and formulas, not a reproduction of a proprietary compilation. This policy does not establish permission for full table reuse."
     }
   ],
   "excludedMarkers": [

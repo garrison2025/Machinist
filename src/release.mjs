@@ -10,7 +10,7 @@ export function releaseConfig(config,requested,paths){
 export function robotsFor(release,route){return release.approved.has(route)?'index,follow':'noindex,nofollow'}
 export function sitemapFor(release){if(release.profile!=='production')return null;return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+[...release.approved].sort().map(p=>'<url><loc>'+release.origin+p.replaceAll('&','&amp;')+'</loc></url>').join('')+'</urlset>\n'}
 
-export const independentScopePaths=["/fits/h6/","/fits/h7/","/fits/h8/","/fits/h9/","/threads/acme/","/reference/concentricity/","/tools/npt-thread-calculator/","/tools/iso-fits-calculator/","/threads/bsp/","/threads/1-4-bspt/","/threads/unef/","/threads/buttress/","/tools/hardness-conversion-calculator/"];
+export const independentScopePaths=["/fits/h6/","/fits/h7/","/fits/h8/","/fits/h9/","/threads/acme/","/reference/concentricity/","/tools/npt-thread-calculator/","/tools/iso-fits-calculator/","/threads/bsp/","/threads/1-4-bspt/","/threads/unef/","/threads/buttress/","/tools/hardness-conversion-calculator/","/fits/"];
 /** Route flags are independent of the requested origin. Prevent configuration-only bypass of
  * known blocked rights/standard modules. Formula/limited pages still need explicit content approval. */
 export function assertRouteGates(release,routes,specs){
