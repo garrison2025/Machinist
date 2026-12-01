@@ -9,8 +9,9 @@ await page.goto(base+'/');assert.ok(await page.locator('.home-hero').isVisible()
 await page.locator('#search').fill('6–32');
 assert.ok(await page.locator('#directory-references a[href="/threads/6-32-unc/"]').isVisible());
 assert.ok(await page.locator('#search-empty').isHidden());
-await page.locator('#search').fill('');
-assert.ok(await page.locator('#directory-references').isHidden());
+await page.locator('#search').press('ControlOrMeta+a');
+await page.locator('#search').press('Backspace');
+await page.locator('#directory-references').waitFor({state:'hidden'});
 assert.ok(await page.locator('.category').count()===6);await page.screenshot({path:'artifacts/home-'+viewport.width+'.png',fullPage:true});await page.locator('.theme-toggle').click();assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');await page.screenshot({path:'artifacts/home-dark-'+viewport.width+'.png',fullPage:true});await page.locator('.theme-toggle').click();if(viewport.width<800){await page.locator('.nav-toggle').click();assert.ok(await page.locator('#nav-links').isVisible());await page.keyboard.press('Escape');assert.ok(!(await page.locator('#nav-links').isVisible()))}await page.locator('[data-filter="CNC"]').click();assert.ok(await page.locator('.catalog .tile[data-group="CNC"]:visible').count()>0);assert.equal(await page.locator('.catalog .tile[data-group="Threads"]:visible').count(),0);await page.locator('[data-filter="all"]').click();await page.locator('#search').fill('thread');assert.ok(await page.locator('.tile:visible').count()>0);assert.ok(await page.locator('.tile[hidden]').count()>0);
 await page.goto(base+'/contact/');
 assert.equal(await page.getByRole('link',{name:'Open the GitHub issue tracker'}).getAttribute('href'),'https://github.com/garrison2025/Machinist/issues');
