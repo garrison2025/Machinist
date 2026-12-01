@@ -145,5 +145,12 @@ export const threadPresets=[
     "diameter": 0.875,
     "tpi": 14,
     "series": "UNF"
+  },
+  {
+    "slug": "1-8-unc",
+    "path": "/threads/1-8-unc/",
+    "diameter": 1,
+    "tpi": 8,
+    "series": "UNC"
   }
 ];

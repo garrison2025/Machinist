@@ -471,6 +471,106 @@ export const modes=[
     "formula": "mm=in×25.4; m/min=SFM×0.3048; cm³=in³×16.387064",
     "source": "Exact SI inch and foot conversions"
   }
+,
+{
+  "id": "hardness-interpolation",
+  "title": "Hardness conversion from your calibration points",
+  "tools": [
+    30
+  ],
+  "description": "Supply two paired measurements from the same material, condition and test methods. Default numbers are synthetic interpolation examples, NOT material hardness data. No extrapolation, no ASTM E140 lookup or acceptance decision.",
+  "inputs": [
+    {
+      "id": "x0",
+      "label": "Source-scale value at point A",
+      "value": 20,
+      "min": 0,
+      "max": 1000000000,
+      "integer": false
+    },
+    {
+      "id": "y0",
+      "label": "Target-scale value at point A",
+      "value": 200,
+      "min": 0,
+      "max": 1000000000,
+      "integer": false
+    },
+    {
+      "id": "x1",
+      "label": "Source-scale value at point B",
+      "value": 40,
+      "min": 0,
+      "max": 1000000000,
+      "integer": false
+    },
+    {
+      "id": "y1",
+      "label": "Target-scale value at point B",
+      "value": 400,
+      "min": 0,
+      "max": 1000000000,
+      "integer": false
+    },
+    {
+      "id": "x",
+      "label": "Source-scale value to interpolate",
+      "value": 30,
+      "min": 0,
+      "max": 1000000000,
+      "integer": false
+    }
+  ],
+  "formula": "y = y0 + (x−x0)(y1−y0)/(x1−x0)",
+  "source": "https://store.astm.org/standards/e140"
+},
+{
+  "id": "thread-limit-check",
+  "title": "Thread diameter limits from supplied drawing deviations",
+  "tools": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "description": "Enter one diameter's nominal value and signed lower/upper deviations from your approved drawing or standard. This is a single dimensional comparison, not a thread-class lookup or a gaging decision.",
+  "inputs": [
+    {
+      "id": "d",
+      "label": "Nominal diameter (mm)",
+      "value": 10,
+      "min": 0.000001,
+      "max": 1000000000,
+      "integer": false
+    },
+    {
+      "id": "lo",
+      "label": "Lower deviation (mm)",
+      "value": -0.02,
+      "min": -1000000,
+      "max": 1000000000,
+      "integer": false
+    },
+    {
+      "id": "hi",
+      "label": "Upper deviation (mm)",
+      "value": 0.01,
+      "min": -1000000,
+      "max": 1000000000,
+      "integer": false
+    },
+    {
+      "id": "m",
+      "label": "Measured diameter (mm)",
+      "value": 9.99,
+      "min": 0.000001,
+      "max": 1000000000,
+      "integer": false
+    }
+  ],
+  "formula": "Lower = D + lo; upper = D + hi; distances to limits",
+  "source": "Independent limit arithmetic"
+}
 ];
 function compute(m,o){const r=[],put=(label,value,unit="")=>{if(!Number.isFinite(value))throw Error("Non-finite result");r.push({label,value,unit})},fail=s=>{throw Error(s)},pi=Math.PI;
 switch(m){
@@ -485,6 +585,8 @@ case "taper-reference":{let d=o.d+o.x/o.ratio;if(d<=0)fail("Diameter must remain
 case "stack-three":{let c=o.a+o.b+o.c,w=o.ta+o.tb+o.tc;put("Nominal chain",c,"mm");put("Worst-case lower",c-w,"mm");put("Worst-case upper",c+w,"mm");put("RSS half-width",Math.hypot(o.ta,o.tb,o.tc),"mm");break}
 case "fraction-to-decimal":put("Decimal inches",o.a/o.b,"in");put("Millimeters",o.a/o.b*25.4,"mm");break;
 case "imperial-to-metric":put("Metric value",o.x*[25.4,.3048,16.387064][o.kind],["mm","m/min","cm³"][o.kind]);break;
+case "hardness-interpolation":if(o.x1<=o.x0)fail("Source point B must exceed point A");if(o.y1<=o.y0)fail("Use increasing paired hardness measurements");if(o.x<o.x0||o.x>o.x1)fail("Outside supplied calibration interval; no extrapolation");put("Interpolated target-scale value",o.y0+(o.x-o.x0)*(o.y1-o.y0)/(o.x1-o.x0));break;
+case "thread-limit-check":{let lo=o.d+o.lo,hi=o.d+o.hi;if(lo<=0||o.lo>o.hi)fail("Invalid diameter limits");put("Lower limit",lo,"mm");put("Upper limit",hi,"mm");put("Measured minus lower limit",o.m-lo,"mm");put("Upper limit minus measured",hi-o.m,"mm");break}
 default:fail("Unknown mode")}
 return r}
 export function runAdvanced(s,raw){const o={};for(const f of s.inputs){const a=raw[f.id];if(a===undefined||a===null||String(a).trim()==="")throw Error(f.label+" is required");let v=Number(a);if(!Number.isFinite(v)||v<f.min||v>f.max||f.integer&&!Number.isInteger(v))throw Error("Invalid "+f.label);o[f.id]=v}return compute(s.id,o)}

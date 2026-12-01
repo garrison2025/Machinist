@@ -1097,7 +1097,7 @@ export const specs=[
     "slug": "hardness-conversion-calculator",
     "name": "Hardness Conversion Calculator",
     "group": "Conversions",
-    "description": "HRC is a Rockwell hardness scale. Conversion depends on material and verified tables; no unverified conversion is provided.",
+    "description": "HRC is a Rockwell hardness scale. Standard table lookup is unavailable; interpolate between your own paired calibration measurements in the additional mode.",
     "inputs": [],
     "formula": "Conversion blocked pending approved material-specific data.",
     "mode": "blocked"

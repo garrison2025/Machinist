@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {modes,runAdvanced} from '../src/advanced.mjs';
+const calc=(id,raw)=>runAdvanced(modes.find(m=>m.id===id),raw);
+test('hardness interpolation only between supplied pairs',()=>{const o={x0:20,y0:200,x1:40,y1:400,x:30};assert.equal(calc('hardness-interpolation',o)[0].value,300);assert.equal(calc('hardness-interpolation',{...o,x:20})[0].value,200);assert.throws(()=>calc('hardness-interpolation',{...o,x:41}));assert.throws(()=>calc('hardness-interpolation',{...o,x1:20}));assert.throws(()=>calc('hardness-interpolation',{...o,y1:100}))});
+test('manual thread limit arithmetic and invalid order',()=>{const o={d:10,lo:-.02,hi:.01,m:9.99};const r=calc('thread-limit-check',o);assert.ok(Math.abs(r[0].value-9.98)<1e-10);assert.ok(Math.abs(r[1].value-10.01)<1e-10);assert.throws(()=>calc('thread-limit-check',{...o,lo:.03}));assert.throws(()=>calc('thread-limit-check',{...o,lo:-10}))});

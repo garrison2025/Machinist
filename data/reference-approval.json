@@ -1,0 +1,152 @@
+{
+  "bsp": [
+    {
+      "path": "/threads/1-1-4-bspp/",
+      "name": "G 1 1/4 BSPP",
+      "tpi": 11,
+      "form": "parallel",
+      "sources": [
+        "https://www.iso.org/standard/33777.html",
+        "https://www.bspsales.co.uk/tools-thread.asp"
+      ],
+      "productionApproved": false
+    },
+    {
+      "path": "/threads/1-2-bspp/",
+      "name": "G 1/2 BSPP",
+      "tpi": 14,
+      "form": "parallel",
+      "sources": [
+        "https://www.iso.org/standard/33777.html",
+        "https://www.bspsales.co.uk/tools-thread.asp"
+      ],
+      "productionApproved": false
+    },
+    {
+      "path": "/threads/1-2-bspt/",
+      "name": "R 1/2 BSPT",
+      "tpi": 14,
+      "form": "tapered",
+      "sources": [
+        "https://www.iso.org/standard/20819.html",
+        "https://www.bspsales.co.uk/tools-thread.asp"
+      ],
+      "productionApproved": false
+    },
+    {
+      "path": "/threads/1-4-bspp/",
+      "name": "G 1/4 BSPP",
+      "tpi": 19,
+      "form": "parallel",
+      "sources": [
+        "https://www.iso.org/standard/33777.html",
+        "https://www.bspsales.co.uk/tools-thread.asp"
+      ],
+      "productionApproved": false
+    },
+    {
+      "path": "/threads/1-8-bspp/",
+      "name": "G 1/8 BSPP",
+      "tpi": 28,
+      "form": "parallel",
+      "sources": [
+        "https://www.iso.org/standard/33777.html",
+        "https://www.bspsales.co.uk/tools-thread.asp"
+      ],
+      "productionApproved": false
+    },
+    {
+      "path": "/threads/1-8-bspt/",
+      "name": "R 1/8 BSPT",
+      "tpi": 28,
+      "form": "tapered",
+      "sources": [
+        "https://www.iso.org/standard/20819.html",
+        "https://www.bspsales.co.uk/tools-thread.asp"
+      ],
+      "productionApproved": false
+    },
+    {
+      "path": "/threads/3-4-bspp/",
+      "name": "G 3/4 BSPP",
+      "tpi": 14,
+      "form": "parallel",
+      "sources": [
+        "https://www.iso.org/standard/33777.html",
+        "https://www.bspsales.co.uk/tools-thread.asp"
+      ],
+      "productionApproved": false
+    }
+  ],
+  "notes": [
+    {
+      "path": "/threads/bspp/",
+      "name": "BSPP parallel pipe threads",
+      "description": "G designations refer to parallel pipe threads under ISO 228-1. A nominal pipe size is not an outside diameter. The seal arrangement depends on the actual fitting; thread engagement alone does not establish pressure tightness.",
+      "source": "https://www.iso.org/standard/33777.html"
+    },
+    {
+      "path": "/threads/whitworth/",
+      "name": "Whitworth thread identification",
+      "description": "The Whitworth profile has a 55 degree included angle with rounded roots and crests. BSW fastening threads and British pipe threads have different designations and dimensions. A 60 degree unified geometry calculator cannot establish Whitworth dimensions.",
+      "source": "https://www.boltscience.com/pages/screw4.htm"
+    },
+    {
+      "path": "/threads/1-2-10-acme-2g/",
+      "name": "1/2-10 ACME 2G thread identification",
+      "description": "The explicit designation expresses nominal 0.5 inch diameter, 10 TPI and a general-purpose class 2G. Axial pitch is 0.1 inch (2.54 mm). ASME B1.5 covers ACME geometry and classes. The nominal designation does not establish class limits or fit. Do not apply 60 degree unified formulas to the 29 degree ACME form.",
+      "source": "https://www.asme.org/codes-standards/find-codes-standards/b1-5-acme-screw-threads"
+    }
+  ],
+  "ledger": [
+    {
+      "family": "Unified threads",
+      "standard": "ASME B1.1",
+      "url": "https://www.asme.org/codes-standards/find-codes-standards?designatorCategory=B1",
+      "scope": "Nominal size and theoretical basic geometry only",
+      "limitsApproved": false
+    },
+    {
+      "family": "Metric threads",
+      "standard": "ISO 965-1:2026",
+      "url": "https://www.iso.org/standard/87889.html",
+      "scope": "Nominal size and theoretical basic geometry only",
+      "limitsApproved": false
+    },
+    {
+      "family": "Fits",
+      "standard": "ISO 286-1:2010",
+      "url": "https://www.iso.org/standard/45975.html",
+      "scope": "User-supplied deviations and widths; no grade lookup",
+      "limitsApproved": false
+    },
+    {
+      "family": "NPT",
+      "standard": "ASME B1.20.1",
+      "url": "https://www.asme.org/codes-standards/find-codes-standards/b1201-pipe-threads-general-purpose-inch",
+      "scope": "Pitch identification and user-supplied reference-plane taper",
+      "limitsApproved": false
+    },
+    {
+      "family": "BSPP/BSPT",
+      "standard": "ISO 228-1 / ISO 7-1",
+      "url": "https://www.iso.org/standard/33777.html",
+      "scope": "Nominal identification; no limits or compatibility approval",
+      "limitsApproved": false
+    },
+    {
+      "family": "ACME",
+      "standard": "ASME B1.5",
+      "url": "https://www.asme.org/codes-standards/find-codes-standards/b1-5-acme-screw-threads",
+      "scope": "Designation and profile only",
+      "limitsApproved": false
+    },
+    {
+      "family": "Hardness",
+      "standard": "ASTM E140",
+      "url": "https://store.astm.org/standards/e140",
+      "scope": "User-supplied paired measurements only; no standard conversion table",
+      "limitsApproved": false
+    }
+  ]
+}

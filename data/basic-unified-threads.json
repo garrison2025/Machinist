@@ -271,5 +271,18 @@
     ],
     "scope": "Nominal diameter and TPI only; historical government handbook corroborates these facts; no class limits or tap recommendations imported.",
     "productionApproved": false
+  },
+  {
+    "slug": "1-8-unc",
+    "path": "/threads/1-8-unc/",
+    "diameter": 1,
+    "tpi": 8,
+    "series": "UNC",
+    "sources": [
+      "https://normtorial.com/unc-unf-thread-chart/",
+      "https://www.govinfo.gov/content/pkg/GOVPUB-W-53474847ec8b93e37b1715a293c72c03/pdf/GOVPUB-W-53474847ec8b93e37b1715a293c72c03.pdf#page=181"
+    ],
+    "scope": "Nominal diameter and TPI only; historical National Coarse source corroborates the nominal combination, not modern class limits.",
+    "productionApproved": false
   }
 ]
