@@ -15,3 +15,18 @@ export function acmeGeometry(d,tpi,starts){if(!Number.isFinite(d)||!Number.isFin
 // Soft steel B-scale reference is separate from C-scale reference; HBS uses a steel-ball indenter, not HBW.
 export const softSteelAnchors=[{HRB:55,HV:100,HBS:100},{HRB:60,HV:107,HBS:107},{HRB:70,HV:125,HBS:125},{HRB:80,HV:150,HBS:150},{HRB:90,HV:185,HBS:185},{HRB:95,HV:210,HBS:210},{HRB:100,HV:240,HBS:240}];
 export function softSteelConvert(scale,value,material){if(material!=='soft-non-austenitic-steel'||!['HRB','HV','HBS'].includes(scale)||typeof value!=='number'||!Number.isFinite(value))throw Error('Select soft non-austenitic steel and HRB, HV or HBS');const rows=softSteelAnchors;if(value<rows[0][scale]||value>rows.at(-1)[scale])throw Error('Outside supported soft-steel range; no extrapolation');const exact=rows.find(r=>r[scale]===value);if(exact)return {...exact,interpolated:false};const i=rows.findIndex(r=>r[scale]>value),a=rows[i-1],b=rows[i],t=(value-a[scale])/(b[scale]-a[scale]);return {HRB:a.HRB+t*(b.HRB-a.HRB),HV:a.HV+t*(b.HV-a.HV),HBS:a.HBS+t*(b.HBS-a.HBS),interpolated:true}}
+
+/** Ideal NPT 1:16 diameter taper. A turn is an axial pitch, not a gage manufacturing tolerance. */
+export function nptL1Displacement(slug,turns){
+ if(typeof turns!=='number'||!Number.isFinite(turns)||Math.abs(turns)>1)throw Error('Enter a signed offset from -1 to +1 turn');
+ const r=nptGeometry(slug),axial=turns*r.p;
+ return {axial,diameterChange:axial/16,oneTurnAxial:r.p,oneTurnDiameter:r.p/16};
+}
+/** User-supplied deviations in micrometres; no ISO class inference. */
+export function metricManualLimits(d,p,feature,majorLow,majorHigh,pitchLow,pitchHigh){
+ if(![d,p,majorLow,majorHigh,pitchLow,pitchHigh].every(v=>typeof v==='number'&&Number.isFinite(v))||d<=0||p<=0||d<=1.082532*p||!['external','internal'].includes(feature)||majorLow>majorHigh||pitchLow>pitchHigh)throw Error('Enter a valid profile and ordered deviations');
+ const basicPitch=d-Math.sqrt(3)*3*p/8,basicCrest=feature==='external'?d:d-Math.sqrt(3)*5*p/8;
+ const crest=[basicCrest+majorLow/1000,basicCrest+majorHigh/1000],pitch=[basicPitch+pitchLow/1000,basicPitch+pitchHigh/1000];
+ if(Math.min(...crest,...pitch)<=0||(feature==='external'?crest[0]<=pitch[1]:crest[1]>=pitch[0]))throw Error('The supplied limits do not describe an ordered thread profile');
+ return {crest,pitch,basicCrest,basicPitch};
+}
