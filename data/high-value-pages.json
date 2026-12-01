@@ -203,9 +203,9 @@
     "path": "/tools/hardness-conversion-calculator/",
     "tier": "B",
     "keyword": "hardness conversion calculator",
-    "title": "Hardness Conversion Calculator & HRC Scale",
-    "h1": "Hardness Conversion Calculator",
-    "description": "Understand HRC and interpolate between your own paired hardness calibration measurements; no universal conversion table.",
+    "title": "Hardness Conversion Calculator: Research Estimates and Calibration",
+    "h1": "Hardness Conversion Calculator: Research Estimates and Calibration",
+    "description": "Estimate hardness within the published research ranges or interpolate between your own material-specific calibration pairs.",
     "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
     "indexApproved": false
   },
