@@ -103,7 +103,7 @@
       "family": "Unified threads",
       "standard": "ASME B1.1",
       "url": "https://www.asme.org/codes-standards/find-codes-standards?designatorCategory=B1",
-      "scope": "Nominal size and theoretical basic geometry only",
+      "scope": "Nominal geometry and six selected 2A/2B pitch-diameter limit references. No other class limits or full standard database.",
       "limitsApproved": false
     },
     {
@@ -124,7 +124,7 @@
       "family": "NPT",
       "standard": "ASME B1.20.1",
       "url": "https://www.asme.org/codes-standards/find-codes-standards/b1201-pipe-threads-general-purpose-inch",
-      "scope": "Pitch identification and user-supplied reference-plane taper",
+      "scope": "Ten nominal size basic dimensions D, P, E0, L1, E1, L2 and E2; no gage manufacturing limits or inspection acceptance.",
       "limitsApproved": false
     },
     {
@@ -145,7 +145,7 @@
       "family": "Hardness",
       "standard": "ASTM E140",
       "url": "https://store.astm.org/standards/e140",
-      "scope": "User-supplied paired measurements only; no standard conversion table",
+      "scope": "Five selected HRC/HV and four HBW non-austenitic steel reference checkpoints; bounded interpolation and user calibration. No full ASTM E140 table.",
       "limitsApproved": false
     }
   ],
@@ -184,6 +184,21 @@
       "title": "H/h and common shaft reference subset",
       "url": "https://calibr.pro/tables/iso-tolerance-chart/",
       "status": "Selected individual numerical values cross-checked against shopmath.org/charts/iso-tolerances and normtorial.com/iso-286-fits/. Own data structure and calculations; no full standards table or third-party code copied. Formal production rights review pending."
+    },
+    {
+      "title": "Selected unified pitch diameter checks",
+      "url": "https://waldengage.com/thread-reference/",
+      "status": "Six selected 2A/2B pitch-diameter pairs checked against Westport and relevant tool manufacturer values. Public reference sources differ by 0.0001 in in some secondary tables; exact standard edition and redistribution rights remain pending."
+    },
+    {
+      "title": "NPT basic geometry cross-check",
+      "url": "https://amesweb.info/Screws/NPT-Thread-Chart.aspx",
+      "status": "Ten planned nominal sizes checked against Refmanual. D, TPI and L1 used as factual inputs; E0, E1, L2 and E2 calculated independently. No gauge tolerance approval."
+    },
+    {
+      "title": "Non-austenitic steel hardness reference",
+      "url": "https://www.struers.com/-/media/Struers-media-library/Knowledge/Hardness-Testing/Hardness-Conversion-Poster-2025.pdf?lm=20250123T082321Z",
+      "status": "Five sparse HRC/HV checkpoints and four HBW checkpoints cross-checked with manufacturer poster and public comparison. Interpolation is approximate, no extrapolation or materials outside the stated scope. Not a full standard dataset."
     }
   ]
 }

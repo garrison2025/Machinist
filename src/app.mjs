@@ -63,3 +63,6 @@ initLibrary();
 
 import {initFitReference} from './fit-ui.mjs';
 initFitReference();
+
+import {initEngineeringReference} from './engineering-reference-ui.mjs';
+initEngineeringReference();
