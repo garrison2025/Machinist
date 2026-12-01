@@ -1,3 +1,3 @@
-# Machinist Tools
+# Machinist Tools — V2.2 implementation preview
 
-V2.2 engineering workbench. Initial repository; preview only until data, quality and release gates pass.
+Build: Node 22, `npm test`, `npm run build`. Cloudflare Pages: production branch main, command npm run build, output dist. No paid dependency. Preview intentionally noindex and ad-free. 32 routes, 29 basic/limited/formula modes and three blocked data-dependent tools. This is not a production-complete release: full unit/mode/visualization, independent source/standard permissions, 114 route review, 22 high-value page implementation, browser/competitor tests, actual ad isolation and domain/production indexing remain pending. The public repository contains derived candidate route/SEO briefs only, not the proprietary raw Semrush report. Do not enable indexing or ads before documented acceptance. Monthly GitHub validation is scheduled; no external scheduler.

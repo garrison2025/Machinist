@@ -1,0 +1,914 @@
+[
+  {
+    "path": "/",
+    "type": "目录/参考",
+    "keyword": "—",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/about/",
+    "type": "目录/参考",
+    "keyword": "—",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/accessibility/",
+    "type": "目录/参考",
+    "keyword": "—",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/changelog/",
+    "type": "目录/参考",
+    "keyword": "—",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/contact/",
+    "type": "目录/参考",
+    "keyword": "—",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/disclaimer/",
+    "type": "目录/参考",
+    "keyword": "—",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/fits/",
+    "type": "目录/参考",
+    "keyword": "hole tolerance table",
+    "priority": "B",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/fits/h6/",
+    "type": "规格候选",
+    "keyword": "h6 tolerance",
+    "priority": "S",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/fits/h7/",
+    "type": "规格候选",
+    "keyword": "h7 tolerance",
+    "priority": "S",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/fits/h8/",
+    "type": "规格候选",
+    "keyword": "h8 tolerance",
+    "priority": "S",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/fits/h9/",
+    "type": "规格候选",
+    "keyword": "h9 tolerance",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/guides/",
+    "type": "目录/参考",
+    "keyword": "—",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/methodology/",
+    "type": "目录/参考",
+    "keyword": "—",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/privacy/",
+    "type": "目录/参考",
+    "keyword": "—",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/reference/concentricity/",
+    "type": "目录/参考",
+    "keyword": "concentricity gdt",
+    "priority": "S",
+    "gate": "PENDING_CONTENT_RIGHTS_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/sources/",
+    "type": "目录/参考",
+    "keyword": "—",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/terms/",
+    "type": "目录/参考",
+    "keyword": "—",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/",
+    "type": "目录/参考",
+    "keyword": "pitch diameter",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/1-1-2-npt/",
+    "type": "规格候选",
+    "keyword": "1 1 2 npt",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/1-1-4-bspp/",
+    "type": "规格候选",
+    "keyword": "1 1/4 bspp",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/1-1-4-npt/",
+    "type": "规格候选",
+    "keyword": "1 1 4 npt dimensions",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/1-16-npt/",
+    "type": "规格候选",
+    "keyword": "1 16 npt dimensions",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/1-2-10-acme-2g/",
+    "type": "规格候选",
+    "keyword": "1/2-10 2g acme thread specs",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/1-2-13-unc/",
+    "type": "规格候选",
+    "keyword": "1 2 13 thread dimensions",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/1-2-20-unf/",
+    "type": "规格候选",
+    "keyword": "1 2 20 thread dimensions",
+    "priority": "B",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/1-2-bspp/",
+    "type": "规格候选",
+    "keyword": "g 1/2 thread",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/1-2-bspt/",
+    "type": "规格候选",
+    "keyword": "1 2 bspt thread size",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/1-2-npt/",
+    "type": "规格候选",
+    "keyword": "1 2 npt thread dimensions",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/1-4-20-unc/",
+    "type": "规格候选",
+    "keyword": "1 4 20 thread",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/1-4-28-unf/",
+    "type": "规格候选",
+    "keyword": "1/4-28 thread dimensions",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/1-4-bspp/",
+    "type": "规格候选",
+    "keyword": "1/4 bspp dimensions",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/1-4-bspt/",
+    "type": "规格候选",
+    "keyword": "1 4 bspt thread size",
+    "priority": "A",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/1-4-npt/",
+    "type": "规格候选",
+    "keyword": "1/4 npt size",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/1-8-bspp/",
+    "type": "规格候选",
+    "keyword": "g1 8 thread",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/1-8-bspt/",
+    "type": "规格候选",
+    "keyword": "1 8 bspt dimensions",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/1-8-npt/",
+    "type": "规格候选",
+    "keyword": "npt thread 1 8",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/1-8-unc/",
+    "type": "规格候选",
+    "keyword": "1-8 thread dimensions",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/1-npt/",
+    "type": "规格候选",
+    "keyword": "1 npt dimensions",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/10-24-unc/",
+    "type": "规格候选",
+    "keyword": "10-24 diameter",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/10-32-unf/",
+    "type": "规格候选",
+    "keyword": "10 32 major diameter",
+    "priority": "S",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/2-1-2-npt/",
+    "type": "规格候选",
+    "keyword": "2-1/2 npt",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/2-56-unc/",
+    "type": "规格候选",
+    "keyword": "2 56 thread dimensions",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/3-4-10-unc/",
+    "type": "规格候选",
+    "keyword": "3/4-10 thread dimensions",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/3-4-16-unf/",
+    "type": "规格候选",
+    "keyword": "3 4 16 unf",
+    "priority": "B",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/3-4-bspp/",
+    "type": "规格候选",
+    "keyword": "3/4 g thread",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/3-4-npt/",
+    "type": "规格候选",
+    "keyword": "3 4 npt thread",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/3-8-16-unc/",
+    "type": "规格候选",
+    "keyword": "3/8-16 minor diameter",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/3-8-24-unf/",
+    "type": "规格候选",
+    "keyword": "3/8-24 thread dimensions",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/3-8-npt/",
+    "type": "规格候选",
+    "keyword": "3/8 npt dimensions",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/4-40-unc/",
+    "type": "规格候选",
+    "keyword": "4 40 thread dimensions",
+    "priority": "A",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/5-16-18-unc/",
+    "type": "规格候选",
+    "keyword": "thread 5/16-18",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/5-16-24-unf/",
+    "type": "规格候选",
+    "keyword": "5/16-24 thread dimensions",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/5-8-11-unc/",
+    "type": "规格候选",
+    "keyword": "5 8 11 unc",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/5-8-18-unf/",
+    "type": "规格候选",
+    "keyword": "5 8 18 unf thread",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/6-32-unc/",
+    "type": "规格候选",
+    "keyword": "6-32 major diameter",
+    "priority": "S",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/7-16-20-unf/",
+    "type": "规格候选",
+    "keyword": "7 16 x 20 unf",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/7-8-14-unf/",
+    "type": "规格候选",
+    "keyword": "7 8 14 thread specs",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/8-32-unc/",
+    "type": "规格候选",
+    "keyword": "8-32 major dia",
+    "priority": "A",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/9-16-18-unf/",
+    "type": "规格候选",
+    "keyword": "9 16 18 thread specs",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/acme/",
+    "type": "规格候选",
+    "keyword": "acme thread specifications",
+    "priority": "S",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/bsp/",
+    "type": "规格候选",
+    "keyword": "british pipe thread chart",
+    "priority": "A",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/bspp/",
+    "type": "规格候选",
+    "keyword": "bspp thread chart",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/buttress/",
+    "type": "规格候选",
+    "keyword": "buttress threads",
+    "priority": "B",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/m10/",
+    "type": "规格候选",
+    "keyword": "m10 thread",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/m12-x-1-25/",
+    "type": "规格候选",
+    "keyword": "m12x1 25 thread size",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/m12/",
+    "type": "规格候选",
+    "keyword": "m12 thread dimensions",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/m14-x-1-25/",
+    "type": "规格候选",
+    "keyword": "m14x1 25",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/m18-x-1/",
+    "type": "规格候选",
+    "keyword": "m18x1 thread dimensions",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/m2-5/",
+    "type": "规格候选",
+    "keyword": "m2.5 screw dimensions",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/m2/",
+    "type": "规格候选",
+    "keyword": "m2 thread dimensions",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/m20-x-1-5/",
+    "type": "规格候选",
+    "keyword": "m20x1.5",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/m3/",
+    "type": "规格候选",
+    "keyword": "m3 thread",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/m4/",
+    "type": "规格候选",
+    "keyword": "m4 thread dimensions",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/m5/",
+    "type": "规格候选",
+    "keyword": "m5 thread",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/m6/",
+    "type": "规格候选",
+    "keyword": "m6 thread",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/m8/",
+    "type": "规格候选",
+    "keyword": "m8 thread",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/metric/",
+    "type": "目录/参考",
+    "keyword": "iso threading",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/npt/",
+    "type": "目录/参考",
+    "keyword": "npt thread specs",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/unef/",
+    "type": "规格候选",
+    "keyword": "unef thread",
+    "priority": "B",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/unified/",
+    "type": "目录/参考",
+    "keyword": "thread dimensions chart",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/whitworth/",
+    "type": "规格候选",
+    "keyword": "whitworth threading",
+    "priority": "BASELINE",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/",
+    "type": "目录/参考",
+    "keyword": "machining calculator",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/bolt-circle-calculator/",
+    "type": "核心工具",
+    "keyword": "bolt circle solver",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/bonus-tolerance-calculator/",
+    "type": "核心工具",
+    "keyword": "—",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/chip-load-calculator/",
+    "type": "核心工具",
+    "keyword": "feed per tooth calculator",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/clearance-fit-calculator/",
+    "type": "核心工具",
+    "keyword": "slip fit tolerance",
+    "priority": "S",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/cutting-speed-calculator/",
+    "type": "核心工具",
+    "keyword": "—",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/drilling-calculator/",
+    "type": "核心工具",
+    "keyword": "drill spindle speed calculator",
+    "priority": "A",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/feed-rate-calculator/",
+    "type": "核心工具",
+    "keyword": "feed rate calculator",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/hardness-conversion-calculator/",
+    "type": "核心工具",
+    "keyword": "hardness conversion calculator",
+    "priority": "B",
+    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/inch-fraction-calculator/",
+    "type": "核心工具",
+    "keyword": "inch fraction calculator",
+    "priority": "B",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/interference-fit-calculator/",
+    "type": "核心工具",
+    "keyword": "interference fit calculator",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/iso-fits-calculator/",
+    "type": "核心工具",
+    "keyword": "iso hole tolerance calculator",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/machining-time-calculator/",
+    "type": "核心工具",
+    "keyword": "—",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/metal-removal-rate-calculator/",
+    "type": "核心工具",
+    "keyword": "metal removal rate",
+    "priority": "S",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/metric-imperial-converter/",
+    "type": "核心工具",
+    "keyword": "—",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/metric-thread-calculator/",
+    "type": "核心工具",
+    "keyword": "metric thread calculator",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/milling-calculator/",
+    "type": "核心工具",
+    "keyword": "mill cutting speed calculator",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/npt-thread-calculator/",
+    "type": "核心工具",
+    "keyword": "npt thread calculator",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/scallop-height-calculator/",
+    "type": "核心工具",
+    "keyword": "—",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/sfm-to-rpm-calculator/",
+    "type": "核心工具",
+    "keyword": "surface feet per minute calculator",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/sine-bar-calculator/",
+    "type": "核心工具",
+    "keyword": "sine bar calculator",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/sine-plate-calculator/",
+    "type": "核心工具",
+    "keyword": "sine plate calculator",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/speeds-and-feeds-calculator/",
+    "type": "核心工具",
+    "keyword": "speeds and feeds calculator",
+    "priority": "A",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/spindle-speed-calculator/",
+    "type": "核心工具",
+    "keyword": "spindle speed calculator",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/tap-drill-calculator/",
+    "type": "核心工具",
+    "keyword": "—",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/thread-calculator/",
+    "type": "核心工具",
+    "keyword": "thread calculator",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/tolerance-calculator/",
+    "type": "核心工具",
+    "keyword": "tolerance calculator",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/tolerance-stack-up-calculator/",
+    "type": "核心工具",
+    "keyword": "—",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/tolerance-zone-visualizer/",
+    "type": "核心工具",
+    "keyword": "—",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/true-position-calculator/",
+    "type": "核心工具",
+    "keyword": "true position calculator",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/turning-calculator/",
+    "type": "核心工具",
+    "keyword": "feeds and speeds calculator lathe",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/unc-thread-calculator/",
+    "type": "核心工具",
+    "keyword": "—",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/unf-thread-calculator/",
+    "type": "核心工具",
+    "keyword": "—",
+    "priority": "BASELINE",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "indexApproved": false
+  }
+]

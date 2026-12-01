@@ -1,0 +1,10 @@
+import {specs,run} from './engine.mjs';
+const form=document.querySelector('[data-tool]'), fmt=x=>typeof x==='number'?new Intl.NumberFormat('en-US',{maximumSignificantDigits:9}).format(x):x;
+if(form){const s=specs.find(x=>x.id===Number(form.dataset.tool));const result=document.querySelector('#results'),status=document.querySelector('#status');let last=[];
+function render(){try{last=run(s,Object.fromEntries(new FormData(form)));result.replaceChildren();for(const r of last){const div=document.createElement('div');div.className='result';const a=document.createElement('span'),b=document.createElement('strong');a.textContent=r.label;b.textContent=fmt(r.value)+' '+r.unit;div.append(a,b);result.append(div)}status.textContent='Calculated from your inputs. Verify before use.';document.querySelector('#copy').disabled=false;document.querySelector('#export').disabled=false}catch(e){last=[];result.replaceChildren();status.textContent=e.message;document.querySelector('#copy').disabled=true;document.querySelector('#export').disabled=true}}
+form.addEventListener('submit',e=>{e.preventDefault();render()});form.addEventListener('input',render);form.addEventListener('reset',()=>queueMicrotask(render));render();
+const report=()=>[s.name,...Array.from(new FormData(form)).map(([k,v])=>s.inputs.find(f=>f.id===k).label+': '+v),...last.map(r=>r.label+': '+fmt(r.value)+' '+r.unit),'Preview; not a certified engineering result.'].join('\n');
+document.querySelector('#copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(report());status.textContent='Copied.'}catch{status.textContent='Clipboard unavailable; use Download.'}});
+document.querySelector('#export').addEventListener('click',()=>{const u=URL.createObjectURL(new Blob([report()],{type:'text/plain'}));const a=document.createElement('a');a.href=u;a.download=s.slug+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)});
+}
+const search=document.querySelector('#search');if(search)search.addEventListener('input',()=>{const q=search.value.trim().toLowerCase();for(const e of document.querySelectorAll('[data-search]'))e.hidden=!e.dataset.search.includes(q)});

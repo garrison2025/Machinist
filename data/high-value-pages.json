@@ -1,0 +1,222 @@
+[
+  {
+    "path": "/fits/h6/",
+    "tier": "S",
+    "keyword": "h6 tolerance",
+    "title": "H6 and h6 Tolerance: Hole & Shaft Limits",
+    "h1": "H6 Hole and h6 Shaft Tolerance",
+    "description": "Select hole H6 or shaft h6 and a nominal size to view verified deviations and limits.",
+    "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
+    "indexApproved": false
+  },
+  {
+    "path": "/fits/h7/",
+    "tier": "S",
+    "keyword": "h7 tolerance",
+    "title": "H7 and h7 Tolerance: Hole & Shaft Limits",
+    "h1": "H7 Hole and h7 Shaft Tolerance",
+    "description": "Select hole H7 or shaft h7, enter a nominal size and view verified tolerance limits and a zone diagram.",
+    "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
+    "indexApproved": false
+  },
+  {
+    "path": "/fits/h8/",
+    "tier": "S",
+    "keyword": "h8 tolerance",
+    "title": "H8 and h8 Tolerance: Hole & Shaft Limits",
+    "h1": "H8 Hole and h8 Shaft Tolerance",
+    "description": "Compare verified H8 hole and h8 shaft tolerance limits by nominal size with a labeled diagram.",
+    "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
+    "indexApproved": false
+  },
+  {
+    "path": "/reference/concentricity/",
+    "tier": "S",
+    "keyword": "concentricity gdt",
+    "title": "Concentricity in GD&T: Legacy ASME and ISO",
+    "h1": "Concentricity in GD&T",
+    "description": "Learn how concentricity differs across GD&T standards, why ASME Y14.5-2018 removed it, and what to check on legacy drawings.",
+    "gate": "PENDING_CONTENT_RIGHTS_AND_RELEASE_TESTS; content/intent/independent test; noindex until approval",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/10-32-unf/",
+    "tier": "S",
+    "keyword": "10 32 major diameter",
+    "title": "10-32 UNF Thread Dimensions & Size",
+    "h1": "10-32 UNF Thread Dimensions",
+    "description": "Check 10-32 UNF thread size, pitch and basic diameters, with unit conversion and verified limits when available.",
+    "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/6-32-unc/",
+    "tier": "S",
+    "keyword": "6-32 major diameter",
+    "title": "6-32 UNC Thread Dimensions & Major Diameter",
+    "h1": "6-32 UNC Thread Dimensions",
+    "description": "Find the basic major and pitch diameters for 6-32 UNC, with inch/mm dimensions and verified limits where available.",
+    "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/acme/",
+    "tier": "S",
+    "keyword": "acme thread specifications",
+    "title": "ACME Thread Specifications & Profile",
+    "h1": "ACME Thread Specifications",
+    "description": "Understand ACME thread profiles, sizes and dimensional terminology, with links to verified calculations.",
+    "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/clearance-fit-calculator/",
+    "tier": "S",
+    "keyword": "slip fit tolerance",
+    "title": "Clearance Fit Calculator & Slip Fit Tolerance",
+    "h1": "Clearance Fit Calculator",
+    "description": "Calculate minimum and maximum clearance from verified or user-entered hole and shaft limits and compare slip-fit options.",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS; content/intent/independent test; noindex until approval",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/metal-removal-rate-calculator/",
+    "tier": "S",
+    "keyword": "metal removal rate",
+    "title": "Metal Removal Rate (MRR) Calculator",
+    "h1": "Metal Removal Rate Calculator",
+    "description": "Calculate metal removal rate for milling, turning or drilling from your own dimensions and feed inputs, in metric or inch units.",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS; content/intent/independent test; noindex until approval",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/1-4-bspt/",
+    "tier": "A",
+    "keyword": "1 4 bspt thread size",
+    "title": "1/4 BSPT Thread Size & Dimensions",
+    "h1": "1/4 BSPT Thread Size",
+    "description": "Identify the 1/4 BSPT tapered thread and check verified reference dimensions and units.",
+    "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/4-40-unc/",
+    "tier": "A",
+    "keyword": "4 40 thread dimensions",
+    "title": "4-40 UNC Thread Size & Dimensions",
+    "h1": "4-40 UNC Thread Dimensions",
+    "description": "Look up 4-40 UNC thread size, pitch and basic dimensions in inches and millimeters.",
+    "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/8-32-unc/",
+    "tier": "A",
+    "keyword": "8-32 major dia",
+    "title": "8-32 UNC Thread Size & Dimensions",
+    "h1": "8-32 UNC Thread Dimensions",
+    "description": "Look up 8-32 UNC thread size and basic dimensions, with a labeled profile and verified limits when available.",
+    "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/bsp/",
+    "tier": "A",
+    "keyword": "british pipe thread chart",
+    "title": "BSP Thread Dimensions: BSPP vs BSPT",
+    "h1": "BSP Thread Dimensions",
+    "description": "Compare parallel and tapered BSP thread families and identify the correct reference before using dimensions.",
+    "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/drilling-calculator/",
+    "tier": "A",
+    "keyword": "drill spindle speed calculator",
+    "title": "Drill Speed and Feed Calculator",
+    "h1": "Drill Speed and Feed Calculator",
+    "description": "Calculate drill RPM, feed rate and machining time using diameter, cutting speed and feed per revolution.",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS; content/intent/independent test; noindex until approval",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/speeds-and-feeds-calculator/",
+    "tier": "A",
+    "keyword": "speeds and feeds calculator",
+    "title": "Speeds and Feeds Calculator for Machining",
+    "h1": "Speeds and Feeds Calculator",
+    "description": "Calculate RPM and feed rate from tool diameter, cutting speed and feed inputs. Compare milling, turning and drilling setups.",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS; content/intent/independent test; noindex until approval",
+    "indexApproved": false
+  },
+  {
+    "path": "/fits/",
+    "tier": "B",
+    "keyword": "hole tolerance table",
+    "title": "Hole and Shaft Tolerance Charts & Fits",
+    "h1": "Hole and Shaft Tolerance Reference",
+    "description": "Find verified hole and shaft tolerance grades and compare clearance, transition and interference fits.",
+    "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/1-2-20-unf/",
+    "tier": "B",
+    "keyword": "1 2 20 thread dimensions",
+    "title": "1/2-20 UNF Thread Dimensions",
+    "h1": "1/2-20 UNF Thread Size",
+    "description": "Check 1/2-20 UNF basic dimensions and pitch, with clear inch and metric units.",
+    "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/3-4-16-unf/",
+    "tier": "B",
+    "keyword": "3 4 16 unf",
+    "title": "3/4-16 UNF Thread Dimensions",
+    "h1": "3/4-16 UNF Thread Size",
+    "description": "Check the 3/4-16 UNF thread profile and basic dimensions with verified data where available.",
+    "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/buttress/",
+    "tier": "B",
+    "keyword": "buttress threads",
+    "title": "Buttress Threads: Profile & Specifications",
+    "h1": "Buttress Thread Profile and Specifications",
+    "description": "Understand buttress thread geometry and the scope of verified inch thread standards without mixing thread forms.",
+    "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
+    "indexApproved": false
+  },
+  {
+    "path": "/threads/unef/",
+    "tier": "B",
+    "keyword": "unef thread",
+    "title": "UNEF Thread Series: Sizes & Dimensions",
+    "h1": "UNEF Thread Series",
+    "description": "Understand the extra-fine unified thread series and compare it with UNC and UNF using verified specifications.",
+    "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/hardness-conversion-calculator/",
+    "tier": "B",
+    "keyword": "hardness conversion calculator",
+    "title": "Hardness Conversion Calculator & HRC Scale",
+    "h1": "Hardness Conversion Calculator",
+    "description": "Learn what HRC means and convert hardness scales only for supported materials and verified conversion ranges.",
+    "gate": "BLOCKED_DATA_AND_RIGHTS; content/intent/independent test; noindex until approval",
+    "indexApproved": false
+  },
+  {
+    "path": "/tools/inch-fraction-calculator/",
+    "tier": "B",
+    "keyword": "inch fraction calculator",
+    "title": "Inch Fraction Calculator: Decimal to Fraction",
+    "h1": "Inch Fraction Calculator",
+    "description": "Convert decimal inches to exact or nearest fractions with selectable denominator, rounding error and metric equivalents.",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS; content/intent/independent test; noindex until approval",
+    "indexApproved": false
+  }
+]
