@@ -1,0 +1,87 @@
+{
+  "version": "2026-12-01",
+  "basis": "US-focused conservative publication policy; not legal advice or a legal license opinion; no paid rights purchase",
+  "authorities": [
+    {
+      "title": "NIST technical publication rights policy",
+      "url": "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications"
+    },
+    {
+      "title": "17 USC 102(b): methods and principles",
+      "url": "https://uscode.house.gov/us/usc/119-118/t17/s102/"
+    },
+    {
+      "title": "ISO copyright policy",
+      "url": "https://www.iso.org/copyright.html"
+    },
+    {
+      "title": "ASME reproduction permissions",
+      "url": "https://www.asme.org/codes-standards/find-codes-standards/use-of-asme-copyrighted-information"
+    },
+    {
+      "title": "NBS Handbook H28 (1969), Part I, historical source",
+      "url": "https://nvlpubs.nist.gov/nistpubs/hb/1970/hb28-scan1.pdf"
+    }
+  ],
+  "categories": [
+    {
+      "category": "Original calculator formulas, graphics, and user inputs",
+      "status": "publish",
+      "publicScope": "Independent geometry, CNC, conversions, measured and user-provided limit arithmetic",
+      "basis": "Original implementation of mathematical methods; user input remains local"
+    },
+    {
+      "category": "Individual nominal thread identity and basic dimensions",
+      "status": "publish",
+      "publicScope": "Selected diameter and pitch facts; derived nominal geometry, no certification",
+      "basis": "Historical federal and manufacturer factual corroboration; no copied chart presentation"
+    },
+    {
+      "category": "Historical government technical publications",
+      "status": "reference",
+      "publicScope": "Citations only in this release; verify authorship and third-party exceptions before any extraction",
+      "basis": "NIST technical-series rights policy; historical edition explicitly identified"
+    },
+    {
+      "category": "Unified selected class reference compilation",
+      "status": "excluded",
+      "publicScope": "Independent continuous and staged estimates instead",
+      "basis": "No blanket republication permission established"
+    },
+    {
+      "category": "Metric 6H/6g selected class reference compilation",
+      "status": "excluded",
+      "publicScope": "Independent estimates and user-supplied deviations instead",
+      "basis": "No blanket republication permission established"
+    },
+    {
+      "category": "NPT working gage axial reference",
+      "status": "excluded",
+      "publicScope": "Basic geometry, observed datum offsets and user-supplied interval comparison",
+      "basis": "ASME copyright and incomplete validation"
+    },
+    {
+      "category": "ISO fit width and shaft deviation lookup",
+      "status": "excluded",
+      "publicScope": "Continuous H/h estimate and exact supplied widths; other supplied signed limits",
+      "basis": "ISO republication permission not established"
+    },
+    {
+      "category": "Hardness conversion reference compilations",
+      "status": "excluded",
+      "publicScope": "Interpolation between user-supplied material-specific calibration points",
+      "basis": "No standard-table republication permission; no universal conversion asserted"
+    }
+  ],
+  "excludedMarkers": [
+    "data-fit-reference",
+    "data-engineering-reference=\"unified\"",
+    "data-engineering-reference=\"metric-class\"",
+    "data-engineering-reference=\"npt-gage-axial\"",
+    "data-engineering-reference=\"hardness\"",
+    "data-engineering-reference=\"soft-hardness\"",
+    "Selected 2A / 2B and 3A / 3B pitch-diameter limits",
+    "Selected 6H / 6g normal-engagement limits",
+    "Selected hole / shaft tolerance widths"
+  ]
+}
