@@ -1170,7 +1170,7 @@ function calculate(id,o){
  if([1,2,3,4].includes(id)){const p=id===2||id===3?1/o.p:o.p,d=o.d, u=id===2||id===3?"in":"mm", mid=d-0.6495190528*p, minor=d-1.0825317547*p; if(minor<=0)bad("Pitch too large for this basic profile");put("Basic major diameter",d,u);put("Basic pitch diameter",mid,u);put("Basic internal minor diameter",minor,u);put("Lead",p*o.s,u);put("Basic lead angle",Math.atan(p*o.s/(pi*mid))*180/pi,"°");put("Pitch",p,u);put("TPI",(u==="in"?1:25.4)/p);return res}
  if(id===6){if(o.p>=o.d)bad("Pitch must be less than diameter");put("Approximate cutting tap drill",o.d-o.p,"mm");put("Approximate cutting tap drill",(o.d-o.p)/25.4,"in")}
  if(id===7){if(o.lo>o.hi||o.d+o.lo<0)bad("Invalid deviation limits");put("Lower limit",o.d+o.lo,"mm");put("Upper limit",o.d+o.hi,"mm");put("Tolerance width",o.hi-o.lo,"mm")}
- if(id===9||id===10){if(o.hl>o.hu||o.sl>o.su)bad("Lower limit exceeds upper");let a=o.hl-o.su,b=o.hu-o.sl;put("Minimum "+(id===9?"clearance":"interference"),id===9?a:-b,"mm");put("Maximum "+(id===9?"clearance":"interference"),id===9?b:-a,"mm");put("Fit",a>=0?"Clearance (zero boundary included)":b<=0?"Interference (zero boundary included)":"Transition")}
+ if(id===9||id===10){if(o.hl>o.hu||o.sl>o.su)bad("Lower limit exceeds upper");let a=o.hl-o.su,b=o.hu-o.sl;put("Minimum "+(id===9?"clearance":"interference"),id===9?a:-b,"mm");put("Maximum "+(id===9?"clearance":"interference"),id===9?b:-a,"mm");put("Fit",a===0&&b===0?"Line-to-line (zero clearance)":a>=0?"Clearance (zero boundary included)":b<=0?"Interference (zero boundary included)":"Transition")}
  if(id===11){let c=o.a+o.b,w=o.ta+o.tb;put("Nominal chain",c,"mm");put("Worst-case lower",c-w,"mm");put("Worst-case upper",c+w,"mm");put("RSS half-width (independent equal-confidence assumption)",Math.hypot(o.ta,o.tb),"mm")}
  if(id===12){let r=n(o.v,o.d),v=r*o.z*o.f;speed(r);rate(v);put("Limit comparison",o.maxn&&r>o.maxn||o.maxf&&v>o.maxf?"Entered limit exceeded":"No entered limit exceeded")}
  if(id===13)speed(n(o.v,o.d));
@@ -1184,7 +1184,7 @@ function calculate(id,o){
  if(id===23){if(o.kind===0&&o.ae>o.d)bad("Width exceeds diameter");if(o.kind===1&&o.ap>o.d/2)bad("Depth exceeds radius");mrr((o.kind===0?o.ap*o.ae:o.kind===1?pi*o.ap*(o.d-o.ap):pi*o.d**2/4)*o.vf)}
  if(id===24){for(let i=0;i<o.n;i++){let a=(o.a+i*360/o.n)*pi/180;put("Hole "+(i+1),`${(o.x+o.d/2*Math.cos(a)).toFixed(6)}, ${(o.y+o.d/2*Math.sin(a)).toFixed(6)}`,"X, Y mm")}}
  if(id===25||id===26){if(o.h>o.l)bad("Height exceeds center distance");put("Gauge block height",o.l*Math.sin(o.a*pi/180),"mm");put("Reverse angle",Math.asin(o.h/o.l)*180/pi,"°")}
- if(id===27){if(o.s>2*o.r||o.h>o.r)bad("Outside flat-surface ball geometry");put("Scallop height",o.r-Math.sqrt(o.r**2-(o.s/2)**2),"mm");put("Reverse stepover",2*Math.sqrt(2*o.r*o.h-o.h**2),"mm")}
+ if(id===27){if(o.s>2*o.r||o.h>o.r)bad("Outside flat-surface ball geometry");put("Scallop height",(o.s/2)**2/(o.r+Math.sqrt(Math.max(0,o.r**2-(o.s/2)**2))),"mm");put("Reverse stepover",2*Math.sqrt(2*o.r*o.h-o.h**2),"mm")}
  if(id===28){put("Net cutting time",o.l*o.n/o.vf,"min");put("Total time",o.l*o.n/o.vf+o.extra,"min")}
  if(id===29){let k=Math.sign(o.x)*Math.round(Math.abs(o.x)*o.n),g=(a,b)=>b?g(b,a%b):a,div=g(Math.abs(k),o.n);put("Nearest fraction",`${k/div}/${o.n/div}`,"in");put("Signed approximation error",k/o.n-o.x,"in");put("Exact input",o.x*25.4,"mm")}
  if(id===31){speed(12*o.v/(pi*o.d));put("Reverse surface speed",pi*o.d*o.n/12,"SFM")}

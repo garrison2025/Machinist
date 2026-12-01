@@ -148,5 +148,37 @@
       "scope": "User-supplied paired measurements only; no standard conversion table",
       "limitsApproved": false
     }
+  ],
+  "research": [
+    {
+      "title": "DLA FED-STD-H28 Section 2 unified inch threads",
+      "url": "https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=53604",
+      "status": "Active directory record; underlying revision B 1991; validated 2024-01-12. Full document and incorporated third-party content not cleared."
+    },
+    {
+      "title": "DLA FED-STD-H28 Section 21 metric threads",
+      "url": "https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=53622",
+      "status": "Active directory record; underlying revision B 1984; validated 2024-01-23. No current ISO equivalence assumed."
+    },
+    {
+      "title": "DLA FED-STD-H28 Section 7 pipe threads",
+      "url": "https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=53608",
+      "status": "Official directory; gauge data and redistribution rights remain unverified."
+    },
+    {
+      "title": "ISO 286 open-source candidate",
+      "url": "https://github.com/chenzefeng09/iso-286-fits",
+      "status": "MIT reported by author; actual data and third-party source permissions not verified. No code or tables imported."
+    },
+    {
+      "title": "ASTM E140-26 official scope",
+      "url": "https://store.astm.org/e0140-26.html",
+      "status": "Published scope identifies material-specific conversion tables; no table imported."
+    },
+    {
+      "title": "US government copyright guidance",
+      "url": "https://www.usa.gov/government-copyright",
+      "status": "Government sites may contain third-party copyrighted materials. Access alone does not establish reuse rights."
+    }
   ]
 }

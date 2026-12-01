@@ -571,6 +571,98 @@ export const modes=[
   "formula": "Lower = D + lo; upper = D + hi; distances to limits",
   "source": "Independent limit arithmetic"
 }
+,
+{
+  "id": "fit-deviations",
+  "title": "Fit limits from signed hole and shaft deviations",
+  "tools": [
+    7,
+    8,
+    9,
+    10
+  ],
+  "description": "Use signed deviations from your own verified drawing. The default numbers are an arithmetic example for a 25 mm hole and shaft, not an automatic ISO grade lookup.",
+  "inputs": [
+    {
+      "id": "d",
+      "label": "Nominal diameter (mm)",
+      "value": 25,
+      "min": 0.000001,
+      "max": 1000000000,
+      "integer": false
+    },
+    {
+      "id": "hl",
+      "label": "Hole lower deviation (mm)",
+      "value": 0,
+      "min": -1000000,
+      "max": 1000000000,
+      "integer": false
+    },
+    {
+      "id": "hu",
+      "label": "Hole upper deviation (mm)",
+      "value": 0.021,
+      "min": -1000000,
+      "max": 1000000000,
+      "integer": false
+    },
+    {
+      "id": "sl",
+      "label": "Shaft lower deviation (mm)",
+      "value": -0.02,
+      "min": -1000000,
+      "max": 1000000000,
+      "integer": false
+    },
+    {
+      "id": "su",
+      "label": "Shaft upper deviation (mm)",
+      "value": -0.007,
+      "min": -1000000,
+      "max": 1000000000,
+      "integer": false
+    }
+  ],
+  "formula": "Hole and shaft limits = D + respective deviation; Cmin = HL − SU; Cmax = HU − SL",
+  "source": "Independent arithmetic; compare the specified drawing."
+},
+{
+  "id": "fractional-drill-match",
+  "title": "Nearest fractional drill candidates",
+  "tools": [
+    6
+  ],
+  "description": "Compare the theoretical D−P cutting-tap estimate with mathematical fractional-inch increments. These are candidate sizes, not a manufacturer's stocked drill list or recommended cutting/forming tap sizes.",
+  "inputs": [
+    {
+      "id": "d",
+      "label": "Major diameter (mm)",
+      "value": 10,
+      "min": 0.000001,
+      "max": 1000000000,
+      "integer": false
+    },
+    {
+      "id": "p",
+      "label": "Pitch (mm)",
+      "value": 1.5,
+      "min": 0.000001,
+      "max": 1000000000,
+      "integer": false
+    },
+    {
+      "id": "n",
+      "label": "Fraction denominator",
+      "value": 64,
+      "min": 1,
+      "max": 1024,
+      "integer": true
+    }
+  ],
+  "formula": "Target = D − P; bracket by adjacent fractions with denominator n",
+  "source": "Independent arithmetic; exact inch = 25.4 mm."
+}
 ];
 function compute(m,o){const r=[],put=(label,value,unit="")=>{if(!Number.isFinite(value))throw Error("Non-finite result");r.push({label,value,unit})},fail=s=>{throw Error(s)},pi=Math.PI;
 switch(m){
@@ -587,6 +679,8 @@ case "fraction-to-decimal":put("Decimal inches",o.a/o.b,"in");put("Millimeters",
 case "imperial-to-metric":put("Metric value",o.x*[25.4,.3048,16.387064][o.kind],["mm","m/min","cm³"][o.kind]);break;
 case "hardness-interpolation":if(o.x1<=o.x0)fail("Source point B must exceed point A");if(o.y1<=o.y0)fail("Use increasing paired hardness measurements");if(o.x<o.x0||o.x>o.x1)fail("Outside supplied calibration interval; no extrapolation");put("Interpolated target-scale value",o.y0+(o.x-o.x0)*(o.y1-o.y0)/(o.x1-o.x0));break;
 case "thread-limit-check":{let lo=o.d+o.lo,hi=o.d+o.hi;if(lo<=0||o.lo>o.hi)fail("Invalid diameter limits");put("Lower limit",lo,"mm");put("Upper limit",hi,"mm");put("Measured minus lower limit",o.m-lo,"mm");put("Upper limit minus measured",hi-o.m,"mm");break}
+case "fit-deviations":{if(o.hl>o.hu||o.sl>o.su||o.d+o.hl<=0||o.d+o.sl<=0)fail("Invalid limits or deviation order");put("Hole lower",o.d+o.hl,"mm");put("Hole upper",o.d+o.hu,"mm");put("Shaft lower",o.d+o.sl,"mm");put("Shaft upper",o.d+o.su,"mm");put("Minimum signed clearance",o.hl-o.su,"mm");put("Maximum signed clearance",o.hu-o.sl,"mm");break}
+case "fractional-drill-match":{if(o.d<=o.p)fail("Diameter must exceed pitch");const t=o.d-o.p,k=t/25.4*o.n,lower=Math.floor(k)/o.n,upper=Math.ceil(k)/o.n;if(lower<=0)fail("Target smaller than available positive fraction; choose a finer denominator.");put("Theoretical cutting tap estimate",t,"mm");put("Lower fractional candidate",lower,"in");put("Upper fractional candidate",upper,"in");put("Lower candidate minus target",lower*25.4-t,"mm");put("Upper candidate minus target",upper*25.4-t,"mm");break}
 default:fail("Unknown mode")}
 return r}
 export function runAdvanced(s,raw){const o={};for(const f of s.inputs){const a=raw[f.id];if(a===undefined||a===null||String(a).trim()==="")throw Error(f.label+" is required");let v=Number(a);if(!Number.isFinite(v)||v<f.min||v>f.max||f.integer&&!Number.isInteger(v))throw Error("Invalid "+f.label);o[f.id]=v}return compute(s.id,o)}
