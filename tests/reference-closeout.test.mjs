@@ -1,0 +1,7 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {metricClassCheckpoint,metricCheckpoints,npt,nptGageAxialCheckpoint} from '../src/engineering-reference.mjs';
+const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-12);
+test('M10 normal engagement cross-reference',()=>{const r=metricClassCheckpoint('m10',7);assert.deepEqual(r.externalMajor,[9.732,9.968]);assert.deepEqual(r.externalPitch,[8.862,8.994]);assert.deepEqual(r.internalMinor,[8.376,8.676]);assert.deepEqual(r.internalPitch,[9.026,9.206]);});
+for(const r of metricCheckpoints)test('Metric checkpoint boundary '+r.slug,()=>{for(const e of r.engagement)assert.equal(metricClassCheckpoint(r.slug,e).slug,r.slug);assert.throws(()=>metricClassCheckpoint(r.slug,r.engagement[0]-.001));assert.throws(()=>metricClassCheckpoint(r.slug,r.engagement[1]+.001));assert.ok(r.externalPitch[1]<r.internalPitch[0]);assert.ok(r.internalMinor[1]<r.internalPitch[0]);assert.ok(r.externalMajor[0]>r.externalPitch[1]);});
+test('Unsupported metric size and engagement rejected',()=>{assert.throws(()=>metricClassCheckpoint('m20',7));for(const v of [NaN,Infinity,'7',null])assert.throws(()=>metricClassCheckpoint('m10',v));});
+for(const r of npt)test('Working gauge axial reference '+r.slug,()=>{const g=nptGageAxialCheckpoint(r.slug),delta=r.slug==='2-1-2-npt'?.002:.001;near(g.plugNotch[0],r.l1-delta);near(g.plugNotch[1],r.l1);near(g.ringThickness[0],r.l1);near(g.ringThickness[1],r.l1+delta);});
+test('Unsupported gauge rejected',()=>assert.throws(()=>nptGageAxialCheckpoint('2-npt')));

@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-01",
+  "method": "Public web search result sample, not controlled US geo SERP; URLs demonstrate task intent only, not verified ranking or interactive numerical acceptance. Buttress scope link carried forward without claiming new search evidence. No index approval.",
+  "rows": [
+    {
+      "path": "/fits/h6/",
+      "keyword": "h6 tolerance",
+      "sources": [
+        "https://cncvia.com/en/tools/fits/",
+        "https://machiningcharts.com/iso-286/"
+      ],
+      "intent": "H6 hole versus h6 shaft; dimension-dependent limits",
+      "publicResultEvidence": "observed-relevant-public-results",
+      "usRankVerified": false,
+      "competitorInteractiveVerified": false,
+      "indexApproved": false
+    },
+    {
+      "path": "/fits/h7/",
+      "keyword": "h7 tolerance",
+      "sources": [
+        "https://alwaysreach.io/engineering/tolerance-calculator/",
+        "https://www.noramark.com/resources/fit-tolerance-calculator/"
+      ],
+      "intent": "H7 hole, h7 shaft and fit lookup",
+      "publicResultEvidence": "observed-relevant-public-results",
+      "usRankVerified": false,
+      "competitorInteractiveVerified": false,
+      "indexApproved": false
+    },
+    {
+      "path": "/fits/h8/",
+      "keyword": "h8 tolerance",
+      "sources": [
+        "https://sfp.tw/en/tol/index.html?q=30H8",
+        "https://machiningcharts.com/iso-286/"
+      ],
+      "intent": "H8 hole / h8 shaft and nominal diameter",
+      "publicResultEvidence": "observed-relevant-public-results",
+      "usRankVerified": false,
+      "competitorInteractiveVerified": false,
+      "indexApproved": false
+    },
+    {
+      "path": "/reference/concentricity/",
+      "keyword": "concentricity gdt",
+      "sources": [
+        "https://www.gdandtbasics.com/concentricity-and-asme2018/",
+        "https://coplain.com/tools/gdt-symbols/concentricity"
+      ],
+      "intent": "Legacy ASME GD&T explanation, not automatic equivalence",
+      "publicResultEvidence": "observed-relevant-public-results",
+      "usRankVerified": false,
+      "competitorInteractiveVerified": false,
+      "indexApproved": false
+    },
+    {
+      "path": "/threads/10-32-unf/",
+      "keyword": "10 32 major diameter",
+      "sources": [
+        "https://lcamic.com/technical-resources/thread-specification/10-32-unf-thread-dimensions",
+        "https://mlc.org.uk/guides/10-32-screw-dimensions"
+      ],
+      "intent": "Specific nominal size and class limits",
+      "publicResultEvidence": "observed-relevant-public-results",
+      "usRankVerified": false,
+      "competitorInteractiveVerified": false,
+      "indexApproved": false
+    },
+    {
+      "path": "/threads/6-32-unc/",
+      "keyword": "6-32 major diameter",
+      "sources": [
+        "https://pneulinesupply.com/unc/",
+        "https://micronit.com/knowledge-base/thread-used-and-suggested-port/"
+      ],
+      "intent": "Nominal major diameter versus actual class limits",
+      "publicResultEvidence": "observed-relevant-public-results",
+      "usRankVerified": false,
+      "competitorInteractiveVerified": false,
+      "indexApproved": false
+    },
+    {
+      "path": "/threads/acme/",
+      "keyword": "acme thread specifications",
+      "sources": [
+        "https://threadcalc.com/calculator/acme/",
+        "https://www.asme.org/codes-standards/find-codes-standards/b1-5-acme-screw-threads"
+      ],
+      "intent": "29 degree profile, size and class lookup; source page includes independent calculator",
+      "publicResultEvidence": "observed-relevant-public-results",
+      "usRankVerified": false,
+      "competitorInteractiveVerified": false,
+      "indexApproved": false
+    },
+    {
+      "path": "/tools/clearance-fit-calculator/",
+      "keyword": "slip fit tolerance",
+      "sources": [
+        "https://machiningcharts.com/fits/slip-fit/",
+        "https://www.noramark.com/resources/fit-tolerance-calculator/"
+      ],
+      "intent": "Clearance range and fit class; no universal slip-fit value",
+      "publicResultEvidence": "observed-relevant-public-results",
+      "usRankVerified": false,
+      "competitorInteractiveVerified": false,
+      "indexApproved": false
+    },
+    {
+      "path": "/tools/metal-removal-rate-calculator/",
+      "keyword": "metal removal rate",
+      "sources": [
+        "https://calc.firecad.com/mechanical/manufacturing/material-removal-rate",
+        "https://www.mentorcnc.com/en/cnc-speed-feed-calculator/"
+      ],
+      "intent": "Process-specific MRR with unit conversion",
+      "publicResultEvidence": "observed-relevant-public-results",
+      "usRankVerified": false,
+      "competitorInteractiveVerified": false,
+      "indexApproved": false
+    },
+    {
+      "path": "/threads/1-4-bspt/",
+      "keyword": "1 4 bspt thread size",
+      "sources": [
+        "https://amesweb.info/Screws/BSP-Thread-Chart.aspx",
+        "https://www.britishmetrics.com/images/pdf/technical/bspp_bspt_4.htm"
+      ],
+      "intent": "Tapered R designation; gauge plane versus nominal pipe OD",
+      "publicResultEvidence": "observed-relevant-public-results",
+      "usRankVerified": false,
+      "competitorInteractiveVerified": false,
+      "indexApproved": false
+    },
+    {
+      "path": "/threads/4-40-unc/",
+      "keyword": "4 40 thread dimensions",
+      "sources": [
+        "https://lcamic.com/technical-resources/thread-specification/4-40-unc-thread-dimensions",
+        "https://www.partxt.com/standards/threads/4-40/"
+      ],
+      "intent": "Specific UNC size, diameter and limits",
+      "publicResultEvidence": "observed-relevant-public-results",
+      "usRankVerified": false,
+      "competitorInteractiveVerified": false,
+      "indexApproved": false
+    },
+    {
+      "path": "/threads/8-32-unc/",
+      "keyword": "8-32 major dia",
+      "sources": [
+        "https://speccalcs.com/unified-screw-threads-unc-unf/",
+        "https://pneulinesupply.com/unc/"
+      ],
+      "intent": "Specific UNC size and nominal major diameter",
+      "publicResultEvidence": "observed-relevant-public-results",
+      "usRankVerified": false,
+      "competitorInteractiveVerified": false,
+      "indexApproved": false
+    },
+    {
+      "path": "/threads/bsp/",
+      "keyword": "british pipe thread chart",
+      "sources": [
+        "https://mlc.org.uk/guides/pipe-thread-sizes-bsp",
+        "https://amesweb.info/Screws/BSP-Thread-Chart.aspx"
+      ],
+      "intent": "BSP parallel versus tapered chart",
+      "publicResultEvidence": "observed-relevant-public-results",
+      "usRankVerified": false,
+      "competitorInteractiveVerified": false,
+      "indexApproved": false
+    },
+    {
+      "path": "/tools/drilling-calculator/",
+      "keyword": "drill spindle speed calculator",
+      "sources": [
+        "https://www.mentorcnc.com/en/cnc-speed-feed-calculator/",
+        "https://engineeringbible.com/manufacturing/speeds-and-feeds/"
+      ],
+      "intent": "Drill speed and feed, user inputs; no material recommendation required",
+      "publicResultEvidence": "observed-relevant-public-results",
+      "usRankVerified": false,
+      "competitorInteractiveVerified": false,
+      "indexApproved": false
+    },
+    {
+      "path": "/tools/speeds-and-feeds-calculator/",
+      "keyword": "speeds and feeds calculator",
+      "sources": [
+        "https://redbison.dev/speeds-feeds-calculator",
+        "https://engineeringbible.com/manufacturing/speeds-and-feeds/"
+      ],
+      "intent": "RPM and feed by process; material recommendation is a separate task",
+      "publicResultEvidence": "observed-relevant-public-results",
+      "usRankVerified": false,
+      "competitorInteractiveVerified": false,
+      "indexApproved": false
+    },
+    {
+      "path": "/fits/",
+      "keyword": "hole tolerance table",
+      "sources": [
+        "https://mlc.org.uk/guides/iso-tolerance-fits-chart",
+        "https://calibr.pro/tables/iso-tolerance-chart/"
+      ],
+      "intent": "Hole and shaft tolerance tables and calculator",
+      "publicResultEvidence": "observed-relevant-public-results",
+      "usRankVerified": false,
+      "competitorInteractiveVerified": false,
+      "indexApproved": false
+    },
+    {
+      "path": "/threads/1-2-20-unf/",
+      "keyword": "1 2 20 thread dimensions",
+      "sources": [
+        "https://lcamic.com/technical-resources/thread-specification/1-2-20-unf-thread-dimensions",
+        "https://threadspec.org/unf/1-2-unf/"
+      ],
+      "intent": "Exact 1/2-20 UNF specification",
+      "publicResultEvidence": "observed-relevant-public-results",
+      "usRankVerified": false,
+      "competitorInteractiveVerified": false,
+      "indexApproved": false
+    },
+    {
+      "path": "/threads/3-4-16-unf/",
+      "keyword": "3 4 16 unf",
+      "sources": [
+        "https://lcamic.com/technical-resources/thread-specification/3-4-16-unf-thread-dimensions",
+        "https://shopmath.org/threads/unf/3-4-16"
+      ],
+      "intent": "Exact 3/4-16 UNF dimensions",
+      "publicResultEvidence": "observed-relevant-public-results",
+      "usRankVerified": false,
+      "competitorInteractiveVerified": false,
+      "indexApproved": false
+    },
+    {
+      "path": "/threads/buttress/",
+      "keyword": "buttress threads",
+      "sources": [
+        "https://www.asme.org/codes-standards/find-codes-standards/buttress-inch-screw-threads-7-45-form-with-0-6-pitch-basic-height-of-thread-engagement"
+      ],
+      "intent": "Buttress reference only; independent public search evidence incomplete",
+      "publicResultEvidence": "scope-link-only",
+      "usRankVerified": false,
+      "competitorInteractiveVerified": false,
+      "indexApproved": false
+    },
+    {
+      "path": "/threads/unef/",
+      "keyword": "unef thread",
+      "sources": [
+        "https://lcamic.com/technical-resources/thread-charts/unef-threads-charts",
+        "https://www.trfastenings.com/knowledge-base/thread-geometries/unified-extra-fine-unef"
+      ],
+      "intent": "UNEF chart and dimensions; full data not yet cleared",
+      "publicResultEvidence": "observed-relevant-public-results",
+      "usRankVerified": false,
+      "competitorInteractiveVerified": false,
+      "indexApproved": false
+    },
+    {
+      "path": "/tools/hardness-conversion-calculator/",
+      "keyword": "hardness conversion calculator",
+      "sources": [
+        "https://refmanual.com/calculators/hardness-converter/",
+        "https://www.matgrade.com/tools/hardness-conversion/"
+      ],
+      "intent": "Material-specific conversion; no universal cross-scale mapping",
+      "publicResultEvidence": "observed-relevant-public-results",
+      "usRankVerified": false,
+      "competitorInteractiveVerified": false,
+      "indexApproved": false
+    },
+    {
+      "path": "/tools/inch-fraction-calculator/",
+      "keyword": "inch fraction calculator",
+      "sources": [
+        "https://calcandcharts.com/calculators/inch-fractions/"
+      ],
+      "intent": "Decimal inches, fraction and metric conversion; one result observed",
+      "publicResultEvidence": "observed-relevant-public-results",
+      "usRankVerified": false,
+      "competitorInteractiveVerified": false,
+      "indexApproved": false
+    }
+  ]
+}
