@@ -13,3 +13,11 @@ export function wwwRedirectMatches(response,source,expected) {
  if(![301,308].includes(response.status)||!location)return false;
  try{return new URL(location,source).href===expected}catch{return false}
 }
+
+export async function checkSource(url,request){
+ const head=await request(url,'HEAD');
+ const succeeded=result=>result.status>=200&&result.status<300;
+ const method=succeeded(head)?'HEAD':'GET';
+ const result=method==='HEAD'?head:await request(url,'GET');
+ return {url,status:result.status??null,error:result.error??null,method,headStatus:head.status??null,manualReview:!succeeded(result)};
+}

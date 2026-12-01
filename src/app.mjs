@@ -1,4 +1,5 @@
 import {specs,run} from './engine.mjs';
+import {searchTerms,matchesTerms} from './search.mjs';
 import {prepareControls,nativeInputs,displayInputs,shownResults,saveCsv} from './controls.mjs';
 const form=document.querySelector('[data-tool]'), fmt=x=>typeof x==='number'?new Intl.NumberFormat('en-US',{maximumSignificantDigits:9}).format(x):x;
 if(form){const s=specs.find(x=>x.id===Number(form.dataset.tool));const result=document.querySelector('#results'),status=document.querySelector('#status');let last=[];prepareControls(form,s);
@@ -10,8 +11,6 @@ document.querySelector('#copy').addEventListener('click',async()=>{try{await nav
 document.querySelector('#export').addEventListener('click',()=>{const u=URL.createObjectURL(new Blob([report()],{type:'text/plain'}));const a=document.createElement('a');a.href=u;a.download=s.slug+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)});
 }
 const search=document.querySelector('#search');
-const searchTerms = value => value.trim().toLowerCase().replace(/[‐‑‒–—−]/g,'-').split(/\s+/).filter(Boolean);
-const matchesTerms = (value,terms) => terms.every(term=>value.includes(term));
 const referenceResults=document.querySelector('#directory-references');
 const referenceLinks=[...document.querySelectorAll('#quick-find [data-quick-reference]')];
 let activeFilter='all';
@@ -64,7 +63,13 @@ for(const form of document.querySelectorAll('form[data-advanced]')){
 if(form){const svgNS='http://www.w3.org/2000/svg',id=Number(form.dataset.tool),out=document.querySelector('#results');
  const mk=(tag,attrs)=>{const e=document.createElementNS(svgNS,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);return e};
  const graphic=document.createElement('div');graphic.className='plot';out.after(graphic);
- function draw(){graphic.replaceChildren();const vals=Object.fromEntries(Object.entries(nativeInputs(form)).map(([k,v])=>[k,Number(v)]));try{run(specs.find(s=>s.id===id),nativeInputs(form))}catch{return}
+ function draw(){
+ graphic.replaceChildren();
+ const raw=nativeInputs(form);
+ const vals=Object.fromEntries(Object.entries(raw).filter(([,value])=>String(value).trim()!=='').map(([key,value])=>[key,Number(value)]));
+ let calculated;
+ try{calculated=run(specs.find(s=>s.id===id),raw)}catch{return}
+ const resultValue=label=>calculated.find(r=>r.label===label)?.value;
  const svg=mk('svg',{viewBox:'0 0 320 200',role:'img','aria-label':'Calculated geometry visualization'});
  if(id===24){svg.append(mk('circle',{cx:160,cy:100,r:76,fill:'none',stroke:'#7b92a6','stroke-dasharray':'4 4'}));for(let i=0;i<vals.n;i++){let a=(vals.a+i*360/vals.n)*Math.PI/180;svg.append(mk('circle',{cx:160+76*Math.cos(a),cy:100-76*Math.sin(a),r:3,fill:'#155da1'}))}}
  else if(id===22){let r=vals.t/2,m=Math.max(r,Math.hypot(vals.x,vals.y),.000001),k=76/m;svg.append(mk('circle',{cx:160,cy:100,r:r*k,fill:'#e7effa',stroke:'#155da1','stroke-width':2}),mk('circle',{cx:160+vals.x*k,cy:100-vals.y*k,r:5,fill:Math.hypot(vals.x,vals.y)<=r?'#087d49':'#bb3636'}))}
@@ -72,8 +77,8 @@ if(form){const svgNS='http://www.w3.org/2000/svg',id=Number(form.dataset.tool),o
  else if([1,2,3,4].includes(id)){const p=(id===2||id===3)?1/vals.p:vals.p;const u=(id===2||id===3)?'in':'mm';let d='M25 125';for(let i=0;i<5;i++)d+=' L'+(25+i*54+27)+' 65 L'+(25+(i+1)*54)+' 125';svg.append(mk('path',{d,stroke:'#155da1','stroke-width':2.6,fill:'none'}),mk('path',{d:'M25 65H295 M25 95H295 M25 125H295 M79 145H133 M79 139V151 M133 139V151',stroke:'#7b92a6','stroke-width':1,fill:'none'}));const t=mk('text',{x:160,y:174,'text-anchor':'middle',fill:'#15263b','font-size':12});t.textContent='Pitch '+fmt(p)+' '+u+' · schematic';svg.append(t)}
  else if([12,13,14,17,18,19].includes(id)){const n=id===14?vals.n:1000*vals.v/(Math.PI*vals.d);const v=id===14?Math.PI*vals.d*n/1000:vals.v;svg.append(mk('circle',{cx:90,cy:95,r:53,fill:'#d8e6f0',stroke:'#155da1','stroke-width':2}),mk('circle',{cx:90,cy:95,r:11,fill:'#fff',stroke:'#155da1'}),mk('path',{d:'M90 42V148 M37 95H143 M42 65 Q20 98 48 128',stroke:'#7b92a6',fill:'none','stroke-width':1.4}));for(const [str,x,y] of [['Effective diameter',160,65],[fmt(vals.d)+' mm',160,83],['Surface speed',160,109],[fmt(v)+' m/min',160,127],[fmt(n)+' RPM',160,153]]){const t=mk('text',{x,y,fill:'#15263b','font-size':12});t.textContent=str;svg.append(t)}}
  else if(id===20){const dx=vals.ax-vals.x,dy=vals.ay-vals.y,k=68/Math.max(Math.hypot(dx,dy),1e-9);svg.append(mk('circle',{cx:160,cy:100,r:Math.hypot(dx,dy)*k,fill:'none',stroke:'#7b92a6','stroke-dasharray':'4 4'}),mk('path',{d:'M160 100 L'+(160+dx*k)+' '+(100-dy*k),stroke:'#155da1','stroke-width':2}),mk('circle',{cx:160+dx*k,cy:100-dy*k,r:5,fill:'#155da1'}));const t=mk('text',{x:160,y:187,'text-anchor':'middle',fill:'#15263b','font-size':11});t.textContent='Offset × 2 = '+fmt(2*Math.hypot(dx,dy))+' mm';svg.append(t)}
- else if(id===25||id===26){const a=vals.a*Math.PI/180,x=35,y=157,l=120;svg.append(mk('path',{d:'M35 157 H285 M35 157 L'+(x+l*Math.cos(a))+' '+(y-l*Math.sin(a)),stroke:'#155da1','stroke-width':3,fill:'none'}),mk('circle',{cx:x,cy:y,r:8,fill:'#d8e6f0',stroke:'#155da1'}),mk('circle',{cx:x+l*Math.cos(a),cy:y-l*Math.sin(a),r:8,fill:'#d8e6f0',stroke:'#155da1'}));const t=mk('text',{x:180,y:45,fill:'#15263b','font-size':11});t.textContent='Height = '+fmt(vals.l*Math.sin(a))+' mm';svg.append(t)}
- else if(id===27){const h=vals.r-Math.sqrt(vals.r**2-(vals.s/2)**2),t=mk('text',{x:160,y:178,'text-anchor':'middle',fill:'#15263b','font-size':11});t.textContent='Scallop = '+fmt(h)+' mm';svg.append(mk('path',{d:'M20 125 Q80 55 160 125 Q240 55 300 125 M20 145H300',stroke:'#155da1',fill:'none','stroke-width':2}),t)}
+ else if(id===25||id===26){const a=(vals.a??resultValue('Reverse angle'))*Math.PI/180,x=35,y=157,l=120;svg.append(mk('path',{d:'M35 157 H285 M35 157 L'+(x+l*Math.cos(a))+' '+(y-l*Math.sin(a)),stroke:'#155da1','stroke-width':3,fill:'none'}),mk('circle',{cx:x,cy:y,r:8,fill:'#d8e6f0',stroke:'#155da1'}),mk('circle',{cx:x+l*Math.cos(a),cy:y-l*Math.sin(a),r:8,fill:'#d8e6f0',stroke:'#155da1'}));const t=mk('text',{x:180,y:45,fill:'#15263b','font-size':11});t.textContent='Height = '+fmt(resultValue('Gauge block height')??vals.h)+' mm';svg.append(t)}
+ else if(id===27){const h=resultValue('Scallop height')??vals.h,t=mk('text',{x:160,y:178,'text-anchor':'middle',fill:'#15263b','font-size':11});t.textContent='Scallop = '+fmt(h)+' mm';svg.append(mk('path',{d:'M20 125 Q80 55 160 125 Q240 55 300 125 M20 145H300',stroke:'#155da1',fill:'none','stroke-width':2}),t)}
  else return;
  svg.append(mk('path',{d:'M25 100 H295 M160 15 V185',stroke:'#b2c1cf','stroke-width':'.65','stroke-dasharray':'2 4',fill:'none'}));graphic.append(svg);
  }form.addEventListener('input',draw);form.addEventListener('submit',draw);form.addEventListener('reset',()=>queueMicrotask(draw));draw();
