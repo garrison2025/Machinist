@@ -21,6 +21,10 @@
     {
       "title": "NBS Handbook H28 (1969), Part I, historical source",
       "url": "https://nvlpubs.nist.gov/nistpubs/hb/1970/hb28-scan1.pdf"
+    },
+    {
+      "title": "NBS Technologic Paper 334 (1926), original hardness research",
+      "url": "https://nvlpubs.nist.gov/nistpubs/nbstechnologic/nbstechnologicpaperT334.pdf"
     }
   ],
   "categories": [
@@ -71,6 +75,12 @@
       "status": "excluded",
       "publicScope": "Interpolation between user-supplied material-specific calibration points",
       "basis": "No standard-table republication permission; no universal conversion asserted"
+    },
+    {
+      "category": "Historical NBS Rockwell–Brinell mathematical model",
+      "status": "publish",
+      "publicScope": "Independent implementation of original 1926 NBS formulas (bounded B/C overlap); no modern standard table, no copied experimental tables.",
+      "basis": "NBS Petrenko Technologic Paper 334 §XII, public government research; mathematical methods; historical test context explicitly disclosed."
     }
   ],
   "excludedMarkers": [
