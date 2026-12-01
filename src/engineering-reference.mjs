@@ -111,6 +111,19 @@ export function cuttingTapPercent(d,p,mode,value){
  if(hole<=0||hole>=d)throw Error('Calculated hole must be positive and smaller than nominal diameter');
  return {percent,hole,pitch:p,diameter:d};
 }
+/** Basic IT6–IT9 continuous width relationships for nominal sizes >3–500 mm.
+ * Does not reproduce ISO's tabulated rounding or the first size band. */
+export function fitWidthEstimate(d,grade){
+ if(typeof d!=='number'||!Number.isFinite(d)||d<=3||d>500||![6,7,8,9].includes(grade))throw Error('Formula estimate supports diameters above 3 through 500 mm and grades 6–9');
+ const edges=[3,6,10,18,30,50,80,120,180,250,315,400,500],i=edges.findIndex(x=>d<=x),band=[edges[i-1],edges[i]],mean=Math.sqrt(band[0]*band[1]),factor=.45*Math.cbrt(mean)+.001*mean,width=factor*[10,16,25,40][grade-6];
+ return {band,mean,factor,width};
+}
+/** H/h basis limits from user-entered widths (micrometers).
+ * Decimal width arithmetic remains in µm for clearance; no automatic grade approval. */
+export function hhFitFromWidths(d,holeWidth,shaftWidth){
+ if(![d,holeWidth,shaftWidth].every(x=>typeof x==='number'&&Number.isFinite(x))||d<=0||d>500||holeWidth<=0||shaftWidth<=0||shaftWidth>=1000*d)throw Error('Enter valid positive diameter (up to 500 mm) and widths in micrometers; shaft lower limit must be positive');
+ return {hole:[d,d+holeWidth/1000],shaft:[d-shaftWidth/1000,d],holeDeviations:[0,holeWidth],shaftDeviations:[-shaftWidth,0],clearance:[0,holeWidth+shaftWidth]};
+}
  // Selected individually cross-checked factual limits, not a comprehensive standards table.
  // Bossard 2025 p97 and ELESA+GANTER technical data / Fabdigit, normal engagement.
  export const metricCheckpoints=[

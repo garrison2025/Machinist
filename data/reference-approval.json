@@ -309,6 +309,21 @@
       "title": "Cut tap percentage convention",
       "url": "https://webmachinist.net/tappingformulas.html",
       "status": "Independently implemented forward/inverse cut-tap geometry with 76.98 constant and metric/inch comparison; no drill inventory data or actual tool recommendation."
+    },
+    {
+      "title": "H/h formula and exact supplied-width workflow",
+      "url": "https://www.noramark.com/resources/fit-tolerance-calculator/",
+      "status": "Public formula and 25 mm example. Existing 52 IT6–IT9 reference widths corroborated against Engineer Underground and Machining Charts; 48 continuous estimates above 3 mm, 36 rounded matches, max unrounded discrepancy 1.646955 µm. The numerical table remains preview-only; production ships only continuous calculation and user-supplied width arithmetic."
+    },
+    {
+      "title": "Formula versus normative rounding comparison",
+      "url": "https://machiningcharts.com/iso-286/",
+      "status": "Independent published comparison explicitly distinguishes formula from table. IT7 differs in three size bands even at nearest micrometer. No normative acceptance claims."
+    },
+    {
+      "title": "Public basic tolerance width cross-check",
+      "url": "https://engineerunderground.com/resources/mechanical/fits-tolerances/fits-metric-iso-system/",
+      "status": "Existing IT6–IT9 width endpoints cross-checked across thirteen bands. Source use does not imply blanket commercial republication rights."
     }
   ]
 }
