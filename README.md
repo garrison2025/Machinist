@@ -11,3 +11,5 @@ Fourth increment: all 22 high-value candidate routes now generated as noindex pr
 Browser CI: Playwright Chromium installed only in CI, desktop/mobile route and form checks, no third-party requests, screenshots uploaded. Browser acceptance is separate from real-device and independent engineering reference testing.
 
 UI V3: Modern Industrial Workbench. New home, six work centers, featured tools, searchable/filterable library, responsive navigation, sticky desktop input panel, live result dashboard, schematic diagrams, mobile actions, and persisted theme. Calculations, candidate routes, noindex and data gates remain unchanged. No added runtime dependencies.
+
+V3.1: global quick search, per-form metric/imperial input adapter preserving native values, actual enum selects, CSV export. Fixed-unit tools and unsupported compound-unit forms retain labeled native units. No formula engine or SEO gates changed.
