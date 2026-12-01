@@ -1191,4 +1191,12 @@ function calculate(id,o){
  if(id===32){put("Imperial value",o.x/[25.4,0.3048,16.387064][o.kind],["in","SFM","in³"][o.kind])}
  if(!res.length)bad("Data-dependent mode is unavailable pending verification.");return res
 }
-export function run(spec,raw){if(spec.mode==="blocked")throw Error("Data approval required");const o={};for(const f of spec.inputs){const v=raw[f.id];if(v===null||v===undefined||String(v).trim()==="")throw Error(f.label+" is required");const x=Number(v);if(!Number.isFinite(x)||x<f.min||x>f.max||(f.step===1&&!Number.isInteger(x)))throw Error("Invalid "+f.label);o[f.id]=x}return calculate(spec.id,o)}
+// The process selection determines which dimensions participate in the MRR model.
+export function fieldApplies(spec, field, raw) {
+ if (spec.id !== 23) return true;
+ const kind = Number(raw.kind);
+ if (field.id === 'ap') return kind !== 2;
+ if (field.id === 'ae') return kind !== 1 && kind !== 2;
+ return true;
+}
+export function run(spec,raw){if(spec.mode==="blocked")throw Error("Data approval required");const o={};for(const f of spec.inputs){if(!fieldApplies(spec,f,o))continue;const v=raw[f.id];if(v===null||v===undefined||String(v).trim()==="")throw Error(f.label+" is required");const x=Number(v);if(!Number.isFinite(x)||x<f.min||x>f.max||(f.step===1&&!Number.isInteger(x)))throw Error("Invalid "+f.label);o[f.id]=x}return calculate(spec.id,o)}

@@ -5,7 +5,31 @@ await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));const base='htt
 const browser=await chromium.launch({headless:true});let checked=0,advanced=0;fs.mkdirSync('artifacts',{recursive:true});
 try{
 for(const viewport of [{width:1440,height:960},{width:390,height:844}]){const context=await browser.newContext({viewport});const page=await context.newPage();const errors=[],external=[];page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>{if(!r.url().startsWith(base+'/')&&!r.url().startsWith('data:')&&!r.url().startsWith('blob:'))external.push(r.url())});
-await page.goto(base+'/');assert.ok(await page.locator('.home-hero').isVisible());await page.locator('.global-search').click();await page.locator('#quick-query').fill('6-32');assert.ok(await page.locator('#quick-find a[href="/threads/6-32-unc/"]').isVisible());await page.keyboard.press('Escape');await page.locator('#quick-find').waitFor({state:'hidden'});assert.ok(await page.locator('.category').count()===6);await page.screenshot({path:'artifacts/home-'+viewport.width+'.png',fullPage:true});await page.locator('.theme-toggle').click();assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');await page.screenshot({path:'artifacts/home-dark-'+viewport.width+'.png',fullPage:true});await page.locator('.theme-toggle').click();if(viewport.width<800){await page.locator('.nav-toggle').click();assert.ok(await page.locator('#nav-links').isVisible());await page.keyboard.press('Escape');assert.ok(!(await page.locator('#nav-links').isVisible()))}await page.locator('[data-filter="CNC"]').click();assert.ok(await page.locator('.catalog .tile[data-group="CNC"]:visible').count()>0);assert.equal(await page.locator('.catalog .tile[data-group="Threads"]:visible').count(),0);await page.locator('[data-filter="all"]').click();await page.locator('#search').fill('thread');assert.ok(await page.locator('.tile:visible').count()>0);assert.ok(await page.locator('.tile[hidden]').count()>0);
+await page.goto(base+'/');assert.ok(await page.locator('.home-hero').isVisible());await page.locator('.global-search').click();await page.locator('#quick-query').fill('6-32');assert.ok(await page.locator('#quick-find a[href="/threads/6-32-unc/"]').isVisible());await page.keyboard.press('Escape');await page.locator('#quick-find').waitFor({state:'hidden'});
+await page.locator('#search').fill('6–32');
+assert.ok(await page.locator('#directory-references a[href="/threads/6-32-unc/"]').isVisible());
+assert.ok(await page.locator('#search-empty').isHidden());
+await page.locator('#search').fill('');
+assert.ok(await page.locator('#directory-references').isHidden());
+assert.ok(await page.locator('.category').count()===6);await page.screenshot({path:'artifacts/home-'+viewport.width+'.png',fullPage:true});await page.locator('.theme-toggle').click();assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');await page.screenshot({path:'artifacts/home-dark-'+viewport.width+'.png',fullPage:true});await page.locator('.theme-toggle').click();if(viewport.width<800){await page.locator('.nav-toggle').click();assert.ok(await page.locator('#nav-links').isVisible());await page.keyboard.press('Escape');assert.ok(!(await page.locator('#nav-links').isVisible()))}await page.locator('[data-filter="CNC"]').click();assert.ok(await page.locator('.catalog .tile[data-group="CNC"]:visible').count()>0);assert.equal(await page.locator('.catalog .tile[data-group="Threads"]:visible').count(),0);await page.locator('[data-filter="all"]').click();await page.locator('#search').fill('thread');assert.ok(await page.locator('.tile:visible').count()>0);assert.ok(await page.locator('.tile[hidden]').count()>0);
+await page.goto(base+'/contact/');
+assert.equal(await page.getByRole('link',{name:'Open the GitHub issue tracker'}).getAttribute('href'),'https://github.com/garrison2025/Machinist/issues');
+await page.goto(base+'/tools/metal-removal-rate-calculator/');
+const processForm=page.locator('form[data-tool="23"]');
+await processForm.locator('[name=ap]').fill('');
+await processForm.locator('[name=ae]').fill('');
+await processForm.locator('[name=kind]').selectOption('2');
+assert.ok(await processForm.locator('[name=ap]').isHidden());
+assert.ok(await processForm.locator('[name=ae]').isDisabled());
+await processForm.getByRole('button',{name:'Calculate'}).click();
+assert.ok((await page.locator('#results').innerText()).includes('49.9984471'));
+await processForm.locator('[name=kind]').selectOption('1');
+assert.ok(await processForm.getByLabel('Radial depth (mm)',{exact:true}).isVisible());
+await processForm.locator('[name=ap]').fill('2');
+assert.ok(await page.locator('#results .result').count());
+await processForm.locator('[name=kind]').selectOption('0');
+assert.ok(await processForm.locator('[name=ae]').isVisible());
+assert.ok(await page.locator('#status').textContent().then(x=>x.includes('required')));
 for(const s of specs){const url=base+'/tools/'+s.slug+'/';let response=await page.goto(url);assert.equal(response.status(),200);assert.equal(await page.locator('h1').count(),1);assert.ok((await page.locator('meta[name=robots]').getAttribute('content')).includes('noindex'));
 if(s.mode==='blocked')assert.equal(await page.locator('form[data-tool]').count(),0);else{await page.locator('#results .result').first().waitFor();const field=page.locator('form[data-tool] input').first(),old=await field.inputValue();await field.fill('');await page.waitForFunction(()=>document.querySelector('#results').children.length===0);assert.equal(await page.locator('#copy').isDisabled(),true);await field.fill(old);await page.locator('#results .result').first().waitFor();assert.equal(await page.locator('#copy').isDisabled(),false);const u=page.locator('form[data-tool] [data-unit=imperial]');if(await u.count()){const original=await page.locator('#results').innerText();await u.click();assert.equal(await u.getAttribute('aria-pressed'),'true');assert.ok(await page.locator('#results .result').count()>0);await page.locator('form[data-tool] [data-unit=metric]').click();assert.equal(await page.locator('#results').innerText(),original);await u.click();await page.locator('form[data-tool] button[type=reset]').click();assert.ok(await page.locator('#results .result').count()>0);await page.locator('form[data-tool] [data-unit=metric]').click()}}
 for(const details of await page.locator('details[data-mode]').all()){await details.locator('summary').click();await details.locator('[data-mode-results] .result').first().waitFor();advanced++}
