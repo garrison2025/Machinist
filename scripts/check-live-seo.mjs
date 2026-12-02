@@ -6,7 +6,7 @@ const bots=['Machinist-search-audit/1.0',...SEARCH_BOTS],rows=[],issues=[];
 for(const agent of bots){const results=await Promise.all(['/robots.txt',...paths].map(p=>get(p,agent)));const robot=results[0],robotOk=robot.status===200&&robot.body?.includes('Allow: /')&&!/^\s*Disallow:\s*\/\s*$/im.test(robot.body);if(!robotOk)issues.push(agent+' robots policy response needs review');for(let i=0;i<paths.length;i++){const p=paths[i],r=results[i+1],html=r.body||'',meta=metadata(html),index=approved.has(p),tag=html.match(/<meta name="robots" content="([^"]*)"/)?.[1]||null,canonical=html.match(/<link rel="canonical" href="([^"]*)"/)?.[1]||null,noindexHeader=/\bnoindex\b/i.test(r.header||''),ok=r.status===200&&!!meta.h1&&!!meta.description&&(index?tag==='index,follow'&&!noindexHeader&&canonical===origin+p:tag?.includes('noindex')===true);rows.push({agent,path:p,status:r.status??null,robotsAllowed:robotOk,metaRobots:tag,xRobotsTag:r.header??null,canonical,staticHeading:meta.h1,staticAnswer:html.includes('data-task-answer'),ok,error:r.error??null});if(!ok)issues.push(agent+' '+p+' response/index policy mismatch');}}
 const [sitemap,llms,build,alias]=await Promise.all([get('/sitemap.xml',bots[0]),get('/llms.txt',bots[0]),get('/build-id.json',bots[0]),production?get('/',bots[0],'https://machinist-5m3.pages.dev'):Promise.resolve(null)]);
 let sha=null;try{sha=JSON.parse(build.body).commit}catch{}
-if(production){if(!sitemapMatches({...sitemap,finalUrl:sitemap.url},origin,[...approved]))issues.push('Production sitemap mismatch');if(llms.status!==200)issues.push('Production llms directory unavailable');if(alias?.url?.startsWith('https://machinist-5m3.pages.dev/')&&!/\bnoindex\b/i.test(alias.header||'')&&!/<meta name="robots" content="[^"]*noindex/.test(alias.body||''))issues.push('pages.dev alias remains indexable');}else{if(sitemap.status===200)issues.push('Unexpected preview sitemap');if(llms.status===200)issues.push('Unexpected preview llms directory');}
+if(production){if(!sitemapMatches({...sitemap,finalUrl:sitemap.url},origin,[...approved])||!sitemap.body?.includes('<!-- machining-build: '+process.env.GITHUB_SHA+' -->'))issues.push('Production sitemap mismatch');if(llms.status!==200)issues.push('Production llms directory unavailable');if(alias?.url?.startsWith('https://machinist-5m3.pages.dev/')&&!/\bnoindex\b/i.test(alias.header||'')&&!/<meta name="robots" content="[^"]*noindex/.test(alias.body||''))issues.push('pages.dev alias remains indexable');}else{if(sitemap.status===200)issues.push('Unexpected preview sitemap');if(llms.status===200)issues.push('Unexpected preview llms directory');}
 const searchContent=JSON.parse(fs.readFileSync('data/search-content.json','utf8'));
 const guideRows=await Promise.all(searchContent.map(async item=>{
  const r=await get(item.path,bots[0]),html=r.body??'',meta=metadata(html);
@@ -25,8 +25,9 @@ for(let i=0;i<candidatePaths.length;i+=8){
   const r=await get(p,bots[0]),html=r.body||'',meta=metadata(html),index=approved.has(p);
   const tag=html.match(/<meta name="robots" content="([^"]*)"/)?.[1]||null,canonical=html.match(/<link rel="canonical" href="([^"]*)"/)?.[1]||null;
   const noindexHeader=/\bnoindex\b/i.test(r.header||'');
-  const ok=r.status===200&&r.url===origin+p&&!!meta.h1&&!!meta.description&&(index?tag==='index,follow'&&!noindexHeader&&canonical===origin+p:tag?.includes('noindex')===true&&!canonical);
-  return {path:p,status:r.status??null,indexApproved:index,metaRobots:tag,canonical,cache:r.headers??null,ok,error:r.error??null};
+  const pageCommit=html.match(/<meta name="machining-build" content="([^"]*)"/)?.[1]??null;
+  const ok=r.status===200&&r.url===origin+p&&pageCommit===process.env.GITHUB_SHA&&!!meta.h1&&!!meta.description&&(index?tag==='index,follow'&&!noindexHeader&&canonical===origin+p:tag?.includes('noindex')===true&&!canonical);
+  return {path:p,status:r.status??null,indexApproved:index,pageCommit,metaRobots:tag,canonical,cache:r.headers??null,ok,error:r.error??null};
  }));
  routeRows.push(...batch);
 }

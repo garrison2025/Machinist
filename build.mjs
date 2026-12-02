@@ -289,6 +289,17 @@ appendPanel('/threads/buttress/','<section class="panel" data-buttress-reviewed>
 // Narrow, explicitly reviewed scopes are candidates, not automatic index approvals.
 const independentReviews=JSON.parse(fs.readFileSync('data/independent-scope-review.json','utf8'));
 for(const r of independentReviews){const file=path.join(output,r.path,'index.html'),h=fs.readFileSync(file,'utf8');if(!h.includes(r.marker)||r.standardTableApproved||r.indexApproved||!routes.some(x=>x.path===r.path&&x.gate==='PENDING_INDEPENDENT_SCOPE_RELEASE'))throw Error('Missing independently reviewed scope: '+r.path);fs.writeFileSync(file,h.replace('</main>','<section class="panel" data-reviewed-scope><h2>Published calculation scope</h2><p>'+esc(r.scope)+'. Reviewed <time datetime="'+r.reviewDate+'">'+r.reviewDate+'</time>. These independent calculations do not reproduce a full standard table or certify acceptance.</p><p>'+r.sources.map((url,i)=>link(url,'Method reference '+(i+1))).join(' · ')+'</p></section></main>'));}
+// Per-route approval is limited to the existing original basic reference, not class tables.
+const remainingReview=JSON.parse(fs.readFileSync('data/remaining-route-review.json','utf8'));
+if(remainingReview.length!==58||new Set(remainingReview.map(r=>r.path)).size!==58)throw Error('Invalid remaining route review');
+for(const r of remainingReview){
+ if(!routes.some(x=>x.path===r.path))throw Error('Unknown reviewed route '+r.path);
+ if(r.decision==='retain-noindex'){if(release.approved.has(r.path))throw Error('Held route '+r.path);continue;}
+ if(r.standardTableApproved!==false||!r.sources.length)throw Error('Unapproved standard scope '+r.path);
+ const file=path.join(output,r.path,'index.html'),h=fs.readFileSync(file,'utf8');
+ if(!r.markers.every(marker=>h.includes(marker)))throw Error('Missing bounded content '+r.path);
+ fs.writeFileSync(file,h.replace('</main>','<section class="panel" data-remaining-scope><h2>Reference scope and sources</h2><p>'+esc(r.scope)+'</p><p>'+r.sources.map((url,i)=>link(url,'Reference '+(i+1))).join(' · ')+'</p></section></main>'));
+}
 // Every deployable profile is checked against the same rights policy before publishing.
 for(const r of routes){
  const h=fs.readFileSync(path.join(output,r.path,'index.html'),'utf8');
@@ -322,6 +333,7 @@ fs.writeFileSync(output+'/search-status.json',JSON.stringify({profile:release.pr
 fs.writeFileSync(output+'/seo-geo-audit.json',JSON.stringify(geoAudit,null,2)+'\n');
 const commit=[process.env.CF_PAGES_COMMIT_SHA,process.env.GITHUB_SHA].find(x=>typeof x==='string'&&/^[0-9a-f]{40}$/i.test(x))||null;
 fs.writeFileSync(output+'/build-id.json',JSON.stringify({commit,profile:release.profile},null,2)+'\n');
+for(const r of routes){const file=path.join(output,r.path,'index.html');const html=fs.readFileSync(file,'utf8');fs.writeFileSync(file,html.replace('</head>','<meta name="machining-build" content="'+(commit||'local')+'"></head>'));}
 // Publish an auditable preview metadata manifest. No canonical host or sitemap is asserted before domain approval.
 const keywordAudit=JSON.parse(fs.readFileSync('data/keyword-route-audit.json','utf8'));if(Object.entries(keywordAudit.groups).some(([p])=>!routes.some(r=>r.path===p)||!fs.existsSync(path.join(output,p,'index.html'))))throw Error('Mapped keyword target missing');
 const audit=[];
@@ -330,7 +342,7 @@ fs.writeFileSync(output+'/seo-preview-audit.json',JSON.stringify(audit,null,2));
 if(audit.some(x=>!x.title||!x.description||x.h1Count!==1||x.brokenLinks.length))throw Error('SEO preview audit failure: '+JSON.stringify(audit.filter(x=>!x.title||!x.description||x.h1Count!==1||x.brokenLinks.length)));
 if(new Set(audit.map(x=>x.title)).size!==audit.length)throw Error('Duplicate page title');
 
-const sitemap=sitemapFor(release);if(sitemap)fs.writeFileSync(output+'/sitemap.xml',sitemap);fs.writeFileSync(output+'/robots.txt',robotsText(sitemap?release.origin+'/sitemap.xml':null));
+const sitemap=sitemapFor(release);if(sitemap)fs.writeFileSync(output+'/sitemap.xml',sitemap.replace('?>','?>\n<!-- machining-build: '+(commit||'local')+' -->'));fs.writeFileSync(output+'/robots.txt',robotsText(sitemap?release.origin+'/sitemap.xml':null));
 fs.writeFileSync(output+'/_headers','/*\n'+(release.profile==='preview'?'  X-Robots-Tag: noindex, nofollow\n':'')+'  Cache-Control: no-cache, must-revalidate\n  Referrer-Policy: no-referrer\n  X-Content-Type-Options: nosniff\n  Content-Security-Policy: default-src \'self\'; script-src \'self\'; style-src \'self\'; img-src \'self\' data:; connect-src \'none\'; object-src \'none\'; frame-ancestors \'none\'; base-uri \'none\'; form-action \'none\'\n');
 
 if(release.profile==='production')fs.appendFileSync(output+'/_headers','https://machinist-5m3.pages.dev/*\n  X-Robots-Tag: noindex, nofollow\n');
