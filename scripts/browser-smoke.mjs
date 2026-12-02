@@ -1,5 +1,5 @@
 import {chromium} from 'playwright';import http from 'node:http';import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';import {specs} from '../src/engine.mjs';
-const root=path.resolve('dist'),releaseStatus=JSON.parse(fs.readFileSync('dist/release-status.json','utf8')),production=releaseStatus.profile==='production',approved=new Set(production?JSON.parse(fs.readFileSync('data/release-config.json','utf8')).approvedRoutes:[]),expectedRobots=p=>approved.has(p)?'index,follow':'noindex,nofollow',mime={'.html':'text/html; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json','.txt':'text/plain'};
+const root=path.resolve('dist'),assetPrefix=JSON.parse(fs.readFileSync('dist/asset-manifest.json')).prefix,releaseStatus=JSON.parse(fs.readFileSync('dist/release-status.json','utf8')),production=releaseStatus.profile==='production',approved=new Set(production?JSON.parse(fs.readFileSync('data/release-config.json','utf8')).approvedRoutes:[]),expectedRobots=p=>approved.has(p)?'index,follow':'noindex,nofollow',mime={'.html':'text/html; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json','.txt':'text/plain'};
 const server=http.createServer((req,res)=>{try{let name=path.resolve(root,'.'+new URL(req.url,'http://localhost').pathname);if(name!==root&&!name.startsWith(root+path.sep))throw Error('outside root');if(fs.existsSync(name)&&fs.statSync(name).isDirectory())name=path.join(name,'index.html');const data=fs.readFileSync(name);res.writeHead(200,{'Content-Type':mime[path.extname(name)]||'application/octet-stream',...(production?{}:{'X-Robots-Tag':'noindex, nofollow'}),'Referrer-Policy':'no-referrer','Content-Security-Policy':"default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"});res.end(data)}catch{res.writeHead(404,{'Content-Type':'text/html'});res.end(fs.readFileSync(root+'/404.html'))}});
 await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));const base='http://127.0.0.1:'+server.address().port;
 const browser=await chromium.launch({headless:true});let checked=0,advanced=0;fs.mkdirSync('artifacts',{recursive:true});
@@ -7,15 +7,15 @@ try{
 for(const viewport of [{width:1440,height:960},{width:390,height:844}]){const context=await browser.newContext({viewport});const page=await context.newPage();const errors=[],external=[];page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>{if(!r.url().startsWith(base+'/')&&!r.url().startsWith('data:')&&!r.url().startsWith('blob:'))external.push(r.url())});
 const homeRequests=[];const observeHome=r=>homeRequests.push(r.url());page.on('request',observeHome);
 await page.goto(base+'/');assert.ok(await page.locator('.home-hero').isVisible());await page.locator('#personal-tools .shelf-group').first().waitFor();page.off('request',observeHome);
-assert.ok(homeRequests.some(u=>u.endsWith('/assets/home.mjs')));
+assert.ok(homeRequests.some(u=>u.endsWith(assetPrefix+'home.mjs')));assert.ok(homeRequests.filter(u=>u.includes('/assets/')).every(u=>u.startsWith(base+assetPrefix)));
 assert.ok(!homeRequests.some(u=>/\/(?:app|engine|advanced|controls|engineering-reference-ui|fit-ui)\.mjs$/.test(u)),'homepage must not load calculator modules');await page.locator('.global-search').click();await page.locator('#quick-query').fill('6-32');assert.ok(await page.locator('#quick-find a[href="/threads/6-32-unc/"]').isVisible());await page.keyboard.press('Escape');await page.locator('#quick-find').waitFor({state:'hidden'});
 for(const query of ['#6-32','M10x1.5','M10 x 1.5']){
  await page.locator('#search').fill(query);
  const path=query.startsWith('#')?'/threads/6-32-unc/':'/threads/m10/';
  assert.ok(await page.locator('#directory-references a[href="'+path+'"]').isVisible(),query);
 }
-assert.equal(await page.locator('link[rel="icon"]').getAttribute('href'),'/assets/favicon.png');
-assert.equal((await page.request.get(base+'/assets/favicon.png')).status(),200);
+assert.equal(await page.locator('link[rel="icon"]').getAttribute('href'),assetPrefix+'favicon.png');
+assert.equal((await page.request.get(base+assetPrefix+'favicon.png')).status(),200);
 await page.locator('#search').fill('6–32');
 assert.ok(await page.locator('#directory-references a[href="/threads/6-32-unc/"]').isVisible());
 assert.ok(await page.locator('#search-empty').isHidden());
