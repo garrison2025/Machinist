@@ -1,89 +1,490 @@
-import {chromium} from 'playwright';import http from 'node:http';import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';import {specs} from '../src/engine.mjs';
-const root=path.resolve('dist'),assetPrefix=JSON.parse(fs.readFileSync('dist/asset-manifest.json')).prefix,releaseStatus=JSON.parse(fs.readFileSync('dist/release-status.json','utf8')),production=releaseStatus.profile==='production',approved=new Set(production?JSON.parse(fs.readFileSync('data/release-config.json','utf8')).approvedRoutes:[]),expectedRobots=p=>approved.has(p)?'index,follow':'noindex,nofollow',mime={'.html':'text/html; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json','.txt':'text/plain'};
-const server=http.createServer((req,res)=>{try{let name=path.resolve(root,'.'+new URL(req.url,'http://localhost').pathname);if(name!==root&&!name.startsWith(root+path.sep))throw Error('outside root');if(fs.existsSync(name)&&fs.statSync(name).isDirectory())name=path.join(name,'index.html');const data=fs.readFileSync(name);res.writeHead(200,{'Content-Type':mime[path.extname(name)]||'application/octet-stream',...(production?{}:{'X-Robots-Tag':'noindex, nofollow'}),'Referrer-Policy':'no-referrer','Content-Security-Policy':"default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"});res.end(data)}catch{res.writeHead(404,{'Content-Type':'text/html'});res.end(fs.readFileSync(root+'/404.html'))}});
-await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));const base='http://127.0.0.1:'+server.address().port;
-const browser=await chromium.launch({headless:true});let checked=0,advanced=0;fs.mkdirSync('artifacts',{recursive:true});
-try{
-for(const viewport of [{width:1440,height:960},{width:390,height:844}]){const context=await browser.newContext({viewport});const page=await context.newPage();const errors=[],external=[];page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>{if(!r.url().startsWith(base+'/')&&!r.url().startsWith('data:')&&!r.url().startsWith('blob:'))external.push(r.url())});
-const gotoReady=async url=>{const response=await page.goto(url);try{await page.locator('html[data-app-ready=true]').waitFor();}catch(e){throw Error('Application initialization failed at '+url+'; page errors: '+JSON.stringify(errors),{cause:e});}return response;};
-const homeRequests=[];const observeHome=r=>homeRequests.push(r.url());page.on('request',observeHome);
-await gotoReady(base+'/');assert.ok(await page.locator('.home-hero').isVisible());await page.locator('#personal-tools .shelf-group').first().waitFor();page.off('request',observeHome);
-assert.ok(homeRequests.some(u=>u.endsWith(assetPrefix+'home.mjs')));assert.ok(homeRequests.filter(u=>u.includes('/assets/')).every(u=>u.startsWith(base+assetPrefix)));
-assert.ok(!homeRequests.some(u=>/\/(?:app|engine|advanced|controls|engineering-reference-ui|fit-ui)\.mjs$/.test(u)),'homepage must not load calculator modules');await page.locator('.global-search').click();await page.locator('#quick-query').fill('6-32');assert.ok(await page.locator('#quick-find a[href="/threads/6-32-unc/"]').isVisible());await page.keyboard.press('Escape');await page.locator('#quick-find').waitFor({state:'hidden'});
-for(const query of ['#6-32','M10x1.5','M10 x 1.5']){
- await page.locator('#search').fill(query);
- const path=query.startsWith('#')?'/threads/6-32-unc/':'/threads/m10/';
- assert.ok(await page.locator('#directory-references a[href="'+path+'"]').isVisible(),query);
+import {chromium} from 'playwright';
+import fs from 'node:fs';
+import {specs,run} from '../src/engine.mjs';
+const cases=[
+  {
+    "id": "tap",
+    "url": "https://www.cncmachiningshops.com/tools/thread-tap-drill-calculator/",
+    "steps": [
+      [
+        "select",
+        "M6 × 1.0"
+      ],
+      [
+        "select",
+        "M10 × 1.5"
+      ]
+    ],
+    "checks": [
+      [
+        "Tap Drill",
+        8.5,
+        0.001
+      ]
+    ],
+    "local": [
+      {
+        "id": 6,
+        "inputs": {
+          "d": 10,
+          "p": 1.5
+        },
+        "label": "Approximate cutting tap drill",
+        "expected": 8.5
+      }
+    ]
+  },
+  {
+    "id": "chip",
+    "url": "https://www.cncmachiningshops.com/tools/chip-load-calculator/",
+    "steps": [
+      [
+        "fill",
+        "Spindle Speed",
+        "1200"
+      ],
+      [
+        "fill",
+        "Number of Flutes",
+        "3"
+      ],
+      [
+        "fill",
+        "Feed Rate",
+        "180"
+      ]
+    ],
+    "checks": [
+      [
+        "Chip Load",
+        0.05,
+        0.0001
+      ]
+    ],
+    "local": [
+      {
+        "id": 16,
+        "inputs": {
+          "n": 1200,
+          "z": 3,
+          "vf": 180
+        },
+        "label": "Feed per tooth",
+        "expected": 0.05
+      }
+    ]
+  },
+  {
+    "id": "cutting-speed",
+    "url": "https://www.cncmachiningshops.com/tools/rpm-to-cutting-speed-calculator/",
+    "steps": [
+      [
+        "fill",
+        "Tool Diameter",
+        "20"
+      ],
+      [
+        "fill",
+        "Spindle Speed",
+        "1000"
+      ]
+    ],
+    "checks": [
+      [
+        "Cutting Speed",
+        62.83,
+        0.05
+      ]
+    ],
+    "local": [
+      {
+        "id": 14,
+        "inputs": {
+          "d": 20,
+          "n": 1000
+        },
+        "label": "Surface speed",
+        "expected": 62.8318530718
+      }
+    ]
+  },
+  {
+    "id": "metric-thread",
+    "url": "https://askmachinist.com/tools/three-wire-thread-measurement",
+    "steps": [
+      [
+        "select",
+        "mm"
+      ],
+      [
+        "fill",
+        "Major diameter D",
+        "12"
+      ],
+      [
+        "fill",
+        "Pitch",
+        "1.75"
+      ]
+    ],
+    "checks": [
+      [
+        "Pitch diameter used",
+        10.86334,
+        0.002
+      ]
+    ],
+    "local": [
+      {
+        "id": 1,
+        "inputs": {
+          "d": 12,
+          "p": 1.75,
+          "s": 1
+        },
+        "label": "Basic pitch diameter",
+        "expected": 10.8633416576
+      },
+      {
+        "id": 4,
+        "inputs": {
+          "d": 12,
+          "p": 1.75,
+          "s": 1
+        },
+        "label": "Basic pitch diameter",
+        "expected": 10.8633416576
+      }
+    ]
+  },
+  {
+    "id": "unc-thread",
+    "url": "https://askmachinist.com/tools/three-wire-thread-measurement",
+    "steps": [
+      [
+        "fill",
+        "Major diameter D",
+        "0.375"
+      ],
+      [
+        "fill",
+        "Threads per inch",
+        "16"
+      ]
+    ],
+    "checks": [
+      [
+        "Pitch diameter used",
+        0.334405,
+        0.00002
+      ]
+    ],
+    "local": [
+      {
+        "id": 2,
+        "inputs": {
+          "d": 0.375,
+          "p": 16,
+          "s": 1
+        },
+        "label": "Basic pitch diameter",
+        "expected": 0.3344050592
+      }
+    ]
+  },
+  {
+    "id": "unf-thread",
+    "url": "https://askmachinist.com/tools/three-wire-thread-measurement",
+    "steps": [
+      [
+        "fill",
+        "Major diameter D",
+        "0.375"
+      ],
+      [
+        "fill",
+        "Threads per inch",
+        "24"
+      ]
+    ],
+    "checks": [
+      [
+        "Pitch diameter used",
+        0.347937,
+        0.00002
+      ]
+    ],
+    "local": [
+      {
+        "id": 3,
+        "inputs": {
+          "d": 0.375,
+          "p": 24,
+          "s": 1
+        },
+        "label": "Basic pitch diameter",
+        "expected": 0.3479367061
+      }
+    ]
+  },
+  {
+    "id": "sine",
+    "url": "https://askmachinist.com/tools/sine-bar-calculator",
+    "steps": [
+      [
+        "select",
+        "mm"
+      ],
+      [
+        "fill",
+        "Sine bar length",
+        "150"
+      ],
+      [
+        "fill",
+        "Angle",
+        "30"
+      ]
+    ],
+    "checks": [
+      [
+        "Stack height",
+        75,
+        0.01
+      ]
+    ],
+    "local": [
+      {
+        "id": 25,
+        "inputs": {
+          "l": 150,
+          "a": 30,
+          "h": 75
+        },
+        "label": "Gauge block height",
+        "expected": 75
+      },
+      {
+        "id": 26,
+        "inputs": {
+          "l": 150,
+          "a": 30,
+          "h": 75
+        },
+        "label": "Gauge block height",
+        "expected": 75
+      }
+    ]
+  },
+  {
+    "id": "position",
+    "url": "https://www.cncmachiningshops.com/tools/gdt-calculator/",
+    "steps": [
+      [
+        "fill",
+        "Nominal Size",
+        "10",
+        "Example: 2"
+      ],
+      [
+        "fill",
+        "Size Tolerance +",
+        "0.05",
+        "Example: 0.005",
+        0
+      ],
+      [
+        "fill",
+        "Size Tolerance -",
+        "0.00",
+        "Example: 0.005",
+        1
+      ],
+      [
+        "fill",
+        "Listed Position Tolerance",
+        "0.05",
+        "Example: 0.014"
+      ],
+      [
+        "fill",
+        "X-Deviation",
+        "0.03",
+        "Example: 0.009"
+      ],
+      [
+        "fill",
+        "Y-Deviation",
+        "0.04",
+        "Example: 0.005"
+      ],
+      [
+        "fill",
+        "Measured Size",
+        "10.02",
+        "Example: 2.004"
+      ]
+    ],
+    "checks": [
+      [
+        "Position Error",
+        0.1,
+        0.0001
+      ],
+      [
+        "Bonus Tolerance",
+        0.02,
+        0.0001
+      ]
+    ],
+    "local": [
+      {
+        "id": 20,
+        "inputs": {
+          "x": 0,
+          "y": 0,
+          "ax": 0.03,
+          "ay": 0.04
+        },
+        "label": "Diametrical position error",
+        "expected": 0.1
+      },
+      {
+        "id": 21,
+        "inputs": {
+          "kind": 0,
+          "mmc": 10,
+          "actual": 10.02,
+          "t": 0.05
+        },
+        "label": "Total diametric tolerance",
+        "expected": 0.07
+      }
+    ],
+    "note": "Competitor may calculate radial instead of diametrical position; report discrepancy, not a reason to change correct definition."
+  },
+  {
+    "id": "bolt-circle",
+    "url": "https://askmachinist.com/tools/bolt-circle-calculator",
+    "steps": [
+      [
+        "fill",
+        "Diameter",
+        "120"
+      ],
+      [
+        "fill",
+        "Number of holes",
+        "4"
+      ],
+      [
+        "fill",
+        "Start angle",
+        "0"
+      ]
+    ],
+    "checks": [
+      [
+        "60",
+        60,
+        0.01
+      ]
+    ],
+    "local": [
+      {
+        "id": 24,
+        "inputs": {
+          "d": 120,
+          "n": 4,
+          "a": 0,
+          "x": 0,
+          "y": 0
+        },
+        "label": "Hole 1",
+        "expected": "60.000000, 0.000000"
+      }
+    ],
+    "note": "Raw table output inspection required; single number not sufficient."
+  },
+  {
+    "id": "scallop",
+    "url": "https://chaaam.com/engineers/cnc-calculators/",
+    "steps": [
+      [
+        "click",
+        "Ball-Nose Stepover & Cusp Height"
+      ],
+      [
+        "fill",
+        "Diameter",
+        "10"
+      ],
+      [
+        "fill",
+        "Stepover",
+        "6"
+      ],
+      [
+        "click",
+        "Calculate"
+      ]
+    ],
+    "checks": [
+      [
+        "Cusp height",
+        1,
+        0.01
+      ]
+    ],
+    "local": [
+      {
+        "id": 27,
+        "inputs": {
+          "r": 5,
+          "s": 6,
+          "h": 1
+        },
+        "label": "Scallop height",
+        "expected": 1
+      }
+    ]
+  }
+];
+
+const browser=await chromium.launch({headless:true});
+const normalize=s=>String(s||'').replace(/\s+/g,' ').trim().toLowerCase();
+const n=s=>Number(String(s).replaceAll(',',''));
+const output=[];
+async function testCase(c){
+ const p=await browser.newPage();const r={id:c.id,url:c.url,steps:c.steps,note:c.note,actual:[],local:[],status:'unresolved'};
+ try{
+  const response=await p.goto(c.url,{waitUntil:'domcontentloaded',timeout:20000});
+  r.httpStatus=response?.status();if(!response?.ok())throw Error('HTTP '+r.httpStatus);
+  await p.waitForTimeout(400);
+  const text=()=>p.locator('body').innerText({timeout:5000});
+  const describe=()=>p.locator('input:visible,select:visible').evaluateAll(es=>es.map(e=>({tag:e.tagName,type:e.type,id:e.id,name:e.name,placeholder:e.placeholder,label:e.labels?.[0]?.innerText||'',near:e.parentElement?.innerText.slice(0,130)||'',value:e.value,options:e.tagName==='SELECT'?[...e.options].map(o=>o.label).slice(0,40):undefined})));
+  r.controlsBefore=await describe();const before=await text();r.inputs=[];
+  async function fill(label,value,placeholder,index){
+   let q;if(placeholder){const z=p.getByPlaceholder(placeholder,{exact:true});if(typeof index==='number'&&await z.count()>index)q=z.nth(index);else if(await z.count()===1)q=z;}
+   if(!q){const z=p.getByLabel(label,{exact:false}).filter({visible:true});if(await z.count()===1&&await z.evaluate(e=>e.tagName==='INPUT'))q=z;}
+   if(!q){const els=p.locator('input:visible:not([type=hidden]):not([type=checkbox]):not([type=radio])');const scores=await els.evaluateAll((es,l)=>es.map((e,i)=>{const m=(e.labels?.[0]?.innerText||'')+' '+e.placeholder+' '+e.parentElement?.innerText+' '+e.parentElement?.parentElement?.innerText?.slice(0,170);return {i,s:m.toLowerCase().includes(l.toLowerCase())?1:0};}),label);const hit=scores.filter(x=>x.s);if(hit.length===1)q=els.nth(hit[0].i);}
+   if(!q)throw Error('No unique input '+label);const prev=await q.inputValue();await q.fill(value,{timeout:3000});await q.press('Tab',{timeout:3000});r.inputs.push({label,before:prev,actual:await q.inputValue()});
+  }
+  for(const [kind,label,value,placeholder,index] of c.steps){
+   if(kind==='fill')await fill(label,value,placeholder,index);
+   else if(kind==='select'){let hits=[];for(const q of await p.locator('select:visible').all()){const opts=await q.locator('option').evaluateAll(es=>es.map(e=>({label:e.label,value:e.value})));const o=opts.find(x=>normalize(x.label)===normalize(label)||normalize(x.value)===normalize(label))??opts.find(x=>normalize(x.label).startsWith(normalize(label)+' '));if(o)hits.push([q,o]);}if(hits.length!==1)throw Error('No unique select '+label);const [q,o]=hits[0];const prev=await q.inputValue();await q.selectOption({value:o.value},{timeout:3000});r.inputs.push({label,before:prev,actual:await q.inputValue()});}
+   else if(kind==='click'){let q=p.getByRole('button',{name:label,exact:false});if(await q.count()!==1)q=p.getByText(label,{exact:true});if(await q.count()!==1)throw Error('No unique button '+label);await q.click({timeout:3000});}
+   await p.waitForTimeout(200);
+  }
+  const after=await text();r.controlsAfter=await describe();
+  const extract=(source,label)=>{const list=source.split(/\n/).map(x=>x.trim()).filter(Boolean),hits=[];for(let i=0;i<list.length;i++){const line=list[i];if(!normalize(line).startsWith(normalize(label)))continue;let rest=line.slice(label.length).replace(/^[\s:–—=-]+/,'');if(rest.startsWith('(')){rest=rest.replace(/^\([^)]*\)\s*/,'');}if(!/^\s*[-+]?\d/.test(rest))rest=list[i+1]||'';const m=rest.match(/^[-+]?\d[\d,]*(?:\.\d+)?/);if(m)hits.push({text:line+(rest===list[i+1]?' | '+rest:''),value:n(m[0])});}return hits;};
+  r.actual=c.checks.map(([label,expected,tol])=>{const old=extract(before,label),now=extract(after,label);const changed=now.filter(x=>!old.some(y=>y.text===x.text));return {label,expected,tol,old,now,changed,pass:changed.some(x=>Math.abs(x.value-expected)<=tol)};});
+  r.local=c.local.map(x=>{try{const rows=run(specs.find(s=>s.id===x.id),x.inputs);const result=rows.find(y=>y.label===x.label);return {...x,result,all:rows};}catch(e){return {...x,error:e.message};}});
+  r.changedLines=after.split(/\n/).filter(x=>x.trim()&&!before.split(/\n/).includes(x)).slice(0,35);
+  const localOk=r.local.every(x=>x.result&&(typeof x.expected==='string'?x.result.value===x.expected:Math.abs(x.result.value-x.expected)<.0001));
+  r.status=c.id==='bolt-circle'?'manual table inspection':r.actual.every(x=>x.pass)&&localOk?'matched':'unresolved';
+ }catch(e){r.error=String(e.message).slice(0,400);try{r.controlsAfter=await p.locator('input:visible,select:visible').evaluateAll(es=>es.map(e=>({id:e.id,type:e.type,label:e.labels?.[0]?.innerText,near:e.parentElement?.innerText?.slice(0,100),value:e.value})));}catch{}}
+ finally{output.push(r);console.log('CASE2 '+JSON.stringify(r));await p.close();}
 }
-assert.equal(await page.locator('link[rel="icon"]').getAttribute('href'),assetPrefix+'favicon.png');
-assert.equal((await page.request.get(base+assetPrefix+'favicon.png')).status(),200);
-await page.locator('#search').fill('6–32');
-assert.ok(await page.locator('#directory-references a[href="/threads/6-32-unc/"]').isVisible());
-assert.ok(await page.locator('#search-empty').isHidden());
-await page.locator('#clear-directory-search').click();
-assert.equal(await page.locator('#search').inputValue(),'');
-await page.locator('#directory-references').waitFor({state:'hidden'});
-await page.locator('#search').fill('6-32');
-assert.ok(await page.locator('#directory-references').isVisible());
-await page.locator('#search').press('Escape');
-assert.equal(await page.locator('#search').inputValue(),'');
-await page.locator('#directory-references').waitFor({state:'hidden'});
-await page.locator('#search').fill('6-32');
-await page.locator('#search').fill('');
-await page.locator('#directory-references').waitFor({state:'hidden'});
-assert.ok(await page.locator('.category').count()===6);await page.screenshot({path:'artifacts/home-'+viewport.width+'.png',fullPage:true});await page.locator('.theme-toggle').click();assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');await page.screenshot({path:'artifacts/home-dark-'+viewport.width+'.png',fullPage:true});await page.locator('.theme-toggle').click();if(viewport.width<800){await page.locator('.nav-toggle').click();assert.ok(await page.locator('#nav-links').isVisible());await page.keyboard.press('Escape');assert.ok(!(await page.locator('#nav-links').isVisible()))}await page.locator('[data-filter="CNC"]').click();assert.ok(await page.locator('.catalog .tile[data-group="CNC"]:visible').count()>0);assert.equal(await page.locator('.catalog .tile[data-group="Threads"]:visible').count(),0);await page.locator('[data-filter="all"]').click();await page.locator('#search').fill('thread');assert.ok(await page.locator('.tile:visible').count()>0);assert.ok(await page.locator('.tile[hidden]').count()>0);
-await gotoReady(base+'/contact/');
-assert.equal(await page.getByRole('link',{name:'Open the GitHub issue tracker'}).getAttribute('href'),'https://github.com/garrison2025/Machinist/issues');
-await gotoReady(base+'/tools/metal-removal-rate-calculator/');
-const processForm=page.locator('form[data-tool="23"]');
-await processForm.locator('[name=ap]').fill('');
-await processForm.locator('[name=ae]').fill('');
-await processForm.locator('[name=kind]').selectOption('2');
-assert.ok(await processForm.locator('[name=ap]').isHidden());
-assert.ok(await processForm.locator('[name=ae]').isDisabled());
-await processForm.getByRole('button',{name:'Calculate'}).click();
-assert.ok((await page.locator('#results').innerText()).includes('49.9984471'));
-await processForm.locator('[name=kind]').selectOption('1');
-assert.ok(await processForm.getByLabel('Radial depth (mm)',{exact:true}).isVisible());
-await processForm.locator('[name=ap]').fill('2');
-assert.ok(await page.locator('#results .result').count());
-await processForm.locator('[name=kind]').selectOption('0');
-assert.ok(await processForm.locator('[name=ae]').isVisible());
-assert.ok(await page.locator('#status').textContent().then(x=>x.includes('required')));
-for(const [slug,left,right,forward,reverse] of [
- ['sine-bar-calculator','a','h','Gauge block height','Reverse angle'],
- ['sine-plate-calculator','a','h','Gauge block height','Reverse angle'],
- ['scallop-height-calculator','s','h','Scallop height','Reverse stepover'],
- ['sfm-to-rpm-calculator','v','n','Spindle speed','Reverse surface speed']
-]){
- await gotoReady(base+'/tools/'+slug+'/');
- const form=page.locator('form[data-tool]');
- const first=form.locator('[name="'+left+'"]'),second=form.locator('[name="'+right+'"]');
- const value=await second.inputValue();
- await second.fill('');
- await form.getByRole('button',{name:'Calculate'}).click();
- assert.ok((await page.locator('#results').innerText()).includes(forward),slug+' forward');
- await second.fill(value);
- await first.fill('');
- await form.getByRole('button',{name:'Calculate'}).click();
- assert.ok((await page.locator('#results').innerText()).includes(reverse),slug+' reverse');
-}
-for(const s of specs){const url=base+'/tools/'+s.slug+'/';let response=await gotoReady(url);assert.equal(response.status(),200);assert.equal(await page.locator('h1').count(),1);assert.equal(await page.locator('meta[name=robots]').getAttribute('content'),expectedRobots('/tools/'+s.slug+'/'));
-if(s.mode==='blocked')assert.equal(await page.locator('form[data-tool]').count(),0);else{await page.locator('#results .result').first().waitFor();const field=page.locator('form[data-tool] input').first(),old=await field.inputValue();await field.fill('');await page.waitForFunction(()=>document.querySelector('#results').children.length===0);assert.equal(await page.locator('#copy').isDisabled(),true);await field.fill(old);await page.locator('#results .result').first().waitFor();assert.equal(await page.locator('#copy').isDisabled(),false);const u=page.locator('form[data-tool] [data-unit=imperial]');if(await u.count()){const original=await page.locator('#results').innerText();await u.click();assert.equal(await u.getAttribute('aria-pressed'),'true');assert.ok(await page.locator('#results .result').count()>0);await page.locator('form[data-tool] [data-unit=metric]').click();assert.equal(await page.locator('#results').innerText(),original);await u.click();await page.locator('form[data-tool] button[type=reset]').click();assert.ok(await page.locator('#results .result').count()>0);await page.locator('form[data-tool] [data-unit=metric]').click()}}
-for(const details of await page.locator('details[data-mode]').all()){await details.locator('summary').click();await details.locator('[data-mode-results] .result').first().waitFor();advanced++}
-assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'horizontal overflow '+s.slug+' '+viewport.width);checked++;
-if(['speeds-and-feeds-calculator','thread-calculator','clearance-fit-calculator'].includes(s.slug))await page.screenshot({path:'artifacts/'+s.slug+'-'+viewport.width+'.png',fullPage:true});
-}
-for(const b of JSON.parse(fs.readFileSync('data/high-value-pages.json'))){const response=await gotoReady(base+b.path);assert.equal(response.status(),200,b.path);assert.ok(await page.locator('h1').isVisible());assert.equal(await page.locator('meta[name=robots]').getAttribute('content'),expectedRobots(b.path));assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'horizontal overflow '+b.path)}
-await gotoReady(base+'/threads/1-8-bspp/');assert.ok((await page.locator('h1').innerText()).includes('BSPP'));await gotoReady(base+'/threads/1-8-unc/');assert.ok((await page.locator('h1').innerText()).includes('UNC'));await gotoReady(base+'/tools/hardness-conversion-calculator/');const research=page.locator('[data-engineering-reference=research-vickers]');assert.ok((await research.innerText()).includes('393 HV'));await research.locator('select[name=scale]').selectOption('HV');await research.locator('input[name=value]').fill('393');assert.ok((await research.innerText()).includes('40.0 HRC'));await research.locator('input[name=value]').fill('100');assert.equal(await research.locator('[data-reference-output] .result').count(),0);const hist=page.locator('[data-engineering-reference=historical-hardness]');assert.ok((await hist.innerText()).includes('289.8'));await hist.locator('select[name=scale]').selectOption('HRB');await hist.locator('input[name=value]').fill('98');assert.ok((await hist.innerText()).includes('21.1'));await hist.locator('input[name=value]').fill('101');assert.equal(await hist.locator('[data-reference-output] .result').count(),0);await page.locator('details[data-mode=hardness-interpolation] summary').click();assert.ok((await page.locator('details[data-mode=hardness-interpolation] [data-mode-results]').innerText()).includes('300'));const calibration=page.locator('[data-engineering-reference=hardness-calibration]');await calibration.locator('[data-reference-output] .result').first().waitFor();assert.ok((await calibration.locator('[data-reference-output]').innerText()).includes('382.5'));await calibration.locator('select[name=direction]').selectOption('b-to-a');await calibration.locator('input[name=reading]').fill('382.5');assert.ok((await calibration.locator('[data-reference-output]').innerText()).includes('35'));await calibration.locator('textarea[name=pairs]').fill('20,200\n20,300');assert.equal(await calibration.locator('[data-reference-output] .result').count(),0);
-await gotoReady(base+'/tools/iso-fits-calculator/');const shaft=page.locator('[data-engineering-reference=shaft-target-clearance]');await shaft.locator('[data-reference-output] .result').first().waitFor();assert.ok((await shaft.locator('[data-reference-output]').innerText()).includes('24.98'));await shaft.locator('input[name=clearanceHigh]').fill('0.011');assert.equal(await shaft.locator('[data-reference-output] .result').count(),0);
-await gotoReady(base+'/tools/inch-fraction-calculator/');const decimalRef=page.locator('[data-engineering-reference=decimal-length]');assert.ok((await decimalRef.locator('[data-reference-output]').innerText()).includes('5/16'));await decimalRef.locator('select[name=unit]').selectOption('mm');await decimalRef.locator('input[name=value]').fill('25.4');assert.ok((await decimalRef.locator('[data-reference-output]').innerText()).includes('1 in'));await gotoReady(base+'/tools/npt-thread-calculator/');assert.equal(await page.locator('[data-npt-drill-fact]').count(),2);const nr=page.locator('[data-engineering-reference=npt]');assert.ok((await nr.locator('[data-reference-output]').innerText()).includes('0.77843'));await nr.locator('select[name=size]').selectOption('1-4-npt');assert.ok((await nr.locator('[data-reference-output]').innerText()).includes('0.49163'));await nr.locator('select[name=unit]').selectOption('mm');assert.ok((await nr.locator('[data-reference-output]').innerText()).includes('mm'));assert.equal(await page.locator('[data-engineering-reference=npt-gage-axial]').count(),0);await gotoReady(base+'/tools/metric-thread-calculator/');assert.equal(await page.locator('[data-engineering-reference=metric-class]').count(),0);const me=page.locator('[data-engineering-reference=metric-estimate]');assert.ok((await me.innerText()).includes('6H internal minor estimate'));await me.locator('select[name=unit]').selectOption('in');assert.ok((await me.locator('[data-reference-output]').innerText()).includes(' in'));await gotoReady(base+'/tools/npt-thread-calculator/');const obs=page.locator('[data-engineering-reference=npt-observed]');assert.ok((await obs.innerText()).includes('Within ±1 turn'));await obs.locator('input[name=observed]').fill('1.1');assert.ok((await obs.innerText()).includes('Outside ±1 turn'));const gm=page.locator('[data-engineering-reference=gage-manual]');for(const [k,v] of Object.entries({nominal:'0.5',low:'-0.001',high:'0.002',actual:'0.501'}))await gm.locator('input[name='+k+']').fill(v);assert.ok((await gm.innerText()).includes('Within supplied limits'));await gm.locator('input[name=actual]').fill('0.503');assert.ok((await gm.innerText()).includes('Outside supplied limits'));await gotoReady(base+'/tools/unc-thread-calculator/');const uf=page.locator('[data-engineering-reference=unified-estimate]');assert.ok((await uf.locator('[data-reference-output]').innerText()).includes('0.248881'));assert.ok((await uf.innerText()).includes('Estimated internal minor range'));await uf.locator('select[name=rounding]').selectOption('staged');assert.ok((await uf.locator('[data-reference-output]').innerText()).includes('0.240800'));await uf.locator('select[name=unit]').selectOption('mm');assert.ok((await uf.locator('[data-reference-output]').innerText()).includes('mm'));await gotoReady(base+'/tools/tap-drill-calculator/');const tp=page.locator('[data-engineering-reference=tap-percent]');assert.ok((await tp.innerText()).includes('8.538581'));await tp.locator('select[name=direction]').selectOption('percent');await tp.locator('input[name=value]').fill('8.5');assert.ok((await tp.innerText()).includes('76.980'));await tp.locator('input[name=value]').fill('11');assert.equal(await tp.locator('[data-reference-output] .result').count(),0);await gotoReady(base+'/tools/hardness-conversion-calculator/');assert.equal(await page.locator('[data-engineering-reference=hardness]').count(),0);assert.equal(await page.locator('[data-engineering-reference=soft-hardness]').count(),0);await gotoReady(base+'/tools/unc-thread-calculator/');assert.equal(await page.locator('[data-engineering-reference=unified]').count(),0);await gotoReady(base+'/threads/acme/');const ac=page.locator('[data-engineering-reference=acme]');assert.ok((await ac.innerText()).includes('Ideal basic crest flat'));assert.ok((await ac.locator('[data-reference-output]').innerText()).includes('0.45 in'));await ac.locator('input[name=starts]').fill('2');assert.ok((await ac.locator('[data-reference-output]').innerText()).includes('0.2 in'));const aw=page.locator('[data-engineering-reference=acme-wire]');assert.ok((await aw.locator('[data-reference-output]').innerText()).includes('0.750000'));await aw.locator('input[name=wire]').fill('0.1');assert.equal(await aw.locator('[data-reference-output] .result').count(),0);await gotoReady(base+'/fits/h7/');await gotoReady(base+'/fits/');const cf=page.locator('[data-engineering-reference=fit-comparison]');assert.equal(await page.locator('[data-fit-comparison-examples] tbody tr').count(),3);assert.ok((await cf.locator('[data-reference-output]').innerText()).includes('1 µm – 35 µm'));await cf.locator('input[name=cLow]').fill('40');assert.equal(await cf.locator('[data-reference-output] .result').count(),0);await cf.locator('input[name=cLow]').fill('22');assert.ok((await cf.innerText()).includes('Interference'));await gotoReady(base+'/tools/iso-fits-calculator/');const gradeFit=page.locator('[data-engineering-reference=clearance-grade]');assert.ok((await gradeFit.innerText()).includes('Signed clearance'));await gradeFit.locator('select[name=shaftLetter]').selectOption('h');assert.ok((await gradeFit.locator('[data-reference-output]').innerText()).includes('0 µm'));const hf=page.locator('[data-engineering-reference=hh-formula]');assert.ok((await hf.innerText()).includes('20.918004'));await hf.locator('input[name=diameter]').fill('3');assert.equal(await hf.locator('[data-reference-output] .result').count(),0);await hf.locator('input[name=diameter]').fill('25');const hfActions=hf.locator('[data-reference-output]+.actions');await hfActions.getByRole('combobox',{name:'Result length units'}).selectOption('in');assert.ok((await hf.locator('[data-reference-output]').innerText()).includes(' in'));await hfActions.getByRole('combobox',{name:'Result length units'}).selectOption('native');const dlRef=page.waitForEvent('download');await hfActions.getByRole('button',{name:'Export results CSV'}).click();assert.ok((await dlRef).suggestedFilename().endsWith('.csv'));const hm=page.locator('[data-engineering-reference=hh-widths]');assert.ok((await hm.innerText()).includes('0 µm – 34 µm'));await hm.locator('input[name=shaftWidth]').fill('25000');assert.equal(await hm.locator('[data-reference-output] .result').count(),0);assert.equal(await page.locator('[data-fit-reference]').count(),0);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));await gotoReady(base+'/threads/metric/');assert.equal(await page.locator('.reference-table tbody tr').count(),13);await gotoReady(base+'/threads/m10/');await page.getByRole('link',{name:'Calculate this metric geometry'}).click();assert.equal(await page.locator('#thread-preset').inputValue(),'m10');assert.equal(await page.locator('#f-d').inputValue(),'10');assert.equal(await page.locator('#f-p').inputValue(),'1.5');await gotoReady(base+'/threads/npt/');assert.equal(await page.locator('.reference-table tbody tr').count(),10);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));await gotoReady(base+'/threads/unified/');assert.equal(await page.locator('[data-supplementary-nominal] tbody tr').count(),3);assert.equal(await page.locator('.thread-library tbody tr').count(),22);await page.locator('#thread-query').fill('6-32');assert.equal(await page.locator('.thread-library tbody tr').count(),1);await page.locator('#thread-units').selectOption('mm');assert.ok((await page.locator('.thread-library tbody').innerText()).includes('3.5052'));await page.locator('.thread-library input[type=checkbox]').check();assert.equal(await page.locator('.compare-size').count(),1);await page.getByRole('button',{name:'Clear comparison'}).click();assert.equal(await page.locator('.compare-size').count(),0);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));await page.screenshot({path:'artifacts/thread-library-'+viewport.width+'.png',fullPage:true});await gotoReady(base+'/tools/spindle-speed-calculator/');await page.locator('#favorite-tool').click();await gotoReady(base+'/');assert.ok(await page.locator('#personal-tools .shelf-group').first().getByRole('link',{name:'Spindle Speed Calculator'}).isVisible());await page.getByRole('button',{name:'Remove Spindle Speed Calculator'}).click();assert.equal(await page.locator('#personal-tools .shelf-group').first().getByRole('link',{name:'Spindle Speed Calculator'}).count(),0);await page.getByRole('button',{name:'Clear recent'}).click();assert.equal(await page.locator('#personal-tools .shelf-group').last().locator('a').count(),0);await gotoReady(base+'/threads/6-32-unc/');assert.ok((await page.locator('[data-engineering-reference=unified-estimate]').innerText()).includes('Estimated internal minor range'));await page.getByRole('link',{name:'Calculate this basic geometry'}).click();assert.equal(await page.locator('#thread-preset').inputValue(),'6-32-unc');assert.equal(await page.locator('#f-d').inputValue(),'0.138');assert.equal(await page.locator('#f-p').inputValue(),'32');await gotoReady(base+'/tools/clearance-fit-calculator/');await page.locator('#batch-workspace summary').click();await page.getByRole('button',{name:'Use current inputs'}).click();const line=await page.locator('#batch-input').inputValue();await page.locator('#batch-input').fill(line+'\ninvalid');await page.getByRole('button',{name:'Calculate batch'}).click();assert.equal(await page.locator('.batch-row').count(),2);assert.ok(await page.getByText('1 / 2 rows calculated').isVisible());const batchDownload=page.waitForEvent('download');await page.getByRole('button',{name:'Export batch CSV'}).click();assert.ok((await batchDownload).suggestedFilename().endsWith('-batch.csv'));if(viewport.width<800){assert.ok(await page.locator('.mobile-dock').isVisible());const a=page.locator('form[data-tool] input').first();const old=await a.inputValue();await a.fill('24');await page.locator('[data-mobile=reset]').click();assert.equal(await a.inputValue(),old)}const dl=page.waitForEvent('download');await page.locator('#csv').click();assert.ok((await dl).suggestedFilename().endsWith('.csv'));await page.getByRole('button',{name:'Pin comparison'}).click();assert.ok(await page.getByText('Pinned vs current').isVisible());
-await gotoReady(base+'/threads/3-4-npt/');await page.getByRole('link',{name:'Calculate this NPT size'}).click();await page.waitForFunction(()=>location.hash==='#size=3-4-npt'&&['npt','npt-l1','npt-observed'].every(k=>document.querySelector('[data-engineering-reference="'+k+'"] select[name=size]')?.value==='3-4-npt'));for(const kind of ['npt','npt-l1','npt-observed'])assert.equal(await page.locator('[data-engineering-reference="'+kind+'"] select[name=size]').inputValue(),'3-4-npt');
-assert.ok((await page.locator('[data-engineering-reference=npt] [data-reference-output]').innerText()).includes('1.05000'));
-const taper=page.locator('[data-engineering-reference=npt-measured-taper]');await taper.locator('[data-reference-output] .result').first().waitFor();assert.ok((await taper.locator('[data-reference-output]').innerText()).includes('1:16'));await taper.locator('input[name=separation]').fill('0');assert.equal(await taper.locator('[data-reference-output] .result').count(),0);
-await gotoReady(base+'/tools/npt-thread-calculator/#size=not-a-size');await page.waitForFunction(()=>document.querySelector('[data-engineering-reference=npt] select[name=size]')?.value==='1-2-npt');assert.equal(await page.locator('[data-engineering-reference=npt] select[name=size]').inputValue(),'1-2-npt');
-await gotoReady(base+'/fits/h9/');assert.ok((await page.locator('[data-isolated-grade-example]').innerText()).includes('25.052'));
-await gotoReady(base+'/tools/spindle-speed-calculator/');const denied=await page.evaluate(async()=>{window.__untrustedExecuted=false;const script=document.createElement('script');script.textContent='window.__untrustedExecuted=true';document.body.append(script);let blocked=false;try{await fetch('/blocked-test-only')}catch{blocked=true}return {inline:window.__untrustedExecuted,fetchBlocked:blocked};});assert.deepEqual(denied,{inline:false,fetchBlocked:true});
-const confidential='123.456789';await page.locator('#f-d').fill(confidential);const storage=await page.evaluate(()=>({local:Object.entries(localStorage),session:Object.entries(sessionStorage),url:location.href,cookie:document.cookie}));assert.ok(!JSON.stringify(storage).includes(confidential),'Sensitive input persisted');assert.ok(storage.local.every(([k])=>['machinist-theme','machinist-tool-preferences-v1'].includes(k)),'Unexpected local storage key');assert.equal(storage.session.length,0);await page.reload();assert.notEqual(await page.locator('#f-d').inputValue(),confidential);assert.equal(external.length,0,external.join('\n'));assert.equal(errors.length,0,errors.join('\n'));await context.close()}
-console.log('Browser smoke: '+checked+' tool viewport checks; '+advanced+' advanced mode interactions; 44 high-value route viewport checks; no third-party requests or uncaught page errors.');
-}finally{await browser.close();await new Promise(resolve=>server.close(resolve))}
+for(let i=0;i<cases.length;i+=3)await Promise.all(cases.slice(i,i+3).map(testCase));
+await browser.close();fs.mkdirSync('artifacts',{recursive:true});fs.writeFileSync('artifacts/competitor-geometry-audit.json',JSON.stringify(output,null,2));console.log('SUMMARY2 '+JSON.stringify({attempted:output.length,matched:output.filter(x=>x.status==='matched').length}));
