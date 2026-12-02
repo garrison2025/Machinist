@@ -1183,11 +1183,22 @@ function calculate(id,o){
  if(id===22){put("Offset radius",Math.hypot(o.x,o.y),"mm");put("Zone radius",o.t/2,"mm");put("2D point comparison",Math.hypot(o.x,o.y)<=o.t/2?"Within circle":"Outside circle")}
  if(id===23){if(o.kind===0&&o.ae>o.d)bad("Width exceeds diameter");if(o.kind===1&&o.ap>o.d/2)bad("Depth exceeds radius");mrr((o.kind===0?o.ap*o.ae:o.kind===1?pi*o.ap*(o.d-o.ap):pi*o.d**2/4)*o.vf)}
  if(id===24){for(let i=0;i<o.n;i++){let a=(o.a+i*360/o.n)*pi/180;put("Hole "+(i+1),`${(o.x+o.d/2*Math.cos(a)).toFixed(6)}, ${(o.y+o.d/2*Math.sin(a)).toFixed(6)}`,"X, Y mm")}}
- if(id===25||id===26){if(o.h>o.l)bad("Height exceeds center distance");put("Gauge block height",o.l*Math.sin(o.a*pi/180),"mm");put("Reverse angle",Math.asin(o.h/o.l)*180/pi,"°")}
- if(id===27){if(o.s>2*o.r||o.h>o.r)bad("Outside flat-surface ball geometry");put("Scallop height",(o.s/2)**2/(o.r+Math.sqrt(Math.max(0,o.r**2-(o.s/2)**2))),"mm");put("Reverse stepover",2*Math.sqrt(2*o.r*o.h-o.h**2),"mm")}
+ if(id===25||id===26){
+  if(o.h>o.l)bad("Height exceeds center distance");
+  if(o.a!==undefined)put("Gauge block height",o.l*Math.sin(o.a*pi/180),"mm");
+  if(o.h!==undefined)put("Reverse angle",Math.asin(o.h/o.l)*180/pi,"°");
+ }
+ if(id===27){
+  if(o.s>2*o.r||o.h>o.r)bad("Outside flat-surface ball geometry");
+  if(o.s!==undefined)put("Scallop height",(o.s/2)**2/(o.r+Math.sqrt(Math.max(0,o.r**2-(o.s/2)**2))),"mm");
+  if(o.h!==undefined)put("Reverse stepover",2*Math.sqrt(2*o.r*o.h-o.h**2),"mm");
+ }
  if(id===28){put("Net cutting time",o.l*o.n/o.vf,"min");put("Total time",o.l*o.n/o.vf+o.extra,"min")}
  if(id===29){let k=Math.sign(o.x)*Math.round(Math.abs(o.x)*o.n),g=(a,b)=>b?g(b,a%b):a,div=g(Math.abs(k),o.n);put("Nearest fraction",`${k/div}/${o.n/div}`,"in");put("Signed approximation error",k/o.n-o.x,"in");put("Exact input",o.x*25.4,"mm")}
- if(id===31){speed(12*o.v/(pi*o.d));put("Reverse surface speed",pi*o.d*o.n/12,"SFM")}
+ if(id===31){
+  if(o.v!==undefined)speed(12*o.v/(pi*o.d));
+  if(o.n!==undefined)put("Reverse surface speed",pi*o.d*o.n/12,"SFM");
+ }
  if(id===32){put("Imperial value",o.x/[25.4,0.3048,16.387064][o.kind],["in","SFM","in³"][o.kind])}
  if(!res.length)bad("Data-dependent mode is unavailable pending verification.");return res
 }
@@ -1199,4 +1210,29 @@ export function fieldApplies(spec, field, raw) {
  if (field.id === 'ae') return kind !== 1 && kind !== 2;
  return true;
 }
-export function run(spec,raw){if(spec.mode==="blocked")throw Error("Data approval required");const o={};for(const f of spec.inputs){if(!fieldApplies(spec,f,o))continue;const v=raw[f.id];if(v===null||v===undefined||String(v).trim()==="")throw Error(f.label+" is required");const x=Number(v);if(!Number.isFinite(x)||x<f.min||x>f.max||(f.step===1&&!Number.isInteger(x)))throw Error("Invalid "+f.label);o[f.id]=x}return calculate(spec.id,o)}
+const alternateInputs={25:['a','h'],26:['a','h'],27:['s','h'],31:['v','n']};
+export function fieldCanBeBlank(spec,field){
+ return alternateInputs[spec.id]?.includes(field.id)??false;
+}
+
+export function run(spec,raw){
+ if(spec.mode==="blocked")throw Error("Data approval required");
+ const o={};
+ for(const f of spec.inputs){
+  if(!fieldApplies(spec,f,o))continue;
+  const v=raw[f.id];
+  if(v===null||v===undefined||String(v).trim()===""){
+   if(fieldCanBeBlank(spec,f))continue;
+   throw Error(f.label+" is required");
+  }
+  const x=Number(v);
+  if(!Number.isFinite(x)||x<f.min||x>f.max||(f.step===1&&!Number.isInteger(x)))throw Error("Invalid "+f.label);
+  o[f.id]=x;
+ }
+ const alternatives=alternateInputs[spec.id];
+ if(alternatives&&!alternatives.some(id=>Object.hasOwn(o,id))){
+  const labels=spec.inputs.filter(f=>alternatives.includes(f.id)).map(f=>f.label);
+  throw Error("Enter "+labels.join(" or "));
+ }
+ return calculate(spec.id,o);
+}

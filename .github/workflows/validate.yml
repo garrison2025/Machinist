@@ -27,25 +27,48 @@ jobs:
           npm ls --all --json > artifacts/test-dependencies.json
           npm audit --audit-level=high
       - run: npx playwright install --with-deps chromium firefox webkit
+        timeout-minutes: 6
       - run: node scripts/browser-smoke.mjs
       - run: node scripts/browser-compat.mjs
-      - name: Live endpoint and source review (report only on normal CI)
-        if: always() && (github.event_name == 'push' || github.event_name == 'pull_request')
-        run: node scripts/monthly-live-audit.mjs
-      - name: Monthly or manual live acceptance
-        if: always() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
-        run: node scripts/monthly-live-audit.mjs --strict
-      - name: Search and AI crawler response audit
-        if: always() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || github.ref == 'refs/heads/main')
-        run: |
-          if [ "$GITHUB_EVENT_NAME" = schedule ] || [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
-            node scripts/check-live-seo.mjs --strict
-          else
-            node scripts/check-live-seo.mjs
-          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: browser-screenshots
+          path: artifacts/
+          if-no-files-found: ignore
+
+  live:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Wait for Cloudflare to serve this commit
+        if: github.event_name == 'push'
+        timeout-minutes: 4
+        run: node scripts/wait-for-live.mjs
+      - name: Live endpoint and source review
+        if: always()
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            node scripts/monthly-live-audit.mjs
+          else
+            node scripts/monthly-live-audit.mjs --strict
+          fi
+      - name: Search and AI crawler response audit
+        if: always()
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            node scripts/check-live-seo.mjs
+          else
+            node scripts/check-live-seo.mjs --strict
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: live-audit
           path: artifacts/
           if-no-files-found: ignore

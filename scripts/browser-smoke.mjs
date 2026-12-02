@@ -6,6 +6,13 @@ const browser=await chromium.launch({headless:true});let checked=0,advanced=0;fs
 try{
 for(const viewport of [{width:1440,height:960},{width:390,height:844}]){const context=await browser.newContext({viewport});const page=await context.newPage();const errors=[],external=[];page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>{if(!r.url().startsWith(base+'/')&&!r.url().startsWith('data:')&&!r.url().startsWith('blob:'))external.push(r.url())});
 await page.goto(base+'/');assert.ok(await page.locator('.home-hero').isVisible());await page.locator('.global-search').click();await page.locator('#quick-query').fill('6-32');assert.ok(await page.locator('#quick-find a[href="/threads/6-32-unc/"]').isVisible());await page.keyboard.press('Escape');await page.locator('#quick-find').waitFor({state:'hidden'});
+for(const query of ['#6-32','M10x1.5','M10 x 1.5']){
+ await page.locator('#search').fill(query);
+ const path=query.startsWith('#')?'/threads/6-32-unc/':'/threads/m10/';
+ assert.ok(await page.locator('#directory-references a[href="'+path+'"]').isVisible(),query);
+}
+assert.equal(await page.locator('link[rel="icon"]').getAttribute('href'),'/assets/favicon.png');
+assert.equal((await page.request.get(base+'/assets/favicon.png')).status(),200);
 await page.locator('#search').fill('6–32');
 assert.ok(await page.locator('#directory-references a[href="/threads/6-32-unc/"]').isVisible());
 assert.ok(await page.locator('#search-empty').isHidden());
@@ -31,6 +38,24 @@ assert.ok(await page.locator('#results .result').count());
 await processForm.locator('[name=kind]').selectOption('0');
 assert.ok(await processForm.locator('[name=ae]').isVisible());
 assert.ok(await page.locator('#status').textContent().then(x=>x.includes('required')));
+for(const [slug,left,right,forward,reverse] of [
+ ['sine-bar-calculator','a','h','Gauge block height','Reverse angle'],
+ ['sine-plate-calculator','a','h','Gauge block height','Reverse angle'],
+ ['scallop-height-calculator','s','h','Scallop height','Reverse stepover'],
+ ['sfm-to-rpm-calculator','v','n','Spindle speed','Reverse surface speed']
+]){
+ await page.goto(base+'/tools/'+slug+'/');
+ const form=page.locator('form[data-tool]');
+ const first=form.locator('[name="'+left+'"]'),second=form.locator('[name="'+right+'"]');
+ const value=await second.inputValue();
+ await second.fill('');
+ await form.getByRole('button',{name:'Calculate'}).click();
+ assert.ok((await page.locator('#results').innerText()).includes(forward),slug+' forward');
+ await second.fill(value);
+ await first.fill('');
+ await form.getByRole('button',{name:'Calculate'}).click();
+ assert.ok((await page.locator('#results').innerText()).includes(reverse),slug+' reverse');
+}
 for(const s of specs){const url=base+'/tools/'+s.slug+'/';let response=await page.goto(url);assert.equal(response.status(),200);assert.equal(await page.locator('h1').count(),1);assert.ok((await page.locator('meta[name=robots]').getAttribute('content')).includes('noindex'));
 if(s.mode==='blocked')assert.equal(await page.locator('form[data-tool]').count(),0);else{await page.locator('#results .result').first().waitFor();const field=page.locator('form[data-tool] input').first(),old=await field.inputValue();await field.fill('');await page.waitForFunction(()=>document.querySelector('#results').children.length===0);assert.equal(await page.locator('#copy').isDisabled(),true);await field.fill(old);await page.locator('#results .result').first().waitFor();assert.equal(await page.locator('#copy').isDisabled(),false);const u=page.locator('form[data-tool] [data-unit=imperial]');if(await u.count()){const original=await page.locator('#results').innerText();await u.click();assert.equal(await u.getAttribute('aria-pressed'),'true');assert.ok(await page.locator('#results .result').count()>0);await page.locator('form[data-tool] [data-unit=metric]').click();assert.equal(await page.locator('#results').innerText(),original);await u.click();await page.locator('form[data-tool] button[type=reset]').click();assert.ok(await page.locator('#results .result').count()>0);await page.locator('form[data-tool] [data-unit=metric]').click()}}
 for(const details of await page.locator('details[data-mode]').all()){await details.locator('summary').click();await details.locator('[data-mode-results] .result').first().waitFor();advanced++}
