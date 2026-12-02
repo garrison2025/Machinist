@@ -3,169 +3,91 @@ import fs from 'node:fs';
 import {specs,run} from '../src/engine.mjs';
 const cases=[
   {
-    "id": "turning",
-    "url": "https://chaaam.com/engineers/cnc-speed-feed-calculator/",
-    "steps": [
-      [
-        "select",
-        "Turning"
-      ],
-      [
-        "fill",
-        "#diameter",
-        "10"
-      ],
-      [
-        "fill",
-        "#cuttingSpeed",
-        "31.4159265359"
-      ],
-      [
-        "fill",
-        "#feedPerRev",
-        "0.2"
-      ],
-      [
-        "fill",
-        "#turningAxialDepth",
-        "2"
-      ],
-      [
-        "click",
-        "Calculate feeds & speeds"
-      ]
-    ],
-    "checks": [
-      [
-        "Spindle speed",
-        1000,
-        1
-      ],
-      [
-        "Feed rate",
-        200,
-        1
-      ]
-    ],
-    "local": [
-      {
-        "id": 18,
-        "inputs": {
-          "d": 10,
-          "v": 31.4159265359,
-          "f": 0.2,
-          "ap": 2,
-          "l": 100
-        },
-        "label": "Removal rate",
-        "expected": 10.0530964915
-      }
-    ],
-    "note": "Competitor turning MRR approximate; only compare RPM and feed, not different MRR geometry."
-  },
-  {
-    "id": "scallop",
-    "url": "https://chaaam.com/engineers/cnc-calculators/",
-    "steps": [
-      [
-        "click",
-        "Ball-Nose Stepover & Cusp Height"
-      ],
-      [
-        "fill",
-        "#field-toolDiameter",
-        "10"
-      ],
-      [
-        "fill",
-        "#field-stepover",
-        "6"
-      ],
-      [
-        "click",
-        "Calculate"
-      ]
-    ],
-    "checks": [
-      [
-        "Cusp height",
-        1,
-        0.01
-      ]
-    ],
-    "local": [
-      {
-        "id": 27,
-        "inputs": {
-          "r": 5,
-          "s": 6,
-          "h": 1
-        },
-        "label": "Scallop height",
-        "expected": 1
-      }
-    ]
-  },
-  {
-    "id": "fraction",
-    "url": "https://mmruleronline.com/decimal-to-fraction/",
-    "steps": [
-      [
-        "select",
-        "64"
-      ],
-      [
-        "fill",
-        "#decInput",
-        "0.4375"
-      ]
-    ],
-    "checks": [],
-    "local": [
-      {
-        "id": 29,
-        "inputs": {
-          "x": 0.4375,
-          "n": 64
-        },
-        "label": "Nearest fraction",
-        "expected": "7/16"
-      }
-    ],
-    "note": "Verify chosen 64ths precision and changed fraction field."
-  },
-  {
     "id": "tolerance-stack",
     "url": "https://sheesai.com/apps/tolerance-stack-calculator/",
     "steps": [
       [
         "fill",
-        "Dim 1 nominal",
+        "#n1",
         "20"
       ],
       [
         "fill",
-        "Dim 1 tolerance",
-        "0.10"
+        "#t1",
+        "0.1"
       ],
       [
         "fill",
-        "Dim 2 nominal",
+        "#n2",
         "-5"
       ],
       [
         "fill",
-        "Dim 2 tolerance",
+        "#t2",
         "0.05"
-      ]
-    ],
-    "checks": [
+      ],
       [
-        "Worst-case limits",
-        14.85,
-        0.001
+        "fill",
+        "#n3",
+        "0"
+      ],
+      [
+        "fill",
+        "#t3",
+        "0"
+      ],
+      [
+        "fill",
+        "#n4",
+        "0"
+      ],
+      [
+        "fill",
+        "#t4",
+        "0"
+      ],
+      [
+        "fill",
+        "#n5",
+        "0"
+      ],
+      [
+        "fill",
+        "#t5",
+        "0"
+      ],
+      [
+        "fill",
+        "#n6",
+        "0"
+      ],
+      [
+        "fill",
+        "#t6",
+        "0"
+      ],
+      [
+        "fill",
+        "#n7",
+        "0"
+      ],
+      [
+        "fill",
+        "#t7",
+        "0"
+      ],
+      [
+        "fill",
+        "#n8",
+        "0"
+      ],
+      [
+        "fill",
+        "#t8",
+        "0"
       ]
     ],
+    "checks": [],
     "local": [
       {
         "id": 11,
@@ -179,99 +101,32 @@ const cases=[
         "expected": 15.15
       }
     ],
-    "note": "Check changed result range manually."
-  },
-  {
-    "id": "sfm",
-    "url": "https://chaaam.com/engineers/cnc-speed-feed-calculator/",
-    "steps": [
-      [
-        "select",
-        "Imperial"
-      ],
-      [
-        "fill",
-        "#diameter",
-        "0.5"
-      ],
-      [
-        "fill",
-        "#cuttingSpeed",
-        "130.8996939"
-      ],
-      [
-        "fill",
-        "#feedPerTooth",
-        "0.002"
-      ],
-      [
-        "fill",
-        "#flutes",
-        "4"
-      ],
-      [
-        "click",
-        "Calculate feeds & speeds"
-      ]
-    ],
-    "checks": [
-      [
-        "Spindle speed",
-        1000,
-        1
-      ]
-    ],
-    "local": [
-      {
-        "id": 31,
-        "inputs": {
-          "d": 0.5,
-          "v": 130.8996939,
-          "n": 1000
-        },
-        "label": "Spindle speed",
-        "expected": 1000
-      }
-    ]
+    "note": "Both worst-case bounds must be read from changed lines. All other dimension rows explicitly zero."
   },
   {
     "id": "zone",
-    "url": "https://machiningcalculators.com/true-position-visual-analyzer",
+    "url": "https://omnikalc.com/en/construction/true-position-calculator",
     "steps": [
       [
         "fill",
-        "Nominal X",
-        "0"
-      ],
-      [
-        "fill",
-        "Nominal Y",
-        "0"
-      ],
-      [
-        "fill",
-        "Actual X",
+        "X deviation",
         "3"
       ],
       [
         "fill",
-        "Actual Y",
+        "Y deviation",
         "4"
       ],
       [
         "fill",
         "Position tolerance",
         "12"
-      ],
-      [
-        "click",
-        "Calculate"
       ]
     ],
     "checks": [
       [
-        "Radial deviation",
-        5,
+        "True position",
+        10,
         0.001
       ]
     ],
@@ -286,7 +141,8 @@ const cases=[
         "label": "Offset radius",
         "expected": 5
       }
-    ]
+    ],
+    "note": "Confirm 10 mm diametrical error, equivalent to local 5 mm offset radius; no claim of visual plot parity."
   }
 ];
 const browser=await chromium.launch({headless:true,executablePath:process.env.CHROME_PATH});
@@ -322,10 +178,10 @@ async function testCase(c){
   const localOk=r.local.every(x=>x.result&&(typeof x.expected==='string'?x.result.value===x.expected:Math.abs(x.result.value-x.expected)<.0001));
   r.status=c.checks.length===0||c.local.length===0?'manual result inspection':r.actual.every(x=>x.pass)&&localOk?'matched':'unresolved';
  }catch(e){r.error=String(e.message).slice(0,400);try{r.controlsAfter=await p.locator('input:visible,select:visible').evaluateAll(es=>es.map(e=>({id:e.id,type:e.type,label:e.labels?.[0]?.innerText,near:e.parentElement?.innerText?.slice(0,100),value:e.value})));}catch{}}
- finally{output.push(r);console.log('CASE5 '+JSON.stringify(r));await p.close();}
+ finally{output.push(r);console.log('CASE6 '+JSON.stringify(r));await p.close();}
 }
 for(let i=0;i<cases.length;i+=3)await Promise.all(cases.slice(i,i+3).map(testCase));
-await browser.close();fs.mkdirSync('artifacts',{recursive:true});fs.writeFileSync('artifacts/competitor-geometry-audit.json',JSON.stringify(output,null,2));console.log('SUMMARY5 '+JSON.stringify({attempted:output.length,matched:output.filter(x=>x.status==='matched').length}));
+await browser.close();fs.mkdirSync('artifacts',{recursive:true});fs.writeFileSync('artifacts/competitor-geometry-audit.json',JSON.stringify(output,null,2));console.log('SUMMARY6 '+JSON.stringify({attempted:output.length,matched:output.filter(x=>x.status==='matched').length}));
 
 import {resolveMx,resolveTxt} from 'node:dns/promises';
 const dns={domain:'machiningdesk.com',scope:'DNS routing configuration only, not mail delivery'};for(const [key,fn] of [['mx',()=>resolveMx(dns.domain)],['spf',async()=> (await resolveTxt(dns.domain)).flat().filter(x=>x.startsWith('v=spf1'))],['dmarc',async()=> (await resolveTxt('_dmarc.'+dns.domain)).flat().filter(x=>x.startsWith('v=DMARC1'))]]){try{dns[key]=await fn()}catch(e){dns[key]={error:e.code||e.message}}}console.log('MAIL_DNS '+JSON.stringify(dns));fs.writeFileSync('artifacts/mail-dns.json',JSON.stringify(dns,null,2));
