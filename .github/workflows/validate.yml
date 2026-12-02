@@ -53,23 +53,41 @@ jobs:
         run: node scripts/wait-for-live.mjs
       - name: Live endpoint and source review
         if: always()
-        run: |
-          if [ "$GITHUB_EVENT_NAME" = push ]; then
-            node scripts/monthly-live-audit.mjs --strict
-          else
-            node scripts/monthly-live-audit.mjs --strict
-          fi
+        run: node scripts/monthly-live-audit.mjs --strict
       - name: Search and AI crawler response audit
         if: always()
-        run: |
-          if [ "$GITHUB_EVENT_NAME" = push ]; then
-            node scripts/check-live-seo.mjs --strict
-          else
-            node scripts/check-live-seo.mjs --strict
-          fi
+        run: node scripts/check-live-seo.mjs --strict
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: live-audit
           path: artifacts/
+          if-no-files-found: ignore
+
+  performance:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build actual approved release
+        run: RELEASE_PROFILE=production npm run build
+      - name: Install exact test-only Lighthouse and audit
+        run: |
+          mkdir -p artifacts/lighthouse
+          npm install --save-dev --save-exact --ignore-scripts --package-lock=true lighthouse@13.6.0
+          cp package-lock.json artifacts/lighthouse/test-package-lock.json
+          npm audit --audit-level=high
+      - name: Lighthouse on production build (mobile and desktop)
+        run: |
+          export CHROME_PATH="$(command -v google-chrome || command -v chromium)"
+          test -n "$CHROME_PATH"
+          node scripts/lighthouse-audit.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lighthouse
+          path: artifacts/lighthouse/
           if-no-files-found: ignore
