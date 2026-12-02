@@ -45,7 +45,12 @@ function filterDirectory(){
  const empty=document.querySelector('#search-empty');
  if(empty)empty.hidden=!!(count||references.size||[...document.querySelectorAll('[data-search]')].some(e=>!e.hidden&&!e.closest('.featured')));
 }
+const clearSearch=document.querySelector('#clear-directory-search');
+function clearDirectorySearch(){if(!search)return;search.value='';filterDirectory();search.focus();}
 search?.addEventListener('input',filterDirectory);
+search?.addEventListener('change',filterDirectory);
+search?.addEventListener('keydown',e=>{if(e.key==='Escape'&&search.value){e.preventDefault();clearDirectorySearch();}});
+clearSearch?.addEventListener('click',clearDirectorySearch);
 search?.addEventListener('search',filterDirectory);for(const b of filterButtons)b.addEventListener('click',()=>{activeFilter=b.dataset.filter;for(const c of filterButtons)c.setAttribute('aria-pressed',String(c===b));filterDirectory()});
 function hashFilter(){const id=location.hash.slice(1).toLowerCase(),b=filterButtons.find(x=>x.dataset.filter.toLowerCase()===id);if(b){b.click();document.querySelector('.filters')?.scrollIntoView({block:'start'})}}hashFilter();addEventListener('hashchange',hashFilter);
 const navToggle=document.querySelector('.nav-toggle'),navLinks=document.querySelector('#nav-links');navToggle?.addEventListener('click',()=>{const open=navToggle.getAttribute('aria-expanded')!=='true';navToggle.setAttribute('aria-expanded',String(open));navLinks.classList.toggle('open',open)});for(const a of navLinks?.querySelectorAll('a')||[])if(a.pathname===location.pathname&&!a.hash)a.setAttribute('aria-current','page');document.addEventListener('keydown',e=>{if(e.key==='Escape'&&navToggle?.getAttribute('aria-expanded')==='true'){navToggle.click();navToggle.focus()}});

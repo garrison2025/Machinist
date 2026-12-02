@@ -36,3 +36,5 @@ table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;text
 
 /* Search navigation and concise visible answer. No hidden crawler-only content. */
 .breadcrumbs{margin:0 0 14px;font-size:12px;color:var(--muted);line-height:1.5}.breadcrumbs ol{display:flex;flex-wrap:wrap;align-items:center;gap:6px;list-style:none;margin:0;padding:0}.breadcrumbs li{min-width:0;overflow-wrap:anywhere}.breadcrumbs li+li::before{content:'›';padding-right:6px;color:var(--muted)}.breadcrumbs a{color:inherit;text-decoration:underline;text-underline-offset:2px}.breadcrumbs [aria-current]{font-weight:600}.task-answer{max-width:85ch;line-height:1.65;margin:8px 0 16px;color:var(--muted)}.task-answer strong{color:var(--accent-ink)}
+
+#clear-directory-search{flex:none;min-height:44px;min-width:44px;padding:0 12px;margin:0 4px 0 0;background:transparent;color:var(--muted);border:0;cursor:pointer;font:inherit;font-size:13px}#clear-directory-search:hover{color:var(--ink)}#clear-directory-search:focus-visible{outline:2px solid currentColor;outline-offset:-2px}
