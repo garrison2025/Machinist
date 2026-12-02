@@ -92,7 +92,7 @@
     "type": "目录/参考",
     "keyword": "—",
     "priority": "BASELINE",
-    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "gate": "REVIEWED_CLOSEOUT_SCOPE",
     "indexApproved": false
   },
   {
@@ -644,7 +644,7 @@
     "type": "规格候选",
     "keyword": "whitworth threading",
     "priority": "BASELINE",
-    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
+    "gate": "REVIEWED_CLOSEOUT_SCOPE",
     "indexApproved": false
   },
   {
