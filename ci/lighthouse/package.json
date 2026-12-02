@@ -1,0 +1,11 @@
+{
+  "name": "machinist-tools",
+  "version": "0.1.0",
+  "private": true,
+  "devDependencies": {
+    "lighthouse": "13.6.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

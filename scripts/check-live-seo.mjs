@@ -1,7 +1,7 @@
 import fs from 'node:fs';import {SEARCH_BOTS,metadata} from '../src/seo.mjs';
 import {sitemapMatches} from './live-release-checks.mjs';
 const cfg=JSON.parse(fs.readFileSync('data/release-config.json','utf8')),production=cfg.approved===true&&!!cfg.origin,origin=production?cfg.origin:'https://machinist-5m3.pages.dev',approved=new Set(production?cfg.approvedRoutes:[]),strict=process.argv.includes('--strict'),paths=['/','/threads/6-32-unc/','/fits/','/tools/speeds-and-feeds-calculator/'];
-const get=async(p,agent,host=origin)=>{try{const r=await fetch(host+p,{headers:{'user-agent':agent},redirect:'follow',signal:AbortSignal.timeout(12000)});return {status:r.status,url:r.url,header:r.headers.get('x-robots-tag'),headers:{'content-type':r.headers.get('content-type')},body:(await r.text()).slice(0,2000000)}}catch(e){return {error:String(e.cause?.code||e.message)}}};
+const get=async(p,agent,host=origin)=>{try{const r=await fetch(host+p,{headers:{'user-agent':agent,'cache-control':'no-cache'},redirect:'follow',signal:AbortSignal.timeout(12000)});return {status:r.status,url:r.url,header:r.headers.get('x-robots-tag'),headers:{'content-type':r.headers.get('content-type'),'cf-cache-status':r.headers.get('cf-cache-status'),'age':r.headers.get('age'),'cf-ray':r.headers.get('cf-ray'),'cache-control':r.headers.get('cache-control')},body:(await r.text()).slice(0,2000000)}}catch(e){return {error:String(e.cause?.code||e.message)}}};
 const bots=['Machinist-search-audit/1.0',...SEARCH_BOTS],rows=[],issues=[];
 for(const agent of bots){const results=await Promise.all(['/robots.txt',...paths].map(p=>get(p,agent)));const robot=results[0],robotOk=robot.status===200&&robot.body?.includes('Allow: /')&&!/^\s*Disallow:\s*\/\s*$/im.test(robot.body);if(!robotOk)issues.push(agent+' robots policy response needs review');for(let i=0;i<paths.length;i++){const p=paths[i],r=results[i+1],html=r.body||'',meta=metadata(html),index=approved.has(p),tag=html.match(/<meta name="robots" content="([^"]*)"/)?.[1]||null,canonical=html.match(/<link rel="canonical" href="([^"]*)"/)?.[1]||null,noindexHeader=/\bnoindex\b/i.test(r.header||''),ok=r.status===200&&!!meta.h1&&!!meta.description&&(index?tag==='index,follow'&&!noindexHeader&&canonical===origin+p:tag?.includes('noindex')===true);rows.push({agent,path:p,status:r.status??null,robotsAllowed:robotOk,metaRobots:tag,xRobotsTag:r.header??null,canonical,staticHeading:meta.h1,staticAnswer:html.includes('data-task-answer'),ok,error:r.error??null});if(!ok)issues.push(agent+' '+p+' response/index policy mismatch');}}
 const [sitemap,llms,build,alias]=await Promise.all([get('/sitemap.xml',bots[0]),get('/llms.txt',bots[0]),get('/build-id.json',bots[0]),production?get('/',bots[0],'https://machinist-5m3.pages.dev'):Promise.resolve(null)]);
@@ -26,7 +26,7 @@ for(let i=0;i<candidatePaths.length;i+=8){
   const tag=html.match(/<meta name="robots" content="([^"]*)"/)?.[1]||null,canonical=html.match(/<link rel="canonical" href="([^"]*)"/)?.[1]||null;
   const noindexHeader=/\bnoindex\b/i.test(r.header||'');
   const ok=r.status===200&&r.url===origin+p&&!!meta.h1&&!!meta.description&&(index?tag==='index,follow'&&!noindexHeader&&canonical===origin+p:tag?.includes('noindex')===true&&!canonical);
-  return {path:p,status:r.status??null,indexApproved:index,ok,error:r.error??null};
+  return {path:p,status:r.status??null,indexApproved:index,metaRobots:tag,canonical,cache:r.headers??null,ok,error:r.error??null};
  }));
  routeRows.push(...batch);
 }

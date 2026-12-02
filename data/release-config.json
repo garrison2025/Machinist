@@ -21,6 +21,7 @@
     "/threads/6-32-unc/",
     "/threads/8-32-unc/",
     "/threads/acme/",
+    "/threads/bsp/",
     "/threads/buttress/",
     "/threads/metric/",
     "/threads/npt/",
@@ -34,6 +35,7 @@
     "/tools/cutting-speed-calculator/",
     "/tools/drilling-calculator/",
     "/tools/feed-rate-calculator/",
+    "/tools/hardness-conversion-calculator/",
     "/tools/inch-fraction-calculator/",
     "/tools/interference-fit-calculator/",
     "/tools/machining-time-calculator/",
@@ -58,5 +60,5 @@
     "/tools/unf-thread-calculator/"
   ],
   "adsEnabled": false,
-  "reason": "Publish independently verified calculations, reviewed nominal thread dimensions, bounded fit examples and site navigation. Hold unapproved standard lookups and unreviewed reference pages. Approve three independently sourced descriptive references (legacy concentricity, UNEF nominal examples, B1.9 basic buttress profile); no new normative limits. Approve five limited reference pages with isolated corroborated facts and original calculations; no complete standard table or inspection claim."
+  "reason": "Publish independently verified calculations, reviewed nominal thread dimensions, bounded fit examples and site navigation. Hold unapproved standard lookups and unreviewed reference pages. Approve three independently sourced descriptive references (legacy concentricity, UNEF nominal examples, B1.9 basic buttress profile); no new normative limits. Approve five limited reference pages with isolated corroborated facts and original calculations; no complete standard table or inspection claim. Approve bounded BSP nominal reference and HRC definition/research/calibration page. Full normative lookup remains unavailable."
 }

@@ -21,10 +21,19 @@ try {
   assert.ok(!/adsbygoogle|googlesyndication/.test(h),row.path);
   if(h.includes('data-tool='))assert.ok(/id="results" aria-live="polite"><div class="result">/.test(h),row.path+' default result');
  }
+ const home=read('index.html');assert.ok(home.includes('/assets/home.mjs')&&!home.includes('/assets/app.mjs'));
+ assert.ok(!read('assets/home.mjs').includes("engine.mjs"));
  const status=JSON.parse(read('release-status.json'));
  assert.equal(status.tools,32);assert.equal(status.adsEnabled,false);
  for(const k of ['selectedUnifiedLimitSizes','softSteelReferencePoints','hardnessReferencePoints','fitReferenceBands','fitReferenceClasses','metricClassReferenceSizes','nptGageAxialReferenceSizes'])assert.equal(status[k],0,k);
  assert.ok(read('_headers').includes("connect-src 'none'"));
+ assert.ok(read('_headers').includes("Cache-Control: no-cache, must-revalidate"));
+ const hardness=read('tools/hardness-conversion-calculator/index.html');
+ assert.ok(hardness.includes('data-hrc-definition')&&hardness.includes('150 kgf'));
+ assert.ok(hardness.includes('data-engineering-reference="research-vickers"'));
+ assert.ok(!hardness.includes('data-engineering-reference="hardness"'));
+ assert.ok(!hardness.includes('data-engineering-reference="soft-hardness"'));
+ const bsp=read('threads/bsp/index.html');assert.ok(bsp.includes('data-bsp-quarter-review')&&bsp.includes('13.157'));
  assert.ok(read('_headers').includes("script-src 'self'"));
  assert.equal(JSON.parse(read('rights-status.json')).pendingTablesPublished,false);
  const sitemap=read('sitemap.xml');

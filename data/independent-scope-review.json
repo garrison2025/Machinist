@@ -115,13 +115,15 @@
   },
   {
     "path": "/threads/bsp/",
-    "scope": "Basic nominal BSP identity and calculated 55-degree geometry; G/R 1/4 example, no sealing or acceptance",
+    "scope": "Basic nominal BSP identity and calculated 55-degree geometry; G/R 1/4 example, no sealing or acceptance; G/R 1/4 independently cross-checked basic dimensions and distinction from NPT",
     "marker": "data-bsp-quarter-review",
     "sources": [
       "https://www.svnanometrology.com/thread-gauges/bsp/",
-      "https://www.britishmetrics.com/images/pdf/technical/bspp_bspt_4.htm"
+      "https://www.britishmetrics.com/images/pdf/technical/bspp_bspt_4.htm",
+      "https://www.pts-group.de/en/wissen/hydraulik-gewindearten",
+      "https://www.raipurhydraulics.com/resources/bsp-thread-chart"
     ],
-    "reviewDate": "2026-12-01",
+    "reviewDate": "2026-12-02",
     "indexApproved": false,
     "standardTableApproved": false,
     "scopeStatus": "limited-candidate; explicit final index approval required"
@@ -168,14 +170,16 @@
   },
   {
     "path": "/tools/hardness-conversion-calculator/",
-    "scope": "HRC meaning, explicitly restricted research correlations and supplied calibration interpolation; no modern standard conversion table",
+    "scope": "HRC meaning, explicitly restricted research correlations and supplied calibration interpolation; no modern standard conversion table; HRC test scale meaning, indenter and total force, no universal scale equivalence",
     "marker": "data-engineering-reference=\"research-vickers\"",
     "sources": [
       "https://www.mdpi.com/1996-1944/11/11/2070",
       "https://link.springer.com/article/10.1007/s40192-018-0107-x",
-      "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication960-5.pdf"
+      "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication960-5.pdf",
+      "https://www.emcotest.com/en/hardness-knowledge/overview-of-hardness-testing-methods/rockwell-hardness-test",
+      "https://store.astm.org/standards/e140"
     ],
-    "reviewDate": "2026-12-01",
+    "reviewDate": "2026-12-02",
     "indexApproved": false,
     "standardTableApproved": false,
     "scopeStatus": "limited-candidate; explicit final index approval required"
