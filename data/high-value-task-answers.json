@@ -102,7 +102,7 @@
   {
     "path": "/threads/bsp/",
     "scope": "basic-geometry",
-    "answer": "G 1/4 and R 1/4 BSP use 19 TPI, with basic major diameter 13.157 mm at the relevant plane. G is parallel and R is tapered; 1/4 is a nominal pipe designation, not the measured diameter.",
+    "answer": "G 1/4 and R 1/4 BSP use 19 TPI (1.336842 mm pitch), with a basic major diameter of 13.157 mm at the relevant plane. G is parallel; R is external tapered. Nominal 1/4 is not the measured diameter. 1/4-18 NPT has a different pitch and profile.",
     "aliases": [
       "bsp 1/4 dimensions"
     ]
@@ -144,7 +144,7 @@
   {
     "path": "/tools/hardness-conversion-calculator/",
     "scope": "standard-limited",
-    "answer": "HRC is the Rockwell C hardness scale. A bounded HV/HRC research estimate and historical Brinell relationship are available, together with user-supplied calibration. No universal or ASTM E140 conversion table is supplied.",
+    "answer": "HRC means Rockwell hardness on scale C, measured with a diamond indenter and total test force 150 kgf. For example, 60 HRC is a reading on that scale, not 60 percent. Conversion to HV or HB depends on material and test method; use the bounded research estimates or your own calibration, not a universal conversion table.",
     "aliases": [
       "hrc hardness"
     ]

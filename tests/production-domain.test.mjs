@@ -16,7 +16,10 @@ test('Only an approved main Cloudflare Pages build selects production',()=>{
  assert.equal(release.origin,'https://machiningdesk.com');
  assert.ok(release.approved.has('/'));
  assert.doesNotThrow(()=>assertRouteGates(release,routes,specs));
- for(const tool of specs.filter(x=>x.mode==='blocked')){
+ // The HRC definition/research page is indexed within its bounded scope only;
+ // the normative calculator remains blocked in engine and public table checks.
+ assert.ok(release.approved.has('/tools/hardness-conversion-calculator/'));
+ for(const tool of specs.filter(x=>x.mode==='blocked'&&x.slug!=='hardness-conversion-calculator')){
   assert.ok(!release.approved.has('/tools/'+tool.slug+'/'));
  }
 });

@@ -1,0 +1,11 @@
+{
+  "name": "machinist-tools",
+  "version": "0.1.0",
+  "private": true,
+  "devDependencies": {
+    "playwright": "1.65.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
