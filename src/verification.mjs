@@ -12,3 +12,10 @@ export function verificationMeta(profile,env={}){
   return '<meta name="'+name+'" content="'+raw+'">';
  }).join('');
 }
+
+// Authorize only the same explicit account used for site ownership; this does not enable ad serving.
+export function adsAuthorization(profile,env={}){
+ if(profile!=='production'||!env.ADSENSE_VERIFICATION_ACCOUNT)return '';
+ verificationMeta(profile,env);
+ return 'google.com, '+env.ADSENSE_VERIFICATION_ACCOUNT.slice(3)+', DIRECT, f08c47fec0942fa0\n';
+}
