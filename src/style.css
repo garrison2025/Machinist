@@ -44,3 +44,5 @@ table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;text
 
 /* Touch targets retain the compact visual icon while providing a 44px control area. */
 @media(max-width:800px){.site-header .global-search,.site-header .nav-toggle,.site-header .theme-toggle{min-width:44px;min-height:44px;justify-content:center}.segmented button,.favorite-button,.shelf-row button,.mode-shortcuts button{min-height:44px;min-width:44px}.shelf-row a{display:flex;align-items:center;min-height:44px}.nav-links a{min-height:44px;display:flex;align-items:center}}
+
+.calibration-pairs{grid-column:1/-1}.calibration-pairs textarea{display:block;width:100%;min-height:100px;resize:vertical;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:10px;margin-top:5px}@media(max-width:800px){.calibration-pairs textarea{font-size:16px}}
