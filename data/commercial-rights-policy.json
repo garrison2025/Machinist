@@ -105,6 +105,12 @@
       "status": "publish",
       "publicScope": "One nominal size per grade; original arithmetic for H and h positions, not a full or reconstructed table.",
       "basis": "Individually corroborated grade widths at 25 mm from public manufacturing references; original presentation. No general standards-table reuse approval."
+    },
+    {
+      "category": "Isolated 1/2-10 ACME 2G manufacturer comparison and three additional BSP nominal facts",
+      "status": "publish",
+      "publicScope": "Four independently corroborated pitch diameter endpoints for one example; three selected BSP diameter/TPI facts; original geometry and clearance arithmetic. No full class table or lookup.",
+      "basis": "Individual factual dimensions cross-checked against separate public manufacturer references. No copied presentation, no general republication license or current standard equivalence claimed."
     }
   ],
   "excludedMarkers": [

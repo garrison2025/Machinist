@@ -135,8 +135,18 @@
   {
     "path": "/threads/1-2-10-acme-2g/",
     "keyword": "1/2-10 2g acme thread specs",
-    "decision": "retain-noindex",
-    "reason": "Class 2G limits not independently verified or cleared."
+    "decision": "approve-bounded",
+    "scope": "Single 1/2-10 2G manufacturer pitch-diameter comparison, not a controlled standard table or inspection acceptance.",
+    "sources": [
+      "https://www.dependableacme.com/internal-and-external-thread-dimensions/",
+      "https://westportcorp.com/blogs/thread-plug-gages/external-acme-thread-general-purpose-size-chart",
+      "https://westportcorp.com/blogs/thread-plug-gages/internal-acme-thread-general-purpose-size-chart"
+    ],
+    "markers": [
+      "data-closeout-guide",
+      "data-isolated-acme-example"
+    ],
+    "standardTableApproved": false
   },
   {
     "path": "/threads/1-2-13-unc/",
@@ -663,8 +673,17 @@
   {
     "path": "/threads/bspp/",
     "keyword": "bspp thread chart",
-    "decision": "retain-noindex",
-    "reason": "Broad chart intent not fully covered by the seven selected sizes."
+    "decision": "approve-bounded",
+    "scope": "Ten selected G nominal sizes through G2; basic profile arithmetic only, not full ISO 228-1 size or class tables.",
+    "sources": [
+      "https://amesweb.info/Screws/bspp-thread-chart-calculator.aspx",
+      "https://tameson.com/pages/bsp-thread"
+    ],
+    "markers": [
+      "data-closeout-guide",
+      "data-bounded-bspp-reference"
+    ],
+    "standardTableApproved": false
   },
   {
     "path": "/threads/m10/",
@@ -907,7 +926,7 @@
     "scope": "55-degree profile and BSW/BSF/BSP identification, pitch conversion example; no class limits or full size table.",
     "sources": [
       "https://www.jrcengineering.com/articles/whitworth-and-other-british-threads/",
-      "https://www.britishmetrix.com/images/pdf/technical/bswstd_1.htm"
+      "https://www.boltscience.com/pages/screw4.htm"
     ],
     "markers": [
       "data-closeout-guide"
