@@ -310,6 +310,9 @@ for(const r of remainingReview){
  if(!r.markers.every(marker=>h.includes(marker)))throw Error('Missing bounded content '+r.path);
  fs.writeFileSync(file,h.replace('</main>','<section class="panel" data-remaining-scope><h2>Reference scope and sources</h2><p>'+esc(r.scope)+'</p><p>'+r.sources.map((url,i)=>link(url,'Reference '+(i+1))).join(' · ')+'</p></section></main>'));
 }
+// Original bounded guidance; no normative limits or new routes.
+const closeoutGuides=JSON.parse(fs.readFileSync('data/closeout-guides.json','utf8'));
+for(const g of closeoutGuides){if(!routes.some(r=>r.path===g.path))throw Error('Unknown guide route '+g.path);appendPanel(g.path,'<section class="panel" data-closeout-guide><h2>'+esc(g.title)+'</h2>'+g.sections.map(([h,b])=>'<h3>'+esc(h)+'</h3><p>'+esc(b)+'</p>').join('')+'<h3>Related tools and sources</h3><ul>'+g.links.map(([u,l])=>'<li>'+link(u,l)+'</li>').join('')+'</ul></section>');}
 // Every deployable profile is checked against the same rights policy before publishing.
 for(const r of routes){
  const h=fs.readFileSync(path.join(output,r.path,'index.html'),'utf8');

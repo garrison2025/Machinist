@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import {setTimeout as pause} from 'node:timers/promises';
-import {sitemapMatches} from './live-release-checks.mjs';
+import {deploymentSampleMatches} from './live-release-checks.mjs';
 const config=JSON.parse(fs.readFileSync('data/release-config.json','utf8'));
 const production=config.approved&&config.origin;
 const origin=production?config.origin:'https://machinist-5m3.pages.dev';
@@ -18,12 +18,15 @@ while(Date.now()<deadline){
    if(commit===expected&&profile===(production?'production':'preview')){
     let ready=true;
     if(production){
-     const sitemap=await fetch(origin+'/sitemap.xml',opt);
+     const paths=['/','/tools/speeds-and-feeds-calculator/','/threads/6-32-unc/'];
+     const [sitemap,manifestResponse,...pages]=await Promise.all(['/sitemap.xml','/asset-manifest.json',...paths].map(p=>fetch(origin+p,opt)));
      const data={status:sitemap.status,finalUrl:sitemap.url,headers:Object.fromEntries(sitemap.headers),body:await sitemap.text()};
-     ready=sitemapMatches(data,origin,config.approvedRoutes)&&data.body.includes('<!-- machining-build: '+expected+' -->');
+     const manifest=manifestResponse.ok?await manifestResponse.json():null;
+     const samples=await Promise.all(pages.map(async (p,i)=>({path:paths[i],status:p.status,finalUrl:p.url,body:await p.text()})));
+     ready=deploymentSampleMatches({id:{commit,profile},sitemap:data,pages:samples,manifest},origin,config.approvedRoutes,expected);
      if(!ready)latest=commit+' (sitemap not synchronized)';
     }
-    if(ready){consecutive++;if(consecutive>=2){console.log('Live deployment and sitemap verified twice: '+expected);process.exit(0);}latest=commit+' (first consistent sample)';}else consecutive=0;
+    if(ready){consecutive++;if(consecutive>=2){console.log('Live deployment, sitemap, asset manifest and representative HTML verified twice: '+expected);process.exit(0);}latest=commit+' (first consistent sample)';}else consecutive=0;
    }else consecutive=0;
   }else consecutive=0;
  }catch(error){consecutive=0;latest=error.cause?.code||error.message;}
