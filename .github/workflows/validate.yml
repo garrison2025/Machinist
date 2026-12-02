@@ -78,14 +78,14 @@ jobs:
       - name: Install exact test-only Lighthouse and audit
         run: |
           mkdir -p artifacts/lighthouse
-          npm install --save-dev --save-exact --ignore-scripts --package-lock=true lighthouse@13.6.0
-          cp package-lock.json artifacts/lighthouse/test-package-lock.json
-          npm audit --audit-level=high
+          npm ci --prefix ci/lighthouse --ignore-scripts
+          cp ci/lighthouse/package-lock.json artifacts/lighthouse/test-package-lock.json
+          npm audit --prefix ci/lighthouse --audit-level=high
       - name: Lighthouse on production build (mobile and desktop)
         run: |
           export CHROME_PATH="$(command -v google-chrome || command -v chromium)"
           test -n "$CHROME_PATH"
-          node scripts/lighthouse-audit.mjs
+          LIGHTHOUSE_BIN=./ci/lighthouse/node_modules/.bin/lighthouse node scripts/lighthouse-audit.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:

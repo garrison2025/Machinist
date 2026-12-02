@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import http from 'node:http';
 import {spawn} from 'node:child_process';
+import {setTimeout as pause} from 'node:timers/promises';
 import assert from 'node:assert/strict';
 const root=path.resolve('dist'),mime={'.html':'text/html; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json','.txt':'text/plain','.png':'image/png','.svg':'image/svg+xml'};
 const server=http.createServer((req,res)=>{
@@ -17,8 +18,21 @@ try {
  for(const p of ['/','/tools/speeds-and-feeds-calculator/','/threads/6-32-unc/']){
   for(const formFactor of ['mobile','desktop']){
    const file='artifacts/lighthouse/'+(p==='/'?'home':p.split('/').filter(Boolean).at(-1))+'-'+formFactor+'.json';
-   const args=['--no-install','lighthouse',origin+p,'--quiet','--output=json','--output-path='+file,'--chrome-flags=--headless --no-sandbox --disable-dev-shm-usage','--only-categories=performance,accessibility,best-practices',...(formFactor==='desktop'?['--preset=desktop']:[])];
-   const code=await new Promise((resolve,reject)=>{const child=spawn('npx',args,{stdio:'inherit',env:process.env});child.once('error',reject);child.once('exit',resolve);});
+   const args=[origin+p,'--quiet','--output=json','--output-path='+file,'--chrome-flags=--headless --no-sandbox --disable-dev-shm-usage','--only-categories=performance,accessibility,best-practices',...(formFactor==='desktop'?['--preset=desktop']:[])];
+   let code=null;
+   for(let attempt=1;attempt<=2;attempt++){
+    fs.rmSync(file,{force:true});
+    let output='';
+    code=await new Promise((resolve,reject)=>{
+     const child=spawn(process.env.LIGHTHOUSE_BIN||'./ci/lighthouse/node_modules/.bin/lighthouse',args,{stdio:['ignore','pipe','pipe'],env:process.env});
+     child.stdout.on('data',c=>{process.stdout.write(c);output=(output+c).slice(-12000);});
+     child.stderr.on('data',c=>{process.stderr.write(c);output=(output+c).slice(-12000);});
+     child.once('error',reject);child.once('close',resolve);
+    });
+    if(code===0||!output.includes('waiting for dynamic debugging port')||attempt===2)break;
+    console.warn('Chrome startup failure: retry once with the same Lighthouse configuration.');
+    await pause(5000);
+   }
    assert.equal(code,0,'Lighthouse execution '+p+' '+formFactor);
    const report=JSON.parse(fs.readFileSync(file,'utf8'));
    assert.ok(!report.runtimeError,'Lighthouse runtime error');
