@@ -31,7 +31,11 @@ export function protectedPageHeaders(headers={}){
 
 /** Exact production readiness: a current ID alone is not proof of a coherent deployment. */
 export function deploymentSampleMatches({id,sitemap,pages,manifest},origin,approved,expected){
- if(id?.commit!==expected||id?.profile!=='production'||manifest?.commit!==expected||manifest?.profile!=='production'||!/^\\/assets\\/[a-f0-9]{24}\\/$/.test(manifest.prefix||''))return false;
+ if(id?.commit!==expected||id?.profile!=='production'||manifest?.commit!==expected||manifest?.profile!=='production'||!new RegExp('^/assets/[a-f0-9]{24}/
+ if(!sitemapMatches(sitemap,origin,approved)||!sitemap.body.includes('<!-- machining-build: '+expected+' -->'))return false;
+ return Array.isArray(pages)&&pages.length>=3&&pages.every(p=>p.status===200&&p.finalUrl===origin+p.path&&p.body.includes('name="machining-build" content="'+expected+'"')&&p.body.includes(manifest.prefix));
+}
+).test(manifest.prefix||''))return false;
  if(!sitemapMatches(sitemap,origin,approved)||!sitemap.body.includes('<!-- machining-build: '+expected+' -->'))return false;
  return Array.isArray(pages)&&pages.length>=3&&pages.every(p=>p.status===200&&p.finalUrl===origin+p.path&&p.body.includes('name="machining-build" content="'+expected+'"')&&p.body.includes(manifest.prefix));
 }
