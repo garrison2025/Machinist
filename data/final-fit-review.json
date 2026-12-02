@@ -1,0 +1,40 @@
+{
+  "reviewDate": "2026-12-02",
+  "scope": "Two isolated H7/g6 examples, original dimensional calculations only; not a table lookup or normative certificate.",
+  "sources": [
+    "https://cw-mfg.com/resources/fits-and-tolerances-calculator",
+    "https://www.arptech.com.au/engineering-toolbox.htm"
+  ],
+  "examples": [
+    {
+      "nominal": 50,
+      "hole": [
+        0,
+        25
+      ],
+      "shaft": [
+        -25,
+        -9
+      ],
+      "clearance": [
+        9,
+        50
+      ]
+    },
+    {
+      "nominal": 100,
+      "hole": [
+        0,
+        35
+      ],
+      "shaft": [
+        -34,
+        -12
+      ],
+      "clearance": [
+        12,
+        69
+      ]
+    }
+  ]
+}

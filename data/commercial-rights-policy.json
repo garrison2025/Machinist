@@ -117,6 +117,12 @@
       "status": "publish",
       "publicScope": "2, 3 and 4 NPT nominal OD, TPI, L1; original basic-plane geometry arithmetic; no gage-manufacturing, assembly, sealing, or tolerance tables.",
       "basis": "Cross-check isolated nominal facts with NORAMARK and VWR engineering references; derived dimensions checked against public engineering reference. No proprietary chart presentation reproduced; no current controlled standard certification."
+    },
+    {
+      "category": "Two isolated 50 and 100 mm H7/g6 examples",
+      "status": "publish",
+      "publicScope": "Two discrete fit examples with independently computed limit dimensions and clearance, no automatic class lookup.",
+      "basis": "Cross-checked C&W Manufacturing and ArpTech factual values; original arithmetic and presentation."
     }
   ],
   "excludedMarkers": [
