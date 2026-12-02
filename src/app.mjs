@@ -1,11 +1,14 @@
 import {specs,run} from './engine.mjs';
 import './shell.mjs';
 import {prepareControls,nativeInputs,displayInputs,shownResults,saveCsv} from './controls.mjs';
-const form=document.querySelector('[data-tool]'), fmt=x=>typeof x==='number'?new Intl.NumberFormat('en-US',{maximumSignificantDigits:9}).format(x):x;
-if(form){const s=specs.find(x=>x.id===Number(form.dataset.tool));const result=document.querySelector('#results'),status=document.querySelector('#status');let last=[],initialRender=true;prepareControls(form,s);
-function render(){try{last=run(s,nativeInputs(form));result.replaceChildren();for(const r of shownResults(form,last)){const div=document.createElement('div');div.className='result';const a=document.createElement('span'),b=document.createElement('strong');a.textContent=r.label;b.textContent=fmt(r.value);if(r.unit){const u=document.createElement('small');u.className='result-unit';u.textContent=r.unit;b.append(u)}div.append(a,b);result.append(div)}status.textContent='Calculated from your inputs. Verify before use.';status.dataset.error='false';if(!initialRender){result.classList.remove('result-flash');requestAnimationFrame(()=>result.classList.add('result-flash'));}initialRender=false;document.querySelector('#copy').disabled=false;document.querySelector('#export').disabled=false;document.querySelector('#csv').disabled=false}catch(e){last=[];result.replaceChildren();status.textContent=e.message;status.dataset.error='true';document.querySelector('#copy').disabled=true;document.querySelector('#export').disabled=true;document.querySelector('#csv').disabled=true}}
+import {formatPrecision} from './units.mjs';
+const form=document.querySelector('[data-tool]'), fmt=x=>typeof x==='number'?formatPrecision(x,9):x;
+if(form){const s=specs.find(x=>x.id===Number(form.dataset.tool));const result=document.querySelector('#results'),status=document.querySelector('#status');let last=[],initialRender=true,precision=9;prepareControls(form,s);
+const precisionLabel=document.createElement('label'),precisionSelect=document.createElement('select');precisionLabel.className='precision-control';precisionLabel.textContent='Display precision ';precisionSelect.setAttribute('aria-label','Display precision');for(const n of [6,9,12]){const o=document.createElement('option');o.value=n;o.textContent=n+' significant digits';o.selected=n===9;precisionSelect.append(o)}precisionLabel.append(precisionSelect);result.before(precisionLabel);precisionSelect.addEventListener('change',()=>{precision=Number(precisionSelect.value);render()});
+function render(){try{last=run(s,nativeInputs(form));result.replaceChildren();for(const r of shownResults(form,last)){const div=document.createElement('div');div.className='result';const a=document.createElement('span'),b=document.createElement('strong');a.textContent=r.label;b.textContent=typeof r.value==='number'?formatPrecision(r.value,precision):r.value;if(r.unit){const u=document.createElement('small');u.className='result-unit';u.textContent=r.unit;b.append(u)}div.append(a,b);result.append(div)}status.textContent='Calculated from your inputs. Verify before use.';status.dataset.error='false';if(!initialRender){result.classList.remove('result-flash');requestAnimationFrame(()=>result.classList.add('result-flash'));}initialRender=false;document.querySelector('#copy').disabled=false;document.querySelector('#export').disabled=false;document.querySelector('#csv').disabled=false}catch(e){last=[];result.replaceChildren();status.textContent=e.message;status.dataset.error='true';document.querySelector('#copy').disabled=true;document.querySelector('#export').disabled=true;document.querySelector('#csv').disabled=true}}
 form.addEventListener('submit',e=>{e.preventDefault();render()});form.addEventListener('input',render);form.addEventListener('reset',()=>queueMicrotask(render));render();
-const report=()=>[s.name,...displayInputs(form,s).map(([k,v])=>k+': '+v),...shownResults(form,last).map(r=>r.label+': '+fmt(r.value)+' '+r.unit),'Preview; not a certified engineering result.'].join('\n');
+const report=()=>[s.name,...displayInputs(form,s).map(([k,v])=>k+': '+v),...shownResults(form,last).map(r=>r.label+': '+(typeof r.value==='number'?formatPrecision(r.value,precision):r.value)+' '+r.unit),'Displayed precision: '+precision+' significant digits; CSV retains native numeric result precision.','Not a certified engineering result.'].join('\n');
+document.querySelector('#print').addEventListener('click',()=>window.print());
 document.querySelector('#csv').addEventListener('click',()=>saveCsv(s.name,displayInputs(form,s),shownResults(form,last),s.slug));
 document.querySelector('#copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(report());status.textContent='Copied.'}catch{status.textContent='Clipboard unavailable; use Download.'}});
 document.querySelector('#export').addEventListener('click',()=>{const u=URL.createObjectURL(new Blob([report()],{type:'text/plain'}));const a=document.createElement('a');a.href=u;a.download=s.slug+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)});
@@ -52,7 +55,7 @@ if(form){let current=[],saved=null;
  clear.addEventListener('click',()=>{saved=null;clear.hidden=true;refresh()});form.addEventListener('input',refresh);form.addEventListener('submit',refresh);form.addEventListener('reset',()=>queueMicrotask(refresh));refresh();
 }
 
-import {initWorkspace} from './workspace.mjs';
+import {initWorkspace,initLinkedWorkbenches} from './workspace.mjs';
 initWorkspace();
 
 import {initLibrary} from './library-ui.mjs';
@@ -65,5 +68,6 @@ initFitReference();
 
 import {initEngineeringReference} from './engineering-reference-ui.mjs';
 initEngineeringReference();
+initLinkedWorkbenches();
 
 document.documentElement.dataset.appReady='true';
