@@ -111,6 +111,12 @@
       "status": "publish",
       "publicScope": "Four independently corroborated pitch diameter endpoints for one example; three selected BSP diameter/TPI facts; original geometry and clearance arithmetic. No full class table or lookup.",
       "basis": "Individual factual dimensions cross-checked against separate public manufacturer references. No copied presentation, no general republication license or current standard equivalence claimed."
+    },
+    {
+      "category": "Three additional selected NPT nominal-size and L1 reference facts",
+      "status": "publish",
+      "publicScope": "2, 3 and 4 NPT nominal OD, TPI, L1; original basic-plane geometry arithmetic; no gage-manufacturing, assembly, sealing, or tolerance tables.",
+      "basis": "Cross-check isolated nominal facts with NORAMARK and VWR engineering references; derived dimensions checked against public engineering reference. No proprietary chart presentation reproduced; no current controlled standard certification."
     }
   ],
   "excludedMarkers": [
