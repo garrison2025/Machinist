@@ -7,7 +7,7 @@ Date: 2026-12-01
 - A verified numerical reference or regulatory archive does not establish blanket commercial reuse permission.
 
 ## Release
-- Confirm purchased custom HTTPS domain and actual contact address; do not invent either.
+- Confirmed custom origin https://machiningdesk.com and declared contact contact@machiningdesk.com; delivery verification remains separate.
 - Review page-level content/rights/intent/competitor evidence; explicitly approve eligible routes in data/release-config.json. Do not approve every candidate automatically.
 - Use RELEASE_PROFILE=production only after repository approval. Check canonical, sitemap, robots, structured data, llms.txt, build-id.json, deployed SHA, redirects and error responses on the actual domain.
 - Preview remains noindex. Public SERP sample is not a controlled US top-10 ranking report.
@@ -20,4 +20,4 @@ Date: 2026-12-01
 - Verify actual consent accept/refuse/revoke, region targeting, no data leakage and layout stability. Ad approval, live CMP, production deployment and actual indexing are separate acceptance items.
 
 ## Current blockers
-- Actual domain, mailbox, AdSense publisher/site approval, current comprehensive standard data rights, and controlled US SERP/interactive competitor acceptance are not verified. No assertion of formal launch or all-data approval.
+- Production baseline 78a3b64 verified via live job 143102319616. Mailbox delivery, AdSense/CMP, current comprehensive standard rights, controlled US SERPs, actual competitor and physical device acceptance and rollback remain open. No all-data approval. See december-release-review.md.

@@ -27,7 +27,7 @@ jobs:
           npm ls --all --json > artifacts/test-dependencies.json
           npm audit --audit-level=high
       - run: npx playwright install --with-deps chromium firefox webkit
-        timeout-minutes: 6
+        timeout-minutes: 20
       - run: node scripts/browser-smoke.mjs
       - run: node scripts/browser-compat.mjs
       - uses: actions/upload-artifact@v4
