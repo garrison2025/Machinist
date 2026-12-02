@@ -1,0 +1,24 @@
+name: One-off installed Chrome comparator
+on:
+  push:
+    branches: [audit/one-off-chrome-comparators-dec02]
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '22'
+      - name: Use preinstalled Chrome, no browser download
+        run: |
+          npm ci --prefix ci/browser --ignore-scripts
+          ln -s ci/browser/node_modules node_modules
+          export CHROME_PATH="$(command -v google-chrome || command -v chromium)"
+          test -n "$CHROME_PATH"
+          node scripts/one-off-comparators.mjs
