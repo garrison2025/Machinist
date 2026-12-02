@@ -24,9 +24,9 @@ export async function checkSource(url,request){
 
 /** Strict no-ad production boundary: do not accept a missing or weakened CSP. */
 export function protectedPageHeaders(headers={}){
- const required={"default-src":["'self'"],"script-src":["'self'"],"connect-src":["'none'"],"object-src":["'none'"],"frame-ancestors":["'none'"],"base-uri":["'none'"],"form-action":["'none'"]};
+ const required={"default-src":["'self'"],"script-src":["'self'"],"connect-src":["'none'"],"object-src":["'none'"],"worker-src":["'none'"],"frame-src":["'none'"],"frame-ancestors":["'none'"],"base-uri":["'none'"],"form-action":["'none'"]};
  const directives=new Map((headers['content-security-policy']||'').split(';').map(x=>x.trim().split(/\s+/)).filter(x=>x[0]).map(([k,...v])=>[k,v]));
- return Object.entries(required).every(([key,values])=>JSON.stringify(directives.get(key))===JSON.stringify(values))&&headers['referrer-policy']==='no-referrer'&&headers['x-content-type-options']==='nosniff'&&!directives.has('script-src-elem')&&!directives.has('script-src-attr');
+ return Object.entries(required).every(([key,values])=>JSON.stringify(directives.get(key))===JSON.stringify(values))&&headers['referrer-policy']==='no-referrer'&&headers['x-content-type-options']==='nosniff'&&headers['cross-origin-opener-policy']==='same-origin'&&headers['x-frame-options']==='DENY'&&!directives.has('script-src-elem')&&!directives.has('script-src-attr');
 }
 
 /** Exact production readiness requires coherent ID, sitemap, manifest and sampled HTML. */

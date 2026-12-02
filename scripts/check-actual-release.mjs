@@ -13,6 +13,8 @@ try {
  assert.equal(result.status,0,result.stderr);
  const dist=path.join(root,'dist'),read=p=>fs.readFileSync(path.join(dist,p),'utf8');
  const coverage=JSON.parse(read('route-coverage.json')),approved=new Set(cfg.approvedRoutes);
+ assert.ok(read('_headers').includes('Cross-Origin-Opener-Policy: same-origin'));assert.ok(read('_headers').includes('X-Frame-Options: DENY'));assert.ok(read('_headers').includes("worker-src 'none'; frame-src 'none'"));
+ const account=process.env.ADSENSE_VERIFICATION_ACCOUNT;if(account){assert.equal(read('ads.txt'),'google.com, '+account.slice(3)+', DIRECT, f08c47fec0942fa0\n');assert.ok(read('index.html').includes('name="google-adsense-account" content="'+account+'"'));}else assert.ok(!fs.existsSync(path.join(dist,'ads.txt')));
  const assets=JSON.parse(read('asset-manifest.json'));assert.match(assets.prefix,/^\/assets\/[0-9a-f]{24}\/$/);assert.equal(assets.files.length,23);
  assert.equal(assets.prefix,'/assets/'+createHash('sha256').update(JSON.stringify(assets.files)).digest('hex').slice(0,24)+'/');
  for(const a of assets.files){assert.equal(createHash('sha256').update(fs.readFileSync(path.join(dist,assets.prefix,a.name))).digest('hex'),a.sha256,a.name);assert.ok(!fs.existsSync(path.join(dist,'assets',a.name)),a.name+' unversioned duplicate');}

@@ -9,11 +9,12 @@ import {bands as fitBands,holeClasses,shaftClasses,references as fitSources} fro
 import {deploymentProfile,releaseConfig,robotsFor,sitemapFor,assertRouteGates} from './src/release.mjs';
 const releaseSettings=JSON.parse(fs.readFileSync('data/release-config.json','utf8'));
 const release=releaseConfig(releaseSettings,deploymentProfile(releaseSettings,process.env),routes.map(x=>x.path));assertRouteGates(release,routes,specs);
-import {verificationMeta} from './src/verification.mjs';
+import {verificationMeta,adsAuthorization} from './src/verification.mjs';
 const siteVerification=verificationMeta(release.profile,process.env);
+const authorizedAdsText=adsAuthorization(release.profile,process.env);
 const contactEmail='contact@machiningdesk.com';
 import {unified as selectedUnified,npt as legacyNpt,nptBasicSizes as selectedNpt,nptGeometry,unifiedLimits,hardnessAnchors,softSteelAnchors,bspSizes,bspGeometry,fitWidthEstimate,fitFromDeviations,sources as engSources,metricCheckpoints,nptGageAxialCheckpoint} from './src/engineering-reference.mjs';
-const output='dist';fs.rmSync(output,{recursive:true,force:true});fs.mkdirSync(output+'/assets',{recursive:true});for(const f of ['engine.mjs','advanced.mjs','units.mjs','controls.mjs','thread-presets.mjs','workflow.mjs','workspace.mjs','library.mjs','library-ui.mjs','reference-data.mjs','fit-reference.mjs','fit-ui.mjs','engineering-reference.mjs','engineering-reference-ui.mjs','result-actions.mjs','app.mjs','home.mjs','shell.mjs','preferences.mjs','search.mjs','style.css','favicon.png'])fs.copyFileSync('src/'+f,output+'/assets/'+f);
+const output='dist';fs.rmSync(output,{recursive:true,force:true});fs.mkdirSync(output+'/assets',{recursive:true});if(authorizedAdsText)fs.writeFileSync(output+'/ads.txt',authorizedAdsText);for(const f of ['engine.mjs','advanced.mjs','units.mjs','controls.mjs','thread-presets.mjs','workflow.mjs','workspace.mjs','library.mjs','library-ui.mjs','reference-data.mjs','fit-reference.mjs','fit-ui.mjs','engineering-reference.mjs','engineering-reference-ui.mjs','result-actions.mjs','app.mjs','home.mjs','shell.mjs','preferences.mjs','search.mjs','style.css','favicon.png'])fs.copyFileSync('src/'+f,output+'/assets/'+f);
 fs.writeFileSync(output+'/assets/tool-catalog.mjs','export const toolCatalog='+JSON.stringify(specs.map(({slug,name})=>({slug,name})))+';\n');
 // Both public preview and production must exclude pending reference compilations. noindex is not access control.
 const publishPendingTables=false;
@@ -363,7 +364,7 @@ if(audit.some(x=>!x.title||!x.description||x.h1Count!==1||x.brokenLinks.length))
 if(new Set(audit.map(x=>x.title)).size!==audit.length)throw Error('Duplicate page title');
 
 const sitemap=sitemapFor(release);if(sitemap)fs.writeFileSync(output+'/sitemap.xml',sitemap.replace('?>','?>\n<!-- machining-build: '+(commit||'local')+' -->'));fs.writeFileSync(output+'/robots.txt',robotsText(sitemap?release.origin+'/sitemap.xml':null));
-fs.writeFileSync(output+'/_headers','/*\n'+(release.profile==='preview'?'  X-Robots-Tag: noindex, nofollow\n':'')+'  Cache-Control: no-cache, must-revalidate\n  Referrer-Policy: no-referrer\n  X-Content-Type-Options: nosniff\n  Content-Security-Policy: default-src \'self\'; script-src \'self\'; style-src \'self\'; img-src \'self\' data:; connect-src \'none\'; object-src \'none\'; frame-ancestors \'none\'; base-uri \'none\'; form-action \'none\'\n');
+fs.writeFileSync(output+'/_headers','/*\n'+(release.profile==='preview'?'  X-Robots-Tag: noindex, nofollow\n':'')+'  Cache-Control: no-cache, must-revalidate\n  Referrer-Policy: no-referrer\n  X-Content-Type-Options: nosniff\n  Cross-Origin-Opener-Policy: same-origin\n  X-Frame-Options: DENY\n  Content-Security-Policy: default-src \'self\'; script-src \'self\'; style-src \'self\'; img-src \'self\' data:; connect-src \'none\'; object-src \'none\'; worker-src \'none\'; frame-src \'none\'; frame-ancestors \'none\'; base-uri \'none\'; form-action \'none\'\n');
 
 if(release.profile==='production')fs.appendFileSync(output+'/_headers','https://machinist-5m3.pages.dev/*\n  X-Robots-Tag: noindex, nofollow\n');
 fs.writeFileSync(output+'/404.html','<!doctype html><html lang="en-US"><meta name="robots" content="noindex"><title>Not found</title><h1>Page not available</h1><p><a href="/">Return to workbench</a></p></html>');
