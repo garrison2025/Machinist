@@ -1,0 +1,929 @@
+[
+  {
+    "path": "/accessibility/",
+    "keyword": "—",
+    "decision": "retain-noindex",
+    "reason": "Operational or policy page, linked for users but not a target search landing page."
+  },
+  {
+    "path": "/changelog/",
+    "keyword": "—",
+    "decision": "retain-noindex",
+    "reason": "Operational or policy page, linked for users but not a target search landing page."
+  },
+  {
+    "path": "/disclaimer/",
+    "keyword": "—",
+    "decision": "retain-noindex",
+    "reason": "Operational or policy page, linked for users but not a target search landing page."
+  },
+  {
+    "path": "/fits/h9/",
+    "keyword": "h9 tolerance",
+    "decision": "approve-bounded",
+    "family": "independent",
+    "scope": "H9/h9 grade-width estimate and supplied limits; not a normative lookup.",
+    "markers": [
+      "data-engineering-reference=\"hh-formula\""
+    ],
+    "sources": [
+      "https://sfp.tw/en/tol/hole/h9.html"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/guides/",
+    "keyword": "—",
+    "decision": "retain-noindex",
+    "reason": "Thin directory placeholder; no distinct reviewed guide content."
+  },
+  {
+    "path": "/privacy/",
+    "keyword": "—",
+    "decision": "retain-noindex",
+    "reason": "Operational or policy page, linked for users but not a target search landing page."
+  },
+  {
+    "path": "/terms/",
+    "keyword": "—",
+    "decision": "retain-noindex",
+    "reason": "Operational or policy page, linked for users but not a target search landing page."
+  },
+  {
+    "path": "/threads/1-1-2-npt/",
+    "keyword": "1 1 2 npt",
+    "decision": "approve-bounded",
+    "family": "npt",
+    "scope": "Nominal size identification, pipe OD, pitch and existing independently calculated basic reference-plane dimensions; no working gauge limits, sealing or acceptance.",
+    "markers": [
+      "Basic dimensions at defined reference planes",
+      "No gage tolerances or pressure rating"
+    ],
+    "sources": [
+      "https://amesweb.info/Screws/NPT-Thread-Chart.aspx",
+      "https://www.noramark.com/resources/charts/npt-pipe-thread-dimensions/",
+      "https://www.gewindebohrer.de/en/service/technische-daten/thread-type-npt"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/1-1-4-bspp/",
+    "keyword": "1 1/4 bspp",
+    "decision": "approve-bounded",
+    "family": "bsp",
+    "scope": "Individual nominal designation and basic 55-degree geometry at the stated plane; no tolerance classes or compatibility claim.",
+    "markers": [
+      "Basic 55° BSP dimensions",
+      "No class tolerance, sealing or compatibility claim"
+    ],
+    "sources": [
+      "https://www.valvesonline.com.au/references/threads/",
+      "https://amesweb.info/Screws/bspp-thread-chart-calculator.aspx",
+      "https://www.jxpc-pneumatic.com/news/info/48.html"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/1-1-4-npt/",
+    "keyword": "1 1 4 npt dimensions",
+    "decision": "approve-bounded",
+    "family": "npt",
+    "scope": "Nominal size identification, pipe OD, pitch and existing independently calculated basic reference-plane dimensions; no working gauge limits, sealing or acceptance.",
+    "markers": [
+      "Basic dimensions at defined reference planes",
+      "No gage tolerances or pressure rating"
+    ],
+    "sources": [
+      "https://amesweb.info/Screws/NPT-Thread-Chart.aspx",
+      "https://www.noramark.com/resources/charts/npt-pipe-thread-dimensions/",
+      "https://www.gewindebohrer.de/en/service/technische-daten/thread-type-npt"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/1-16-npt/",
+    "keyword": "1 16 npt dimensions",
+    "decision": "approve-bounded",
+    "family": "npt",
+    "scope": "Nominal size identification, pipe OD, pitch and existing independently calculated basic reference-plane dimensions; no working gauge limits, sealing or acceptance.",
+    "markers": [
+      "Basic dimensions at defined reference planes",
+      "No gage tolerances or pressure rating"
+    ],
+    "sources": [
+      "https://amesweb.info/Screws/NPT-Thread-Chart.aspx",
+      "https://www.noramark.com/resources/charts/npt-pipe-thread-dimensions/",
+      "https://www.gewindebohrer.de/en/service/technische-daten/thread-type-npt"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/1-2-10-acme-2g/",
+    "keyword": "1/2-10 2g acme thread specs",
+    "decision": "retain-noindex",
+    "reason": "Class 2G limits not independently verified or cleared."
+  },
+  {
+    "path": "/threads/1-2-13-unc/",
+    "keyword": "1 2 13 thread dimensions",
+    "decision": "approve-bounded",
+    "family": "unified",
+    "scope": "Nominal major diameter and TPI, derived 60-degree basic geometry and explicitly non-normative estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Current class-specific limits remain unapproved"
+    ],
+    "sources": [
+      "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm",
+      "https://mlc.org.uk/guides/unc-unf-thread-chart",
+      "https://normtorial.com/unc-unf-thread-chart/"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/1-2-bspp/",
+    "keyword": "g 1/2 thread",
+    "decision": "approve-bounded",
+    "family": "bsp",
+    "scope": "Individual nominal designation and basic 55-degree geometry at the stated plane; no tolerance classes or compatibility claim.",
+    "markers": [
+      "Basic 55° BSP dimensions",
+      "No class tolerance, sealing or compatibility claim"
+    ],
+    "sources": [
+      "https://www.valvesonline.com.au/references/threads/",
+      "https://amesweb.info/Screws/bspp-thread-chart-calculator.aspx",
+      "https://www.jxpc-pneumatic.com/news/info/48.html"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/1-2-bspt/",
+    "keyword": "1 2 bspt thread size",
+    "decision": "approve-bounded",
+    "family": "bsp",
+    "scope": "Individual nominal designation and basic 55-degree geometry at the stated plane; no tolerance classes or compatibility claim.",
+    "markers": [
+      "Basic 55° BSP dimensions",
+      "No class tolerance, sealing or compatibility claim"
+    ],
+    "sources": [
+      "https://www.valvesonline.com.au/references/threads/",
+      "https://amesweb.info/Screws/bspp-thread-chart-calculator.aspx",
+      "https://www.jxpc-pneumatic.com/news/info/48.html"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/1-2-npt/",
+    "keyword": "1 2 npt thread dimensions",
+    "decision": "approve-bounded",
+    "family": "npt",
+    "scope": "Nominal size identification, pipe OD, pitch and existing independently calculated basic reference-plane dimensions; no working gauge limits, sealing or acceptance.",
+    "markers": [
+      "Basic dimensions at defined reference planes",
+      "No gage tolerances or pressure rating"
+    ],
+    "sources": [
+      "https://amesweb.info/Screws/NPT-Thread-Chart.aspx",
+      "https://www.noramark.com/resources/charts/npt-pipe-thread-dimensions/",
+      "https://www.gewindebohrer.de/en/service/technische-daten/thread-type-npt"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/1-4-20-unc/",
+    "keyword": "1 4 20 thread",
+    "decision": "approve-bounded",
+    "family": "unified",
+    "scope": "Nominal major diameter and TPI, derived 60-degree basic geometry and explicitly non-normative estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Current class-specific limits remain unapproved"
+    ],
+    "sources": [
+      "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm",
+      "https://mlc.org.uk/guides/unc-unf-thread-chart",
+      "https://normtorial.com/unc-unf-thread-chart/"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/1-4-28-unf/",
+    "keyword": "1/4-28 thread dimensions",
+    "decision": "approve-bounded",
+    "family": "unified",
+    "scope": "Nominal major diameter and TPI, derived 60-degree basic geometry and explicitly non-normative estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Current class-specific limits remain unapproved"
+    ],
+    "sources": [
+      "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm",
+      "https://mlc.org.uk/guides/unc-unf-thread-chart",
+      "https://normtorial.com/unc-unf-thread-chart/"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/1-4-bspp/",
+    "keyword": "1/4 bspp dimensions",
+    "decision": "approve-bounded",
+    "family": "bsp",
+    "scope": "Individual nominal designation and basic 55-degree geometry at the stated plane; no tolerance classes or compatibility claim.",
+    "markers": [
+      "Basic 55° BSP dimensions",
+      "No class tolerance, sealing or compatibility claim"
+    ],
+    "sources": [
+      "https://www.valvesonline.com.au/references/threads/",
+      "https://amesweb.info/Screws/bspp-thread-chart-calculator.aspx",
+      "https://www.jxpc-pneumatic.com/news/info/48.html"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/1-4-npt/",
+    "keyword": "1/4 npt size",
+    "decision": "approve-bounded",
+    "family": "npt",
+    "scope": "Nominal size identification, pipe OD, pitch and existing independently calculated basic reference-plane dimensions; no working gauge limits, sealing or acceptance.",
+    "markers": [
+      "Basic dimensions at defined reference planes",
+      "No gage tolerances or pressure rating"
+    ],
+    "sources": [
+      "https://amesweb.info/Screws/NPT-Thread-Chart.aspx",
+      "https://www.noramark.com/resources/charts/npt-pipe-thread-dimensions/",
+      "https://www.gewindebohrer.de/en/service/technische-daten/thread-type-npt"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/1-8-bspp/",
+    "keyword": "g1 8 thread",
+    "decision": "approve-bounded",
+    "family": "bsp",
+    "scope": "Individual nominal designation and basic 55-degree geometry at the stated plane; no tolerance classes or compatibility claim.",
+    "markers": [
+      "Basic 55° BSP dimensions",
+      "No class tolerance, sealing or compatibility claim"
+    ],
+    "sources": [
+      "https://www.valvesonline.com.au/references/threads/",
+      "https://amesweb.info/Screws/bspp-thread-chart-calculator.aspx",
+      "https://www.jxpc-pneumatic.com/news/info/48.html"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/1-8-bspt/",
+    "keyword": "1 8 bspt dimensions",
+    "decision": "approve-bounded",
+    "family": "bsp",
+    "scope": "Individual nominal designation and basic 55-degree geometry at the stated plane; no tolerance classes or compatibility claim.",
+    "markers": [
+      "Basic 55° BSP dimensions",
+      "No class tolerance, sealing or compatibility claim"
+    ],
+    "sources": [
+      "https://www.valvesonline.com.au/references/threads/",
+      "https://amesweb.info/Screws/bspp-thread-chart-calculator.aspx",
+      "https://www.jxpc-pneumatic.com/news/info/48.html"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/1-8-npt/",
+    "keyword": "npt thread 1 8",
+    "decision": "approve-bounded",
+    "family": "npt",
+    "scope": "Nominal size identification, pipe OD, pitch and existing independently calculated basic reference-plane dimensions; no working gauge limits, sealing or acceptance.",
+    "markers": [
+      "Basic dimensions at defined reference planes",
+      "No gage tolerances or pressure rating"
+    ],
+    "sources": [
+      "https://amesweb.info/Screws/NPT-Thread-Chart.aspx",
+      "https://www.noramark.com/resources/charts/npt-pipe-thread-dimensions/",
+      "https://www.gewindebohrer.de/en/service/technische-daten/thread-type-npt"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/1-8-unc/",
+    "keyword": "1-8 thread dimensions",
+    "decision": "approve-bounded",
+    "family": "unified",
+    "scope": "Nominal major diameter and TPI, derived 60-degree basic geometry and explicitly non-normative estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Current class-specific limits remain unapproved"
+    ],
+    "sources": [
+      "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm",
+      "https://mlc.org.uk/guides/unc-unf-thread-chart",
+      "https://normtorial.com/unc-unf-thread-chart/"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/1-npt/",
+    "keyword": "1 npt dimensions",
+    "decision": "approve-bounded",
+    "family": "npt",
+    "scope": "Nominal size identification, pipe OD, pitch and existing independently calculated basic reference-plane dimensions; no working gauge limits, sealing or acceptance.",
+    "markers": [
+      "Basic dimensions at defined reference planes",
+      "No gage tolerances or pressure rating"
+    ],
+    "sources": [
+      "https://amesweb.info/Screws/NPT-Thread-Chart.aspx",
+      "https://www.noramark.com/resources/charts/npt-pipe-thread-dimensions/",
+      "https://www.gewindebohrer.de/en/service/technische-daten/thread-type-npt"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/10-24-unc/",
+    "keyword": "10-24 diameter",
+    "decision": "approve-bounded",
+    "family": "unified",
+    "scope": "Nominal major diameter and TPI, derived 60-degree basic geometry and explicitly non-normative estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Current class-specific limits remain unapproved"
+    ],
+    "sources": [
+      "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm",
+      "https://mlc.org.uk/guides/unc-unf-thread-chart",
+      "https://normtorial.com/unc-unf-thread-chart/"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/2-1-2-npt/",
+    "keyword": "2-1/2 npt",
+    "decision": "approve-bounded",
+    "family": "npt",
+    "scope": "Nominal size identification, pipe OD, pitch and existing independently calculated basic reference-plane dimensions; no working gauge limits, sealing or acceptance.",
+    "markers": [
+      "Basic dimensions at defined reference planes",
+      "No gage tolerances or pressure rating"
+    ],
+    "sources": [
+      "https://amesweb.info/Screws/NPT-Thread-Chart.aspx",
+      "https://www.noramark.com/resources/charts/npt-pipe-thread-dimensions/",
+      "https://www.gewindebohrer.de/en/service/technische-daten/thread-type-npt"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/2-56-unc/",
+    "keyword": "2 56 thread dimensions",
+    "decision": "approve-bounded",
+    "family": "unified",
+    "scope": "Nominal major diameter and TPI, derived 60-degree basic geometry and explicitly non-normative estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Current class-specific limits remain unapproved"
+    ],
+    "sources": [
+      "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm",
+      "https://mlc.org.uk/guides/unc-unf-thread-chart",
+      "https://normtorial.com/unc-unf-thread-chart/"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/3-4-10-unc/",
+    "keyword": "3/4-10 thread dimensions",
+    "decision": "approve-bounded",
+    "family": "unified",
+    "scope": "Nominal major diameter and TPI, derived 60-degree basic geometry and explicitly non-normative estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Current class-specific limits remain unapproved"
+    ],
+    "sources": [
+      "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm",
+      "https://mlc.org.uk/guides/unc-unf-thread-chart",
+      "https://normtorial.com/unc-unf-thread-chart/"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/3-4-bspp/",
+    "keyword": "3/4 g thread",
+    "decision": "approve-bounded",
+    "family": "bsp",
+    "scope": "Individual nominal designation and basic 55-degree geometry at the stated plane; no tolerance classes or compatibility claim.",
+    "markers": [
+      "Basic 55° BSP dimensions",
+      "No class tolerance, sealing or compatibility claim"
+    ],
+    "sources": [
+      "https://www.valvesonline.com.au/references/threads/",
+      "https://amesweb.info/Screws/bspp-thread-chart-calculator.aspx",
+      "https://www.jxpc-pneumatic.com/news/info/48.html"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/3-4-npt/",
+    "keyword": "3 4 npt thread",
+    "decision": "approve-bounded",
+    "family": "npt",
+    "scope": "Nominal size identification, pipe OD, pitch and existing independently calculated basic reference-plane dimensions; no working gauge limits, sealing or acceptance.",
+    "markers": [
+      "Basic dimensions at defined reference planes",
+      "No gage tolerances or pressure rating"
+    ],
+    "sources": [
+      "https://amesweb.info/Screws/NPT-Thread-Chart.aspx",
+      "https://www.noramark.com/resources/charts/npt-pipe-thread-dimensions/",
+      "https://www.gewindebohrer.de/en/service/technische-daten/thread-type-npt"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/3-8-16-unc/",
+    "keyword": "3/8-16 minor diameter",
+    "decision": "approve-bounded",
+    "family": "unified",
+    "scope": "Nominal major diameter and TPI, derived 60-degree basic geometry and explicitly non-normative estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Current class-specific limits remain unapproved"
+    ],
+    "sources": [
+      "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm",
+      "https://mlc.org.uk/guides/unc-unf-thread-chart",
+      "https://normtorial.com/unc-unf-thread-chart/"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/3-8-24-unf/",
+    "keyword": "3/8-24 thread dimensions",
+    "decision": "approve-bounded",
+    "family": "unified",
+    "scope": "Nominal major diameter and TPI, derived 60-degree basic geometry and explicitly non-normative estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Current class-specific limits remain unapproved"
+    ],
+    "sources": [
+      "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm",
+      "https://mlc.org.uk/guides/unc-unf-thread-chart",
+      "https://normtorial.com/unc-unf-thread-chart/"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/3-8-npt/",
+    "keyword": "3/8 npt dimensions",
+    "decision": "approve-bounded",
+    "family": "npt",
+    "scope": "Nominal size identification, pipe OD, pitch and existing independently calculated basic reference-plane dimensions; no working gauge limits, sealing or acceptance.",
+    "markers": [
+      "Basic dimensions at defined reference planes",
+      "No gage tolerances or pressure rating"
+    ],
+    "sources": [
+      "https://amesweb.info/Screws/NPT-Thread-Chart.aspx",
+      "https://www.noramark.com/resources/charts/npt-pipe-thread-dimensions/",
+      "https://www.gewindebohrer.de/en/service/technische-daten/thread-type-npt"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/5-16-18-unc/",
+    "keyword": "thread 5/16-18",
+    "decision": "approve-bounded",
+    "family": "unified",
+    "scope": "Nominal major diameter and TPI, derived 60-degree basic geometry and explicitly non-normative estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Current class-specific limits remain unapproved"
+    ],
+    "sources": [
+      "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm",
+      "https://mlc.org.uk/guides/unc-unf-thread-chart",
+      "https://normtorial.com/unc-unf-thread-chart/"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/5-16-24-unf/",
+    "keyword": "5/16-24 thread dimensions",
+    "decision": "approve-bounded",
+    "family": "unified",
+    "scope": "Nominal major diameter and TPI, derived 60-degree basic geometry and explicitly non-normative estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Current class-specific limits remain unapproved"
+    ],
+    "sources": [
+      "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm",
+      "https://mlc.org.uk/guides/unc-unf-thread-chart",
+      "https://normtorial.com/unc-unf-thread-chart/"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/5-8-11-unc/",
+    "keyword": "5 8 11 unc",
+    "decision": "approve-bounded",
+    "family": "unified",
+    "scope": "Nominal major diameter and TPI, derived 60-degree basic geometry and explicitly non-normative estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Current class-specific limits remain unapproved"
+    ],
+    "sources": [
+      "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm",
+      "https://mlc.org.uk/guides/unc-unf-thread-chart",
+      "https://normtorial.com/unc-unf-thread-chart/"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/5-8-18-unf/",
+    "keyword": "5 8 18 unf thread",
+    "decision": "approve-bounded",
+    "family": "unified",
+    "scope": "Nominal major diameter and TPI, derived 60-degree basic geometry and explicitly non-normative estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Current class-specific limits remain unapproved"
+    ],
+    "sources": [
+      "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm",
+      "https://mlc.org.uk/guides/unc-unf-thread-chart",
+      "https://normtorial.com/unc-unf-thread-chart/"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/7-16-20-unf/",
+    "keyword": "7 16 x 20 unf",
+    "decision": "approve-bounded",
+    "family": "unified",
+    "scope": "Nominal major diameter and TPI, derived 60-degree basic geometry and explicitly non-normative estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Current class-specific limits remain unapproved"
+    ],
+    "sources": [
+      "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm",
+      "https://mlc.org.uk/guides/unc-unf-thread-chart",
+      "https://normtorial.com/unc-unf-thread-chart/"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/7-8-14-unf/",
+    "keyword": "7 8 14 thread specs",
+    "decision": "approve-bounded",
+    "family": "unified",
+    "scope": "Nominal major diameter and TPI, derived 60-degree basic geometry and explicitly non-normative estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Current class-specific limits remain unapproved"
+    ],
+    "sources": [
+      "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm",
+      "https://mlc.org.uk/guides/unc-unf-thread-chart",
+      "https://normtorial.com/unc-unf-thread-chart/"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/9-16-18-unf/",
+    "keyword": "9 16 18 thread specs",
+    "decision": "approve-bounded",
+    "family": "unified",
+    "scope": "Nominal major diameter and TPI, derived 60-degree basic geometry and explicitly non-normative estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Current class-specific limits remain unapproved"
+    ],
+    "sources": [
+      "https://kthreadmilling.kennametal.com/KThreadmillingWeb/help/UN%20standard.htm",
+      "https://mlc.org.uk/guides/unc-unf-thread-chart",
+      "https://normtorial.com/unc-unf-thread-chart/"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/bspp/",
+    "keyword": "bspp thread chart",
+    "decision": "retain-noindex",
+    "reason": "Broad chart intent not fully covered by the seven selected sizes."
+  },
+  {
+    "path": "/threads/m10/",
+    "keyword": "m10 thread",
+    "decision": "approve-bounded",
+    "family": "metric",
+    "scope": "Nominal diameter and explicitly specified pitch, calculated basic profile and non-normative formula estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Independent theoretical 60-degree geometry"
+    ],
+    "sources": [
+      "https://mlc.org.uk/guides/metric-thread-pitch-chart",
+      "https://lcamic.com/technical-resources/thread-standards/metric-fine-threads",
+      "https://lcamic.com/technical-resources/thread-standards/metric-threads"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/m12-x-1-25/",
+    "keyword": "m12x1 25 thread size",
+    "decision": "approve-bounded",
+    "family": "metric",
+    "scope": "Nominal diameter and explicitly specified pitch, calculated basic profile and non-normative formula estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Independent theoretical 60-degree geometry"
+    ],
+    "sources": [
+      "https://mlc.org.uk/guides/metric-thread-pitch-chart",
+      "https://lcamic.com/technical-resources/thread-standards/metric-fine-threads",
+      "https://lcamic.com/technical-resources/thread-standards/metric-threads"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/m12/",
+    "keyword": "m12 thread dimensions",
+    "decision": "approve-bounded",
+    "family": "metric",
+    "scope": "Nominal diameter and explicitly specified pitch, calculated basic profile and non-normative formula estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Independent theoretical 60-degree geometry"
+    ],
+    "sources": [
+      "https://mlc.org.uk/guides/metric-thread-pitch-chart",
+      "https://lcamic.com/technical-resources/thread-standards/metric-fine-threads",
+      "https://lcamic.com/technical-resources/thread-standards/metric-threads"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/m14-x-1-25/",
+    "keyword": "m14x1 25",
+    "decision": "approve-bounded",
+    "family": "metric",
+    "scope": "Nominal diameter and explicitly specified pitch, calculated basic profile and non-normative formula estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Independent theoretical 60-degree geometry"
+    ],
+    "sources": [
+      "https://mlc.org.uk/guides/metric-thread-pitch-chart",
+      "https://lcamic.com/technical-resources/thread-standards/metric-fine-threads",
+      "https://lcamic.com/technical-resources/thread-standards/metric-threads"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/m18-x-1/",
+    "keyword": "m18x1 thread dimensions",
+    "decision": "approve-bounded",
+    "family": "metric",
+    "scope": "Nominal diameter and explicitly specified pitch, calculated basic profile and non-normative formula estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Independent theoretical 60-degree geometry"
+    ],
+    "sources": [
+      "https://mlc.org.uk/guides/metric-thread-pitch-chart",
+      "https://lcamic.com/technical-resources/thread-standards/metric-fine-threads",
+      "https://lcamic.com/technical-resources/thread-standards/metric-threads"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/m2-5/",
+    "keyword": "m2.5 screw dimensions",
+    "decision": "approve-bounded",
+    "family": "metric",
+    "scope": "Nominal diameter and explicitly specified pitch, calculated basic profile and non-normative formula estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Independent theoretical 60-degree geometry"
+    ],
+    "sources": [
+      "https://mlc.org.uk/guides/metric-thread-pitch-chart",
+      "https://lcamic.com/technical-resources/thread-standards/metric-fine-threads",
+      "https://lcamic.com/technical-resources/thread-standards/metric-threads"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/m2/",
+    "keyword": "m2 thread dimensions",
+    "decision": "approve-bounded",
+    "family": "metric",
+    "scope": "Nominal diameter and explicitly specified pitch, calculated basic profile and non-normative formula estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Independent theoretical 60-degree geometry"
+    ],
+    "sources": [
+      "https://mlc.org.uk/guides/metric-thread-pitch-chart",
+      "https://lcamic.com/technical-resources/thread-standards/metric-fine-threads",
+      "https://lcamic.com/technical-resources/thread-standards/metric-threads"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/m20-x-1-5/",
+    "keyword": "m20x1.5",
+    "decision": "approve-bounded",
+    "family": "metric",
+    "scope": "Nominal diameter and explicitly specified pitch, calculated basic profile and non-normative formula estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Independent theoretical 60-degree geometry"
+    ],
+    "sources": [
+      "https://mlc.org.uk/guides/metric-thread-pitch-chart",
+      "https://lcamic.com/technical-resources/thread-standards/metric-fine-threads",
+      "https://lcamic.com/technical-resources/thread-standards/metric-threads"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/m3/",
+    "keyword": "m3 thread",
+    "decision": "approve-bounded",
+    "family": "metric",
+    "scope": "Nominal diameter and explicitly specified pitch, calculated basic profile and non-normative formula estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Independent theoretical 60-degree geometry"
+    ],
+    "sources": [
+      "https://mlc.org.uk/guides/metric-thread-pitch-chart",
+      "https://lcamic.com/technical-resources/thread-standards/metric-fine-threads",
+      "https://lcamic.com/technical-resources/thread-standards/metric-threads"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/m4/",
+    "keyword": "m4 thread dimensions",
+    "decision": "approve-bounded",
+    "family": "metric",
+    "scope": "Nominal diameter and explicitly specified pitch, calculated basic profile and non-normative formula estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Independent theoretical 60-degree geometry"
+    ],
+    "sources": [
+      "https://mlc.org.uk/guides/metric-thread-pitch-chart",
+      "https://lcamic.com/technical-resources/thread-standards/metric-fine-threads",
+      "https://lcamic.com/technical-resources/thread-standards/metric-threads"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/m5/",
+    "keyword": "m5 thread",
+    "decision": "approve-bounded",
+    "family": "metric",
+    "scope": "Nominal diameter and explicitly specified pitch, calculated basic profile and non-normative formula estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Independent theoretical 60-degree geometry"
+    ],
+    "sources": [
+      "https://mlc.org.uk/guides/metric-thread-pitch-chart",
+      "https://lcamic.com/technical-resources/thread-standards/metric-fine-threads",
+      "https://lcamic.com/technical-resources/thread-standards/metric-threads"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/m6/",
+    "keyword": "m6 thread",
+    "decision": "approve-bounded",
+    "family": "metric",
+    "scope": "Nominal diameter and explicitly specified pitch, calculated basic profile and non-normative formula estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Independent theoretical 60-degree geometry"
+    ],
+    "sources": [
+      "https://mlc.org.uk/guides/metric-thread-pitch-chart",
+      "https://lcamic.com/technical-resources/thread-standards/metric-fine-threads",
+      "https://lcamic.com/technical-resources/thread-standards/metric-threads"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/m8/",
+    "keyword": "m8 thread",
+    "decision": "approve-bounded",
+    "family": "metric",
+    "scope": "Nominal diameter and explicitly specified pitch, calculated basic profile and non-normative formula estimates only.",
+    "markers": [
+      "Basic internal minor diameter",
+      "Independent theoretical 60-degree geometry"
+    ],
+    "sources": [
+      "https://mlc.org.uk/guides/metric-thread-pitch-chart",
+      "https://lcamic.com/technical-resources/thread-standards/metric-fine-threads",
+      "https://lcamic.com/technical-resources/thread-standards/metric-threads"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/threads/whitworth/",
+    "keyword": "whitworth threading",
+    "decision": "retain-noindex",
+    "reason": "Family-specific nominal and class data not fully reviewed."
+  },
+  {
+    "path": "/tools/iso-fits-calculator/",
+    "keyword": "iso hole tolerance calculator",
+    "decision": "approve-bounded",
+    "family": "independent",
+    "scope": "H/h formula estimates and user-entered width/deviation arithmetic; no full rounded ISO lookup.",
+    "markers": [
+      "data-engineering-reference=\"hh-widths\""
+    ],
+    "sources": [
+      "https://www.noramark.com/resources/fit-tolerance-calculator/"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  },
+  {
+    "path": "/tools/npt-thread-calculator/",
+    "keyword": "npt thread calculator",
+    "decision": "approve-bounded",
+    "family": "independent",
+    "scope": "Basic reference-plane geometry and observed L1 datum offset; no working-gage calibration or sealing approval.",
+    "markers": [
+      "data-engineering-reference=\"npt-observed\""
+    ],
+    "sources": [
+      "https://vermontgage.com/support/detail/npt-taper-pipe-thread-inspection"
+    ],
+    "reviewDate": "2026-12-02",
+    "standardTableApproved": false
+  }
+]

@@ -19,7 +19,6 @@ test('Only an approved main Cloudflare Pages build selects production',()=>{
  // The HRC definition/research page is indexed within its bounded scope only;
  // the normative calculator remains blocked in engine and public table checks.
  assert.ok(release.approved.has('/tools/hardness-conversion-calculator/'));
- for(const tool of specs.filter(x=>x.mode==='blocked'&&x.slug!=='hardness-conversion-calculator')){
-  assert.ok(!release.approved.has('/tools/'+tool.slug+'/'));
- }
+ for(const slug of ['hardness-conversion-calculator','iso-fits-calculator','npt-thread-calculator'])assert.ok(release.approved.has('/tools/'+slug+'/'));
+ // Approval is limited to existing bounded modes; the standard table exclusion tests remain mandatory.
 });

@@ -21,6 +21,9 @@ try {
   assert.ok(!/adsbygoogle|googlesyndication/.test(h),row.path);
   if(h.includes('data-tool='))assert.ok(/id="results" aria-live="polite"><div class="result">/.test(h),row.path+' default result');
  }
+ const review=JSON.parse(fs.readFileSync('data/remaining-route-review.json','utf8'));assert.equal(review.length,58);
+ for(const r of review){assert.equal(approved.has(r.path),r.decision==='approve-bounded',r.path);if(approved.has(r.path))assert.ok(read(path.join(r.path,'index.html')).includes('data-remaining-scope'),r.path);}
+ for(const row of coverage)assert.ok(read(path.join(row.path,'index.html')).includes('name="machining-build"'),row.path);
  const home=read('index.html');assert.ok(home.includes('/assets/home.mjs')&&!home.includes('/assets/app.mjs'));
  assert.ok(!read('assets/home.mjs').includes("engine.mjs"));
  const status=JSON.parse(read('release-status.json'));
@@ -39,6 +42,6 @@ try {
  const sitemap=read('sitemap.xml');
  assert.equal([...sitemap.matchAll(/<loc>/g)].length,approved.size);
  for(const p of approved)assert.ok(sitemap.includes('<loc>'+cfg.origin+p+'</loc>'),p);
- for(const g of [6,7,8]){const h=read('fits/h'+g+'/index.html');assert.ok(h.includes('data-isolated-grade-example'));assert.ok(h.includes('25 mm H'+g));}
+ for(const g of [6,7,8,9]){const h=read('fits/h'+g+'/index.html');assert.ok(h.includes('data-isolated-grade-example'));assert.ok(h.includes('25 mm H'+g));}
  console.log('Actual production release validated: '+coverage.length+' candidates, '+approved.size+' indexable, 32 tools, no ads or unapproved tables.');
 }finally{fs.rmSync(root,{recursive:true,force:true});}

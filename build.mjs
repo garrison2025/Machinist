@@ -178,10 +178,10 @@ const hhManual='<section class="panel engineering-reference"><h2>H/h limits from
 for(const p of ['/fits/','/fits/h6/','/fits/h7/','/fits/h8/','/fits/h9/','/tools/iso-fits-calculator/','/tools/clearance-fit-calculator/']){
  const grade=Number(p.match(/h([6-9])/i)?.[1]||7);
  appendPanel(p,hhPanel(grade)+hhManual,true);
- const exampleWidths={6:13,7:21,8:33};
- if(/^\/fits\/h[678]\/$/.test(p)){
+ const exampleWidths={6:13,7:21,8:33,9:52};
+ if(/^\/fits\/h[6789]\/$/.test(p)){
   const width=exampleWidths[grade],upper=(25+width/1000).toFixed(3),lower=(25-width/1000).toFixed(3);
-  appendPanel(p,'<section class="panel" data-isolated-grade-example><h2>25 mm H'+grade+' and h'+grade+' example</h2><p>For this one nominal size, the independently corroborated grade width is '+width+' µm. H'+grade+' hole: 25.000–'+upper+' mm. h'+grade+' shaft: '+lower+'–25.000 mm. These are basic limit dimensions for the stated example, not a rounded lookup for arbitrary diameters. Enter the applicable controlled width for other sizes.</p><p>'+link('https://mlc.org.uk/guides/iso-tolerance-fits-chart','Published hole/shaft example')+' · '+link('https://www.naitetech.com/hole-and-shaft-fits.html','Independent manufacturer reference')+'</p></section>');
+  appendPanel(p,'<section class="panel" data-isolated-grade-example><h2>25 mm H'+grade+' and h'+grade+' example</h2><p>For this one nominal size, the independently corroborated grade width is '+width+' µm. H'+grade+' hole: 25.000–'+upper+' mm. h'+grade+' shaft: '+lower+'–25.000 mm. These are basic limit dimensions for the stated example, not a rounded lookup for arbitrary diameters. Enter the applicable controlled width for other sizes.</p><p>'+(grade===9?link('https://sfp.tw/en/tol/hole/h9.html','Published H9 width')+' · '+link('https://aerospace-community.com/tools/fits?fit=H9%2Fh9&size=25','25 mm H9/h9 example'):link('https://mlc.org.uk/guides/iso-tolerance-fits-chart','Published hole/shaft example')+' · '+link('https://www.naitetech.com/hole-and-shaft-fits.html','Independent manufacturer reference'))+'</p></section>');
  }
 }
 const clearanceGradePanel='<section class="panel engineering-reference"><h2>H/f, H/g and H/h clearance fit formula estimate</h2><p>Nominal diameter above 3 through 500 mm, IT6–IT9. Continuous fundamental deviation estimates f = −5.5 Dm^0.41, g = −2.5 Dm^0.34, h = 0 (µm), where Dm is the geometric mean of the band. This is not an ISO rounded grade table. For transition or press fits use your drawing’s signed limits.</p>'+engForm('clearance-grade','<label>Nominal diameter (mm)<input name="diameter" type="number" value="25" step="any" required></label><label>Hole H grade<select name="holeGrade">'+hhGradeOptions(7)+'</select></label><label>Shaft position<select name="shaftLetter"><option value="g">g</option><option value="f">f</option><option value="h">h</option></select></label><label>Shaft grade<select name="shaftGrade">'+hhGradeOptions(6)+'</select></label>')+'<p>'+link('https://anowysis.com/analysis-tools/mechanical/tolerances/limits-and-fits/method/','Independent formula method')+' · '+link('https://www.cobanengineering.com/Tolerances/FundamentalDeviation.asp','Fundamental deviation equations')+' · '+link('/tools/interference-fit-calculator/','Calculate press fit from specified limits')+'</p></section>';
@@ -236,7 +236,7 @@ appendPanel('/threads/npt/',gaugeManualPanel);
 const nptPanel='<section class="panel engineering-reference"><div class="eyebrow">BASIC NPT GEOMETRY</div><h2>NPT size and reference-plane calculator</h2><p>Choose a nominal size. D is pipe outside diameter, not the thread major diameter at every plane. E0 and E1 are basic pitch diameters; L1 is the basic hand-tight reference length, not an assembly instruction.</p>'+engForm('npt','<label>Nominal size<select name="size">'+options(selectedNpt,'1-2-npt')+'</select></label><label>Dimensions<select name="unit"><option value="in">Inches</option><option value="mm">Millimeters</option></select></label>')+'<p>P = 1/TPI; E0 = D − (0.05D + 1.1)P; E1 = E0 + L1/16; L2 = (0.8D + 6.8)P; E2 = E0 + L2/16. All calculations use inches before unit conversion. Sources: '+engLink('npt')+'. No gage tolerance or sealing approval.</p></section>';
 appendPanel('/tools/npt-thread-calculator/',nptPanel,true);
 appendPanel('/threads/npt/',nptPanel);
-for(const r of selectedNpt){const v=nptGeometry(r.slug);appendPanel('/threads/'+r.slug+'/', '<section class="panel engineering-reference"><h2>Basic dimensions at defined reference planes</h2>'+dimsTable([['Pipe OD D',v.od],['Pitch P',v.p],['Basic small-end pitch diameter E0',v.e0],['Basic hand-tight length L1',v.l1],['Basic pitch diameter E1',v.e1],['Effective external length L2',v.l2],['Basic pitch diameter E2',v.e2]])+'<p>Calculated from cross-checked nominal OD, TPI and L1. No gage tolerances or pressure rating. Sources: '+engLink('npt')+'.</p><p>'+link('/tools/npt-thread-calculator/','Compare NPT reference planes')+'</p></section>')}
+for(const r of selectedNpt){const v=nptGeometry(r.slug);appendPanel('/threads/'+r.slug+'/', '<section class="panel engineering-reference"><h2>Basic dimensions at defined reference planes</h2>'+dimsTable([['Pipe OD D',v.od],['Pitch P',v.p],['Basic small-end pitch diameter E0',v.e0],['Basic hand-tight length L1',v.l1],['Basic pitch diameter E1',v.e1],['Effective external length L2',v.l2],['Basic pitch diameter E2',v.e2]])+'<p>Calculated from cross-checked nominal OD, TPI and L1. No gage tolerances or pressure rating. Sources: '+engLink('npt')+'.</p><p>'+link('/tools/npt-thread-calculator/#size='+r.slug,'Calculate this NPT size')+'</p></section>')}
 const supplementary=JSON.parse(fs.readFileSync('data/supplementary-task-facts.json','utf8'));
 const factLinks=r=>r.sources.map((url,i)=>link(url,'Source '+(i+1))).join(' · ');
 const supplementalTable='<section class="panel" data-supplementary-nominal><h2>Larger Unified nominal sizes</h2><p>Three additional designation facts on this existing reference page. Basic pitch and diameter are independently calculated; no class limit, allowance or actual manufactured size is inferred.</p><div class="table-scroll"><table><thead><tr><th scope="col">Designation</th><th scope="col">Major (in)</th><th scope="col">TPI</th><th scope="col">Pitch (mm)</th><th scope="col">Basic pitch diameter (in)</th><th scope="col">Sources</th></tr></thead><tbody>'+supplementary.nominal.map(r=>'<tr><th scope="row">'+esc(r.name)+'</th><td>'+r.d.toFixed(4)+'</td><td>'+r.tpi+'</td><td>'+format(25.4/r.tpi)+'</td><td>'+format(r.d-.6495190528/r.tpi)+'</td><td>'+factLinks(r)+'</td></tr>').join('')+'</tbody></table></div></section>';
@@ -289,6 +289,17 @@ appendPanel('/threads/buttress/','<section class="panel" data-buttress-reviewed>
 // Narrow, explicitly reviewed scopes are candidates, not automatic index approvals.
 const independentReviews=JSON.parse(fs.readFileSync('data/independent-scope-review.json','utf8'));
 for(const r of independentReviews){const file=path.join(output,r.path,'index.html'),h=fs.readFileSync(file,'utf8');if(!h.includes(r.marker)||r.standardTableApproved||r.indexApproved||!routes.some(x=>x.path===r.path&&x.gate==='PENDING_INDEPENDENT_SCOPE_RELEASE'))throw Error('Missing independently reviewed scope: '+r.path);fs.writeFileSync(file,h.replace('</main>','<section class="panel" data-reviewed-scope><h2>Published calculation scope</h2><p>'+esc(r.scope)+'. Reviewed <time datetime="'+r.reviewDate+'">'+r.reviewDate+'</time>. These independent calculations do not reproduce a full standard table or certify acceptance.</p><p>'+r.sources.map((url,i)=>link(url,'Method reference '+(i+1))).join(' · ')+'</p></section></main>'));}
+// Per-route approval is limited to the existing original basic reference, not class tables.
+const remainingReview=JSON.parse(fs.readFileSync('data/remaining-route-review.json','utf8'));
+if(remainingReview.length!==58||new Set(remainingReview.map(r=>r.path)).size!==58)throw Error('Invalid remaining route review');
+for(const r of remainingReview){
+ if(!routes.some(x=>x.path===r.path))throw Error('Unknown reviewed route '+r.path);
+ if(r.decision==='retain-noindex'){if(release.approved.has(r.path))throw Error('Held route '+r.path);continue;}
+ if(r.standardTableApproved!==false||!r.sources.length)throw Error('Unapproved standard scope '+r.path);
+ const file=path.join(output,r.path,'index.html'),h=fs.readFileSync(file,'utf8');
+ if(!r.markers.every(marker=>h.includes(marker)))throw Error('Missing bounded content '+r.path);
+ fs.writeFileSync(file,h.replace('</main>','<section class="panel" data-remaining-scope><h2>Reference scope and sources</h2><p>'+esc(r.scope)+'</p><p>'+r.sources.map((url,i)=>link(url,'Reference '+(i+1))).join(' · ')+'</p></section></main>'));
+}
 // Every deployable profile is checked against the same rights policy before publishing.
 for(const r of routes){
  const h=fs.readFileSync(path.join(output,r.path,'index.html'),'utf8');
@@ -322,6 +333,7 @@ fs.writeFileSync(output+'/search-status.json',JSON.stringify({profile:release.pr
 fs.writeFileSync(output+'/seo-geo-audit.json',JSON.stringify(geoAudit,null,2)+'\n');
 const commit=[process.env.CF_PAGES_COMMIT_SHA,process.env.GITHUB_SHA].find(x=>typeof x==='string'&&/^[0-9a-f]{40}$/i.test(x))||null;
 fs.writeFileSync(output+'/build-id.json',JSON.stringify({commit,profile:release.profile},null,2)+'\n');
+for(const r of routes){const file=path.join(output,r.path,'index.html');const html=fs.readFileSync(file,'utf8');fs.writeFileSync(file,html.replace('</head>','<meta name="machining-build" content="'+(commit||'local')+'"></head>'));}
 // Publish an auditable preview metadata manifest. No canonical host or sitemap is asserted before domain approval.
 const keywordAudit=JSON.parse(fs.readFileSync('data/keyword-route-audit.json','utf8'));if(Object.entries(keywordAudit.groups).some(([p])=>!routes.some(r=>r.path===p)||!fs.existsSync(path.join(output,p,'index.html'))))throw Error('Mapped keyword target missing');
 const audit=[];
@@ -330,7 +342,7 @@ fs.writeFileSync(output+'/seo-preview-audit.json',JSON.stringify(audit,null,2));
 if(audit.some(x=>!x.title||!x.description||x.h1Count!==1||x.brokenLinks.length))throw Error('SEO preview audit failure: '+JSON.stringify(audit.filter(x=>!x.title||!x.description||x.h1Count!==1||x.brokenLinks.length)));
 if(new Set(audit.map(x=>x.title)).size!==audit.length)throw Error('Duplicate page title');
 
-const sitemap=sitemapFor(release);if(sitemap)fs.writeFileSync(output+'/sitemap.xml',sitemap);fs.writeFileSync(output+'/robots.txt',robotsText(sitemap?release.origin+'/sitemap.xml':null));
+const sitemap=sitemapFor(release);if(sitemap)fs.writeFileSync(output+'/sitemap.xml',sitemap.replace('?>','?>\n<!-- machining-build: '+(commit||'local')+' -->'));fs.writeFileSync(output+'/robots.txt',robotsText(sitemap?release.origin+'/sitemap.xml':null));
 fs.writeFileSync(output+'/_headers','/*\n'+(release.profile==='preview'?'  X-Robots-Tag: noindex, nofollow\n':'')+'  Cache-Control: no-cache, must-revalidate\n  Referrer-Policy: no-referrer\n  X-Content-Type-Options: nosniff\n  Content-Security-Policy: default-src \'self\'; script-src \'self\'; style-src \'self\'; img-src \'self\' data:; connect-src \'none\'; object-src \'none\'; frame-ancestors \'none\'; base-uri \'none\'; form-action \'none\'\n');
 
 if(release.profile==='production')fs.appendFileSync(output+'/_headers','https://machinist-5m3.pages.dev/*\n  X-Robots-Tag: noindex, nofollow\n');

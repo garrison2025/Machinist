@@ -1,8 +1,8 @@
 # Production closeout checklist
-Date: 2026-12-01
+Date: 2026-12-02. Current route decisions: [remaining route review](remaining-route-publication.md); previous production baseline 079d97f.
 
 ## Scope and rights
-- Preserve 32 tools / 114 candidate routes. Pending numerical standard references remain available only in the non-indexed preview. Production HTML and browser assets omit unapproved class/fit/hardness lookup values. This is a safety gate, not a commercial rights determination.
+- Preserve 32 tools / 114 candidate routes. Both preview and production HTML and browser assets omit unapproved class/fit/hardness lookup values. Noindex is not access control. This is a safety gate, not a commercial rights determination.
 - Independently derived mathematical modes remain available. Do not claim full ISO/ASME/ASTM coverage. Obtain field-specific reuse evidence and independent numerical acceptance before reenabling any gated data.
 - A verified numerical reference or regulatory archive does not establish blanket commercial reuse permission.
 
@@ -20,4 +20,4 @@ Date: 2026-12-01
 - Verify actual consent accept/refuse/revoke, region targeting, no data leakage and layout stability. Ad approval, live CMP, production deployment and actual indexing are separate acceptance items.
 
 ## Current blockers
-- Production baseline 78a3b64 verified via live job 143102319616. Mailbox delivery, AdSense/CMP, current comprehensive standard rights, controlled US SERPs, actual competitor and physical device acceptance and rollback remain open. No all-data approval. See december-release-review.md.
+- Production baseline 079d97f verified via live job 143124884099. See current main CI for subsequent releases. Mailbox delivery, AdSense/CMP, current comprehensive standard rights, controlled US SERPs, actual competitor and physical device acceptance and rollback remain open. No all-data approval. See december-release-review.md.
