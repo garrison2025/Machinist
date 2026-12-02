@@ -17,7 +17,9 @@ const results=[];
 try {
  for(const p of ['/','/tools/speeds-and-feeds-calculator/','/threads/6-32-unc/']){
   for(const formFactor of ['mobile','desktop']){
-   const file='artifacts/lighthouse/'+(p==='/'?'home':p.split('/').filter(Boolean).at(-1))+'-'+formFactor+'.json';
+   const samples=[];
+   for(let sample=1;sample<=3;sample++){
+   const file='artifacts/lighthouse/'+(p==='/'?'home':p.split('/').filter(Boolean).at(-1))+'-'+formFactor+'-'+sample+'.json';
    const args=[origin+p,'--quiet','--output=json','--output-path='+file,'--chrome-flags=--headless --no-sandbox --disable-dev-shm-usage','--only-categories=performance,accessibility,best-practices',...(formFactor==='desktop'?['--preset=desktop']:[])];
    let code=null;
    for(let attempt=1;attempt<=2;attempt++){
@@ -37,12 +39,14 @@ try {
    const report=JSON.parse(fs.readFileSync(file,'utf8'));
    assert.ok(!report.runtimeError,'Lighthouse runtime error');
    const scores=Object.fromEntries(Object.entries(report.categories).map(([k,v])=>[k,v.score===null?null:Math.round(v.score*100)]));
-   const target=formFactor==='mobile'?90:95;
-   const meetsTarget=typeof scores.performance==='number'&&scores.performance>=target;
-   results.push({path:p,formFactor,scores,target,meetsTarget,lcpMs:report.audits['largest-contentful-paint']?.numericValue??null,cls:report.audits['cumulative-layout-shift']?.numericValue??null,tbtMs:report.audits['total-blocking-time']?.numericValue??null,layoutShiftElements:report.audits['layout-shift-elements']?.details?.items?.slice(0,8).map(x=>({selector:x.node?.selector??null,score:x.score??null}))??[]});
+   assert.ok(Number.isFinite(scores.performance),'Missing performance score');
+   const accessibilityFindings=Object.values(report.audits).filter(a=>a.score!==null&&a.score<1&&report.categories.accessibility.auditRefs.some(x=>x.id===a.id)).map(a=>({id:a.id,title:a.title,nodes:a.details?.items?.slice(0,8).map(x=>({selector:x.node?.selector??null,explanation:x.node?.explanation??null}))??[]}));
+   samples.push({sample,scores,accessibilityFindings,lcpMs:report.audits['largest-contentful-paint']?.numericValue??null,cls:report.audits['cumulative-layout-shift']?.numericValue??null,tbtMs:report.audits['total-blocking-time']?.numericValue??null,layoutShiftElements:report.audits['layout-shift-elements']?.details?.items?.slice(0,8).map(x=>({selector:x.node?.selector??null,score:x.score??null}))??[]});
+   }
+   assert.equal(samples.length,3);const median=[...samples].sort((a,b)=>a.scores.performance-b.scores.performance)[1];const target=formFactor==='mobile'?90:95;results.push({path:p,formFactor,...median,target,meetsTarget:median.scores.performance>=target,samples});
   }
  }
- const report={scope:'local production HTML and assets on GitHub runner; not field CWV or physical-device testing',results,allPerformanceTargetsMet:results.every(x=>x.meetsTarget)};
+ const report={scope:'local production HTML and assets on GitHub runner; three fixed-config runs per page/device, median performance gate; not field CWV or physical-device testing',results,allPerformanceTargetsMet:results.every(x=>x.meetsTarget)};
  fs.writeFileSync('artifacts/lighthouse/summary.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report,null,2));
  if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,'## Lighthouse lab results\n\n'+results.map(r=>r.path+' '+r.formFactor+': '+r.scores.performance+' / target '+r.target).join('\n')+'\n\nAll performance targets met: '+report.allPerformanceTargetsMet+'\n');
  if(!report.allPerformanceTargetsMet)process.exitCode=1;

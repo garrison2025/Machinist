@@ -65,3 +65,5 @@ initFitReference();
 
 import {initEngineeringReference} from './engineering-reference-ui.mjs';
 initEngineeringReference();
+
+document.documentElement.dataset.appReady='true';

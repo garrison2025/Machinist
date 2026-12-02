@@ -179,6 +179,38 @@ export function researchVickersRockwell(scale,value,context){
  const hrc=scale==='HRC'?value:Math.log(value/111)/.0316,hv=scale==='HV'?value:111*Math.exp(.0316*hrc);
  return {HRC:Math.max(35,Math.min(50,hrc)),HV:hv};
 }
+/** Measured two-station diameter slope; not standard taper acceptance. */
+export function measuredNptTaper(first,second,separation){
+ if(![first,second,separation].every(x=>typeof x==='number'&&Number.isFinite(x)&&x>0&&x<=1e6))throw Error('Enter positive finite dimensions in the same unit, up to 1000000');
+ const change=gaugeIntervalCheck(first,0,0,second).delta,slope=change/separation,nominalChange=separation/16,ratio=slope===0?null:1/Math.abs(slope);
+ if(![slope,nominalChange,change-nominalChange].every(Number.isFinite)||(ratio!==null&&!Number.isFinite(ratio)))throw Error('Outside numeric range');
+ return {change,slope,ratio,halfAngle:Math.atan(slope/2)*180/Math.PI,nominalChange,difference:change-nominalChange};
+}
+/** Solve shaft limits from verified hole limits and desired signed clearance. */
+export function shaftFromClearance(holeLow,holeHigh,clearanceLow,clearanceHigh){
+ if(![holeLow,holeHigh,clearanceLow,clearanceHigh].every(x=>typeof x==='number'&&Number.isFinite(x))||holeLow<=0||holeLow>holeHigh||clearanceLow>clearanceHigh)throw Error('Enter positive ordered hole limits and ordered signed clearances');
+ const shaftLow=gaugeIntervalCheck(holeHigh,-clearanceHigh,-clearanceHigh,holeHigh).lower;
+ const shaftHigh=gaugeIntervalCheck(holeLow,-clearanceLow,-clearanceLow,holeLow).upper;
+ if(shaftLow>shaftHigh)throw Error('Desired clearance width is smaller than the hole tolerance; no shaft interval can satisfy both bounds');
+ const shaftWidth=gaugeIntervalCheck(shaftLow,0,0,shaftHigh).delta;
+ return {shaftLow,shaftHigh,shaftWidth,clearanceLow,clearanceHigh};
+}
+/** Same-material paired observations only. Piecewise linear interpolation, never extrapolation. */
+export function hardnessCalibration(text,value,direction){
+ if(typeof text!=='string'||text.length>8192||typeof value!=='number'||!Number.isFinite(value)||value<0||!['a-to-b','b-to-a'].includes(direction))throw Error('Enter valid paired readings, direction and a nonnegative value');
+ const lines=text.trim().split(/\r?\n/).filter(x=>x.trim());
+ if(lines.length<2||lines.length>50)throw Error('Provide 2–50 pairs, one A,B pair per line');
+ const decimal=/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?$/i;
+ const pairs=lines.map((line,i)=>{const fields=line.split(',').map(x=>x.trim());if(fields.length!==2||!fields.every(x=>decimal.test(x)))throw Error('Invalid pair on line '+(i+1));const p=fields.map(Number);if(!p.every(x=>Number.isFinite(x)&&x>=0&&x<=1e6))throw Error('Reading out of range on line '+(i+1));return p;});
+ for(let i=1;i<pairs.length;i++)if(pairs[i][0]<=pairs[i-1][0]||pairs[i][1]<=pairs[i-1][1])throw Error('Both scales must be strictly increasing; sort paired measurements and remove duplicates');
+ const source=direction==='a-to-b'?0:1,target=1-source;
+ if(value<pairs[0][source]||value>pairs.at(-1)[source])throw Error('Outside the supplied calibration interval; no extrapolation');
+ const exact=pairs.findIndex(p=>p[source]===value);
+ if(exact>=0)return {value:pairs[exact][target],from:pairs[exact],to:pairs[exact],exact:true,count:pairs.length};
+ const i=pairs.findIndex(p=>p[source]>value),a=pairs[i-1],c=pairs[i],fraction=(value-a[source])/(c[source]-a[source]),result=a[target]+fraction*(c[target]-a[target]);
+ return {value:result,from:a,to:c,exact:false,count:pairs.length};
+}
+
  // Selected individually cross-checked factual limits, not a comprehensive standards table.
  // Bossard 2025 p97 and ELESA+GANTER technical data / Fabdigit, normal engagement.
  export const metricCheckpoints=[
