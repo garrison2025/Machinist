@@ -36,3 +36,6 @@ export function deploymentSampleMatches({id,sitemap,pages,manifest},origin,appro
  if(!sitemapMatches(sitemap,origin,approved)||!sitemap.body.includes('<!-- machining-build: '+expected+' -->'))return false;
  return Array.isArray(pages)&&pages.length>=3&&pages.every(p=>p.status===200&&p.finalUrl===origin+p.path&&p.body.includes('name="machining-build" content="'+expected+'"')&&p.body.includes(prefix));
 }
+
+/** Capture actual response values used by strict validation, without unrelated cookie headers. */
+export function captureLiveHeaders(headers){return Object.fromEntries(["content-type","content-security-policy","referrer-policy","x-content-type-options","cross-origin-opener-policy","x-frame-options","cf-cache-status","age","cf-ray","cache-control","x-robots-tag"].map(key=>[key,headers.get(key)]));}

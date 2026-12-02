@@ -1,0 +1,333 @@
+{
+  "date": "2026-12-02",
+  "scope": "One or more arithmetic observations per tool; derived cases explicitly marked. Does not claim complete direct interaction, current normative certification or material testing.",
+  "records": [
+    {
+      "id": 1,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46800629710/job/143185847572",
+      "caseId": "metric-thread",
+      "observation": "M12 × 1.75 basic pitch diameter 10.8633 mm",
+      "scope": "geometry",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 2,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46799990021/job/143183654289",
+      "caseId": "unc-thread",
+      "observation": "3/8-16 basic pitch diameter 0.33441 in",
+      "scope": "geometry",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 3,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46799990021/job/143183654289",
+      "caseId": "unf-thread",
+      "observation": "3/8-24 basic pitch diameter 0.34794 in",
+      "scope": "geometry",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 4,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46800629710/job/143185847572",
+      "caseId": "metric-thread",
+      "observation": "M12 × 1.75 basic pitch diameter 10.8633 mm",
+      "scope": "geometry only",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 5,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46800629710/job/143185847572",
+      "caseId": "npt-taper",
+      "observation": "0.5 in diameter change in 8 in = 0.75 in/ft",
+      "scope": "generic taper only",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 6,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46799990021/job/143183654289",
+      "caseId": "tap",
+      "observation": "M10 × 1.5 cutting tap drill 8.5 mm",
+      "scope": "manual DOM output",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 7,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46799076401/job/143180550684",
+      "caseId": "fit",
+      "observation": "25 mm H7 limits 25 to 25.021 mm",
+      "scope": "selected geometry",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 8,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46799076401/job/143180550684",
+      "caseId": "fit",
+      "observation": "25 mm H7/h6 limits imply 0–34 µm clearance",
+      "scope": "derived from observed endpoints",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 9,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46799076401/job/143180550684",
+      "caseId": "fit",
+      "observation": "25 mm H7/h6 limits imply 0–34 µm clearance",
+      "scope": "derived from observed endpoints",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 10,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46799076401/job/143180550684",
+      "caseId": "interference",
+      "observation": "50.04 mm shaft and 50 mm hole = 0.04 mm diametral interference",
+      "scope": "not press stress",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 11,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46803893521/job/143196932814",
+      "caseId": "tolerance-stack",
+      "observation": "20 ±0.1 minus 5 ±0.05 = 14.85–15.15 mm",
+      "scope": "manual DOM output",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 12,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46799076401/job/143180550684",
+      "caseId": "speed-feed",
+      "observation": "2000 RPM, 240 mm/min",
+      "scope": "same input",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 13,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46800629710/job/143185847572",
+      "caseId": "milling",
+      "observation": "1000 RPM",
+      "scope": "same input",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 14,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46799990021/job/143183654289",
+      "caseId": "cutting-speed",
+      "observation": "62.83 m/min at 20 mm, 1000 RPM",
+      "scope": "manual DOM output",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 15,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46800629710/job/143185847572",
+      "caseId": "milling",
+      "observation": "200 mm/min",
+      "scope": "same input",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 16,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46799990021/job/143183654289",
+      "caseId": "chip",
+      "observation": "0.05 mm/tooth",
+      "scope": "same input",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 17,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46800629710/job/143185847572",
+      "caseId": "milling",
+      "observation": "1.2 cm³/min",
+      "scope": "same input",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 18,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46803697104/job/143196259371",
+      "caseId": "turning",
+      "observation": "1000 RPM, 200 mm/min; MRR model not identical",
+      "scope": "RPM/feed only",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 19,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46800629710/job/143185847572",
+      "caseId": "drilling",
+      "observation": "15.708 cm³/min",
+      "scope": "same input",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 20,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46799990021/job/143183654289",
+      "caseId": "position",
+      "observation": "0.03 and 0.04 mm offsets produce 0.1 mm diametric error",
+      "scope": "same input",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 21,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46799990021/job/143183654289",
+      "caseId": "position",
+      "observation": "0.02 mm bonus, 0.07 mm total tolerance",
+      "scope": "same input",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 22,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46799990021/job/143183654289",
+      "caseId": "position",
+      "observation": "0.1 mm diametric error implies 0.05 mm radius; independent plot operation not verified",
+      "scope": "derived geometry only",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 23,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46799076401/job/143180550684",
+      "caseId": "mrr",
+      "observation": "5250 mm³/min = 5.25 cm³/min",
+      "scope": "same input",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 24,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46799990021/job/143183654289",
+      "caseId": "bolt-circle",
+      "observation": "120 mm circle, 4 holes, 0° start, four observed coordinates",
+      "scope": "manual DOM output",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 25,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46799990021/job/143183654289",
+      "caseId": "sine",
+      "observation": "150 mm × sin 30° = 75 mm",
+      "scope": "same input",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 26,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46799990021/job/143183654289",
+      "caseId": "sine",
+      "observation": "single-axis 150 mm × sin 30° = 75 mm",
+      "scope": "single axis only",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 27,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46803697104/job/143196259371",
+      "caseId": "scallop",
+      "observation": "10 mm ball cutter, 6 mm stepover = 1 mm cusp",
+      "scope": "manual DOM output",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 28,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46799076401/job/143180550684",
+      "caseId": "time",
+      "observation": "180 mm, 120 mm/min, 3 passes = 4.5 min",
+      "scope": "same input",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 29,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46800629710/job/143185847572",
+      "caseId": "fraction",
+      "observation": "0.4375 decimal input changed fraction to 7/16; requested 64ths selection failed",
+      "scope": "partial output only",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 30,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46800629710/job/143185847572",
+      "caseId": "hardness-interpolation-math",
+      "observation": "20→200, 40→400, 30→300",
+      "scope": "synthetic interpolation only",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 31,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46803697104/job/143196259371",
+      "caseId": "sfm",
+      "observation": "0.5 in diameter, 130.8996939 SFM = 1000 RPM",
+      "scope": "same input",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    },
+    {
+      "id": 32,
+      "log": "https://github.com/garrison2025/Machinist/actions/runs/46800629710/job/143185847572",
+      "caseId": "metric-imperial",
+      "observation": "38.1 mm = 1.5 in",
+      "scope": "manual DOM output",
+      "comparison": "bounded-case",
+      "fullFeatureParity": false,
+      "normativeCertification": false
+    }
+  ],
+  "unresolved": [
+    "Independent competitor tolerance-zone plot interaction; formula and local visualizer tests retained.",
+    "Fraction comparator 64ths select failed; changed 7/16 output observed.",
+    "Turning removal-rate conventions differ: exact annular area versus approximate surface speed; not equivalent.",
+    "Hardness interpolation does not validate actual material-specific conversion.",
+    "Full current standard datasets remain outside reviewed bounded scope."
+  ]
+}

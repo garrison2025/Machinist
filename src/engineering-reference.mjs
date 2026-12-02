@@ -133,7 +133,9 @@ export function fitWidthEstimate(d,grade){
  * Decimal width arithmetic remains in µm for clearance; no automatic grade approval. */
 export function hhFitFromWidths(d,holeWidth,shaftWidth){
  if(![d,holeWidth,shaftWidth].every(x=>typeof x==='number'&&Number.isFinite(x))||d<=0||d>500||holeWidth<=0||shaftWidth<=0||shaftWidth>=1000*d)throw Error('Enter valid positive diameter (up to 500 mm) and widths in micrometers; shaft lower limit must be positive');
- return {hole:[d,d+holeWidth/1000],shaft:[d-shaftWidth/1000,d],holeDeviations:[0,holeWidth],shaftDeviations:[-shaftWidth,0],clearance:[0,holeWidth+shaftWidth]};
+ const holeHigh=d+holeWidth/1000,shaftLow=d-shaftWidth/1000,maximumClearance=holeWidth+shaftWidth;
+ if(![holeHigh,shaftLow,maximumClearance].every(Number.isFinite)||shaftLow<=0||holeHigh<=d||shaftLow>=d)throw Error('Widths are outside representable dimensional range');
+ return {hole:[d,holeHigh],shaft:[shaftLow,d],holeDeviations:[0,holeWidth],shaftDeviations:[-shaftWidth,0],clearance:[0,maximumClearance]};
 }
 /** NBS Technologic Paper 334 (Petrenko, 1926), section XII (1).
  * Historical ball/cone experiment only, not modern HBW, HRBW or ASTM E140.
