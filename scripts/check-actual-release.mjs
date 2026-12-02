@@ -19,6 +19,7 @@ try {
   assert.equal(h.includes('rel="canonical"'),row.indexApproved,row.path);
   if(row.indexApproved)assert.ok(h.includes('rel="canonical" href="'+cfg.origin+row.path+'"'),row.path);
   assert.ok(!/adsbygoogle|googlesyndication/.test(h),row.path);
+  if(h.includes('data-tool='))assert.ok(/id="results" aria-live="polite"><div class="result">/.test(h),row.path+' default result');
  }
  const status=JSON.parse(read('release-status.json'));
  assert.equal(status.tools,32);assert.equal(status.adsEnabled,false);

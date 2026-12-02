@@ -25,7 +25,7 @@ try {
    const scores=Object.fromEntries(Object.entries(report.categories).map(([k,v])=>[k,v.score===null?null:Math.round(v.score*100)]));
    const target=formFactor==='mobile'?90:95;
    const meetsTarget=typeof scores.performance==='number'&&scores.performance>=target;
-   results.push({path:p,formFactor,scores,target,meetsTarget,lcpMs:report.audits['largest-contentful-paint']?.numericValue??null,cls:report.audits['cumulative-layout-shift']?.numericValue??null,tbtMs:report.audits['total-blocking-time']?.numericValue??null});
+   results.push({path:p,formFactor,scores,target,meetsTarget,lcpMs:report.audits['largest-contentful-paint']?.numericValue??null,cls:report.audits['cumulative-layout-shift']?.numericValue??null,tbtMs:report.audits['total-blocking-time']?.numericValue??null,layoutShiftElements:report.audits['layout-shift-elements']?.details?.items?.slice(0,8).map(x=>({selector:x.node?.selector??null,score:x.score??null}))??[]});
   }
  }
  const report={scope:'local production HTML and assets on GitHub runner; not field CWV or physical-device testing',results,allPerformanceTargetsMet:results.every(x=>x.meetsTarget)};
