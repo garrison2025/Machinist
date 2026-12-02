@@ -46,3 +46,5 @@ table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;text
 @media(max-width:800px){.site-header .global-search,.site-header .nav-toggle,.site-header .theme-toggle{min-width:44px;min-height:44px;justify-content:center}.segmented button,.favorite-button,.shelf-row button,.mode-shortcuts button{min-height:44px;min-width:44px}.shelf-row a{display:flex;align-items:center;min-height:44px}.nav-links a{min-height:44px;display:flex;align-items:center}}
 
 .calibration-pairs{grid-column:1/-1}.calibration-pairs textarea{display:block;width:100%;min-height:100px;resize:vertical;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:10px;margin-top:5px}@media(max-width:800px){.calibration-pairs textarea{font-size:16px}}
+
+@media(max-width:800px){.site-header .global-search,.site-header .nav-toggle,.site-header .theme-toggle{box-sizing:border-box;flex:0 0 45px;width:45px;height:45px;min-width:45px;min-height:45px;padding:6px}footer>a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;margin:2px 4px;padding:4px 6px}}
