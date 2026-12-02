@@ -1,4 +1,18 @@
-# Machinist Tools — V2.2 implementation preview
+# Machining Desk — machining calculators and thread reference
+
+Production: https://machiningdesk.com/ · Contact: contact@machiningdesk.com
+
+Static Node 22 build, Cloudflare Pages project `machinist`, production branch `main`, build `npm run build`, output `dist`. 32 tool routes and 114 candidate routes. No paid runtime dependencies, accounts or external calculation API. Run `npm test` and `npm run build` locally; see GitHub Actions for browser, production fixture, resource budget and live HTTP checks.
+
+## Release scope
+Cloudflare main selects production only with explicit approval in `data/release-config.json`. This file is the source of truth for indexable routes. Other candidates and all preview builds remain noindex. Basic and independently bounded modes are available; three standard-dependent tools do not claim complete standard lookups. No ads enabled. Unapproved class, fit and hardness tables are excluded from production assets. No numerical certification or blanket commercial reuse permission is claimed.
+
+Latest verified production baseline: commit `78a3b64`, [live checks](https://github.com/garrison2025/Machinist/actions/runs/46776227944/job/143102319616), December 2, 2026. Check live `/build-id.json` for current version. A passed build or bot simulation is not actual search indexing.
+
+## Maintenance and evidence
+One GitHub Actions monthly schedule, UTC 03:17 on day 8; no Workers or external scheduler. See [production closeout](docs/production-closeout.md), [SEO/GEO acceptance](docs/seo-geo-acceptance.md), and [December release review](docs/december-release-review.md). Browser emulation is not physical-device acceptance. Controlled US SERPs, complete standard rights, actual competitor interaction, approved ads/CMP, mailbox delivery, search-console ownership and live rollback require independent evidence.
+
+## Historical implementation notes
 
 Build: Node 22, `npm test`, `npm run build`. Cloudflare Pages: production branch main, command npm run build, output dist. No paid dependency. Preview intentionally noindex and ad-free. 32 routes, 29 basic/limited/formula modes and three blocked data-dependent tools. This is not a production-complete release: full unit/mode/visualization, independent source/standard permissions, 114 route review, 22 high-value page implementation, browser/competitor tests, actual ad isolation and domain/production indexing remain pending. The public repository contains derived candidate route/SEO briefs only, not the proprietary raw Semrush report. Do not enable indexing or ads before documented acceptance. Monthly GitHub validation is scheduled; no external scheduler.
 
@@ -32,6 +46,6 @@ V3.9: ACME ideal geometry, seven selected BSP basic dimensions, fractional-inch 
 
 V4.0: existing 22 Unified sizes now have class 2/3 pitch diameter references, 15 hole/shaft classes, separate soft-steel HRB/HV/HBS interpolation. No route expansion or runtime dependency. Reference rights and actual production domain/ads remain unapproved; direct HRB/HRC and full standard limits not asserted.
 
-Current 2026-12-01: independent limited public calculations, rights isolation in both public profiles, explicit candidate reviews and local reference exports; no complete automatic standard tables. Formal origin, indexing, live ads and remaining external acceptance still pending. See docs/final-release-readiness.md.
+Historical status before the custom-domain release (2026-12-01): independent limited public calculations, rights isolation in both public profiles, explicit candidate reviews and local reference exports; no complete automatic standard tables. Formal origin, indexing, live ads and remaining external acceptance still pending. See docs/final-release-readiness.md.
 
 SEO/GEO policy and release checks: [docs/seo-geo-acceptance.md](docs/seo-geo-acceptance.md). Preview stays noindex; production requires the confirmed custom domain and explicit route approvals.
