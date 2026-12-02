@@ -1,0 +1,27 @@
+name: One-off DNS and rollback readiness
+on:
+  push:
+    branches: [audit/one-off-dns-rollback-readiness-dec02]
+permissions:
+  contents: read
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '22'
+      - name: DNS and public endpoint checks
+        run: node scripts/one-off-dns.mjs
+      - name: Rebuild last known good release and verify static rollback readiness
+        run: |
+          git worktree add --detach /tmp/machinist-previous 595219ecab049ac9e0aefe828d1fa08a1ee0e862
+          cd /tmp/machinist-previous
+          npm test > /tmp/rollback-tests.log
+          tail -n 12 /tmp/rollback-tests.log
+          node scripts/check-actual-release.mjs
+          echo "ROLLBACK_REBUILD: old commit successfully rebuilt; no Cloudflare production rollback performed"

@@ -1,0 +1,5 @@
+import {resolveMx,resolveTxt,resolveNs} from 'node:dns/promises';
+const domain='machiningdesk.com',dns={domain,scope:'public routing only, not mailbox receipt'};
+for(const [key,fn] of [['mx',()=>resolveMx(domain)],['spf',async()=> (await resolveTxt(domain)).flat().filter(x=>x.startsWith('v=spf1'))],['dmarc',async()=> (await resolveTxt('_dmarc.'+domain)).flat().filter(x=>x.startsWith('v=DMARC1'))],['ns',()=>resolveNs(domain)]]){try{dns[key]=await fn()}catch(e){dns[key]={error:e.code||e.message}}}
+console.log('MAIL_DNS '+JSON.stringify(dns));
+for(const p of ['/build-id.json','/ads.txt','/sitemap.xml']){try{const r=await fetch('https://'+domain+p,{signal:AbortSignal.timeout(10000)});const body=await r.text();console.log('PUBLIC_ENDPOINT '+JSON.stringify({path:p,status:r.status,type:r.headers.get('content-type'),body:p==='/build-id.json'?body.slice(0,250):undefined,googleSellerRecord:p==='/ads.txt'&&/^google\.com,\s*pub-\d{16},\s*DIRECT,\s*f08c47fec0942fa0$/m.test(body)}));}catch(e){console.log('PUBLIC_ENDPOINT '+JSON.stringify({path:p,error:e.message}));}}
