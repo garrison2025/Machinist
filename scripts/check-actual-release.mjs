@@ -38,6 +38,8 @@ try {
  const review=JSON.parse(fs.readFileSync('data/remaining-route-review.json','utf8'));assert.equal(review.length,58);
  for(const r of review){assert.equal(approved.has(r.path),r.decision==='approve-bounded',r.path);if(approved.has(r.path))assert.ok(read(path.join(r.path,'index.html')).includes('data-remaining-scope'),r.path);}
  for(const row of coverage)assert.ok(read(path.join(row.path,'index.html')).includes('name="machining-build"'),row.path);
+ for(const p of ['/guides/','/threads/whitworth/']){assert.ok(approved.has(p));assert.ok(read(path.join(p,'index.html')).includes('data-closeout-guide'));}
+ for(const p of ['/threads/bspp/','/threads/1-2-10-acme-2g/'])assert.ok(!approved.has(p));
  const home=read('index.html');assert.ok(home.includes(assets.prefix+'home.mjs')&&!home.includes(assets.prefix+'app.mjs'));
  assert.ok(!read(assets.prefix+'home.mjs').includes("engine.mjs"));
  const status=JSON.parse(read('release-status.json'));

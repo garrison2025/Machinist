@@ -35,8 +35,18 @@
   {
     "path": "/guides/",
     "keyword": "—",
-    "decision": "retain-noindex",
-    "reason": "Thin directory placeholder; no distinct reviewed guide content."
+    "decision": "approve-bounded",
+    "scope": "Original drawing interpretation and worked machining mathematics, not manufacturing settings or normative tables.",
+    "sources": [
+      "https://www.sandvik.coromant.com/en-gb/knowledge/machining-formulas-definitions/milling-formulas-definitions",
+      "https://www.iso.org/standard/33777.html",
+      "https://www.asme.org/codes-standards/about-standards/technology-highlights/product-standardization-and-specifications",
+      "https://www.nist.gov/publications/nist-recommended-practice-guide-rockwell-hardness-measurement-metallic-materials"
+    ],
+    "markers": [
+      "data-closeout-guide"
+    ],
+    "standardTableApproved": false
   },
   {
     "path": "/privacy/",
@@ -893,8 +903,16 @@
   {
     "path": "/threads/whitworth/",
     "keyword": "whitworth threading",
-    "decision": "retain-noindex",
-    "reason": "Family-specific nominal and class data not fully reviewed."
+    "decision": "approve-bounded",
+    "scope": "55-degree profile and BSW/BSF/BSP identification, pitch conversion example; no class limits or full size table.",
+    "sources": [
+      "https://www.jrcengineering.com/articles/whitworth-and-other-british-threads/",
+      "https://www.britishmetrix.com/images/pdf/technical/bswstd_1.htm"
+    ],
+    "markers": [
+      "data-closeout-guide"
+    ],
+    "standardTableApproved": false
   },
   {
     "path": "/tools/iso-fits-calculator/",

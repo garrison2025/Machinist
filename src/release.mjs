@@ -26,6 +26,7 @@ export function assertRouteGates(release,routes,specs){
   if(r?.gate==='PENDING_NOMINAL_SCOPE_RELEASE'&&!['/threads/4-40-unc/','/threads/6-32-unc/','/threads/8-32-unc/','/threads/10-32-unf/','/threads/1-2-20-unf/','/threads/3-4-16-unf/'].includes(p))throw Error('Nominal scope has no specific review: '+p);
   const scoped=r?.gate==='PENDING_INDEPENDENT_SCOPE_RELEASE'&&independentScopePaths.includes(p);
   const basic=r?.gate==='REVIEWED_BASIC_SCOPE'&&reviewedBasicPaths.includes(p);
-  if(!r||(!scoped&&!basic&&!['PENDING_BUILD_AND_RELEASE_TESTS','PENDING_NOMINAL_SCOPE_RELEASE'].includes(r.gate))||(s?.mode==='blocked'&&!scoped))throw Error('Unresolved route gate: '+p);
+  const closeout=r?.gate==='REVIEWED_CLOSEOUT_SCOPE'&&['/guides/','/threads/whitworth/'].includes(p);
+  if(!r||(!scoped&&!basic&&!closeout&&!['PENDING_BUILD_AND_RELEASE_TESTS','PENDING_NOMINAL_SCOPE_RELEASE'].includes(r.gate))||(s?.mode==='blocked'&&!scoped))throw Error('Unresolved route gate: '+p);
  }
 }

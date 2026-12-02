@@ -22,3 +22,7 @@ ASME catalog https://www.asme.org/codes-standards/find-codes-standards?designato
 15. Monthly maintenance: existing schedule 17 3 8 * * UTC; report source manual-review flags; GitHub Actions notifications and actual scheduled trigger not verified. Native failure notification depends on account settings; no new scheduler.
 
 CI and deployment must be verified against the new commit; this file records scope, not a successful execution claim.
+
+## Follow-up source review
+The MIT candidate chenzefeng09/iso-286-fits README explicitly licenses the wrapper code, not the tabulated standard values; no data imported. Official ISO rights policy https://www.iso.org/copyright.html. NIST Rockwell guide SP 960-5 notes lack of general accurate cross-scale conversion. DLA H28 section 7 directory accessible by search but full source not retrieved. Machining Doctor #6-32 workpiece upper PD 0.1205 and Walden formula calculator 1-8 lower PD 0.9100 provide public comparison, not current standard certification. No numeric production standard changes.
+Two previously held pages now approved for bounded descriptive scope: /guides/ and /threads/whitworth/. 107 approved, 114 routes, 32 tools; the ACME 2G and BSPP pages remain noindex. No new runtime dependencies.

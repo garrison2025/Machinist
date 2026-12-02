@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 const read=p=>JSON.parse(fs.readFileSync('data/'+p+'.json','utf8'));
 const cfg=read('release-config'),approved=new Set(cfg.approvedRoutes),routes=read('route-candidates'),routeMap=new Map(routes.map(r=>[r.path,r]));
 const keywords=read('high-value-keywords').records,search=read('final-keyword-evidence').records,triage=read('keyword-content-triage').records,fixtures=read('competitor-acceptance-fixtures'),review=read('remaining-route-review');
-assert.equal(routes.length,114);assert.equal(approved.size,105);assert.equal(review.length,58);assert.equal(fixtures.length,32);
+assert.equal(routes.length,114);assert.equal(approved.size,107);assert.equal(review.length,58);assert.equal(fixtures.length,32);
 assert.ok(review.every(r=>approved.has(r.path)===(r.decision==='approve-bounded')));
 const priority=keywords.map(k=>{
  const evidence=search.find(x=>x.keyword===k.keyword);
@@ -18,4 +18,4 @@ assert.equal(mapped.length,598);
 const toolEvidence=fixtures.map(x=>({path:x.path,id:x.id,indexApproved:approved.has(x.path),arithmeticFixture:x.fixture,comparisonSources:x.comparisonSources,fixtureVerifiedByExistingTests:x.fixtureVerifiedByExistingTests,competitorInteractionVerified:x.competitorInteractionVerified,realDeviceVerified:x.realDeviceVerified}));
 assert.ok(toolEvidence.every(x=>x.indexApproved));
 const report={generatedAt:new Date().toISOString(),commit:process.env.GITHUB_SHA??null,origin:cfg.origin,approvedPages:approved.size,candidateRoutes:routes.length,priorityPhrases:priority,originalMappedQueries:mapped,tools:toolEvidence,heldRoutes:routes.filter(r=>!approved.has(r.path)).map(r=>({path:r.path,reason:review.find(x=>x.path===r.path)?.reason??null})),notes:['Current route approval derived from release-config, never inferred from historical evidence flags.','Index approval does not establish real indexing, rankings, competitor interaction, standard accuracy or physical device coverage.','Evidence stays in CI artifact, not public search pages.']};
-fs.mkdirSync('artifacts',{recursive:true});fs.writeFileSync('artifacts/current-release-evidence.json',JSON.stringify(report,null,2)+'\n');console.log('Current release evidence: 105 index-approved pages; 52 mapped priority phrases / 22 target pages; 598 original mapped query records; 32 tool fixtures. No new US ranks or competitor interaction claimed.');
+fs.mkdirSync('artifacts',{recursive:true});fs.writeFileSync('artifacts/current-release-evidence.json',JSON.stringify(report,null,2)+'\n');console.log('Current release evidence: 107 index-approved pages; 52 mapped priority phrases / 22 target pages; 598 original mapped query records; 32 tool fixtures. No new US ranks or competitor interaction claimed.');
