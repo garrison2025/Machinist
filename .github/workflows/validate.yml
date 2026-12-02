@@ -20,6 +20,7 @@ jobs:
       - run: node scripts/check-preview.mjs
       - run: node scripts/check-production.mjs
       - run: node scripts/check-budgets.mjs
+      - run: node scripts/check-actual-release.mjs
       - name: Install pinned browser test dependency and audit lock
         run: |
           npm install --save-dev --save-exact --ignore-scripts --package-lock=true playwright@1.65.1
@@ -54,7 +55,7 @@ jobs:
         if: always()
         run: |
           if [ "$GITHUB_EVENT_NAME" = push ]; then
-            node scripts/monthly-live-audit.mjs
+            node scripts/monthly-live-audit.mjs --strict
           else
             node scripts/monthly-live-audit.mjs --strict
           fi
@@ -62,7 +63,7 @@ jobs:
         if: always()
         run: |
           if [ "$GITHUB_EVENT_NAME" = push ]; then
-            node scripts/check-live-seo.mjs
+            node scripts/check-live-seo.mjs --strict
           else
             node scripts/check-live-seo.mjs --strict
           fi

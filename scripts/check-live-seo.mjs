@@ -17,5 +17,19 @@ const guideRows=await Promise.all(searchContent.map(async item=>{
  if(!ok)issues.push(item.path+' search content response mismatch');
  return {path:item.path,status:r.status??null,guideOk,descriptionOk,canonicalOk,ok};
 }));
-const report={origin,profile:production?'production':'preview',currentCommit:sha,expectedCommit:process.env.GITHUB_SHA||null,versionMatches:!!sha&&sha===process.env.GITHUB_SHA,requestCount:rows.length,rows,guideRows,issues,notes:['User-agent response simulation only; does not verify crawler IP allowlists or actual indexing.','robots check targets this site’s simple generated allow policy, not arbitrary robots syntax.','No search rank or AI citation claim. Preview stays noindex.']};
+// Audit every existing planned route with a normal user agent; bot simulation remains targeted.
+const candidatePaths=JSON.parse(fs.readFileSync('data/route-candidates.json','utf8')).map(x=>x.path);
+const routeRows=[];
+for(let i=0;i<candidatePaths.length;i+=8){
+ const batch=await Promise.all(candidatePaths.slice(i,i+8).map(async p=>{
+  const r=await get(p,bots[0]),html=r.body||'',meta=metadata(html),index=approved.has(p);
+  const tag=html.match(/<meta name="robots" content="([^"]*)"/)?.[1]||null,canonical=html.match(/<link rel="canonical" href="([^"]*)"/)?.[1]||null;
+  const noindexHeader=/\bnoindex\b/i.test(r.header||'');
+  const ok=r.status===200&&r.url===origin+p&&!!meta.h1&&!!meta.description&&(index?tag==='index,follow'&&!noindexHeader&&canonical===origin+p:tag?.includes('noindex')===true&&!canonical);
+  return {path:p,status:r.status??null,indexApproved:index,ok,error:r.error??null};
+ }));
+ routeRows.push(...batch);
+}
+for(const row of routeRows)if(!row.ok)issues.push(row.path+' route response/index policy mismatch');
+const report={origin,profile:production?'production':'preview',currentCommit:sha,expectedCommit:process.env.GITHUB_SHA||null,versionMatches:!!sha&&sha===process.env.GITHUB_SHA,requestCount:rows.length,rows,guideRows,routeRows,issues,notes:['User-agent response simulation only; does not verify crawler IP allowlists or actual indexing.','robots check targets this site’s simple generated allow policy, not arbitrary robots syntax.','No search rank or AI citation claim. Preview stays noindex.']};
 fs.mkdirSync('artifacts',{recursive:true});fs.writeFileSync('artifacts/live-seo-geo.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report,null,2));if(strict&&(issues.length||!report.versionMatches))process.exitCode=1;

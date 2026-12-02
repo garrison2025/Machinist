@@ -6,16 +6,21 @@
     "/about/",
     "/contact/",
     "/fits/",
+    "/fits/h6/",
+    "/fits/h7/",
+    "/fits/h8/",
     "/methodology/",
     "/reference/concentricity/",
     "/sources/",
     "/threads/",
     "/threads/1-2-20-unf/",
+    "/threads/1-4-bspt/",
     "/threads/10-32-unf/",
     "/threads/3-4-16-unf/",
     "/threads/4-40-unc/",
     "/threads/6-32-unc/",
     "/threads/8-32-unc/",
+    "/threads/acme/",
     "/threads/buttress/",
     "/threads/metric/",
     "/threads/npt/",
@@ -53,5 +58,5 @@
     "/tools/unf-thread-calculator/"
   ],
   "adsEnabled": false,
-  "reason": "Publish independently verified calculations, reviewed nominal thread dimensions, bounded fit examples and site navigation. Hold unapproved standard lookups and unreviewed reference pages. Approve three independently sourced descriptive references (legacy concentricity, UNEF nominal examples, B1.9 basic buttress profile); no new normative limits."
+  "reason": "Publish independently verified calculations, reviewed nominal thread dimensions, bounded fit examples and site navigation. Hold unapproved standard lookups and unreviewed reference pages. Approve three independently sourced descriptive references (legacy concentricity, UNEF nominal examples, B1.9 basic buttress profile); no new normative limits. Approve five limited reference pages with isolated corroborated facts and original calculations; no complete standard table or inspection claim."
 }

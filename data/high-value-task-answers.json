@@ -30,7 +30,7 @@
   {
     "path": "/fits/h6/",
     "scope": "standard-limited",
-    "answer": "H6 denotes a hole tolerance position with zero lower deviation; h6 denotes a shaft with zero upper deviation. IT6 width depends on nominal diameter. Use the independent estimate or enter the controlled width.",
+    "answer": "H6 denotes a hole with zero lower deviation; h6 denotes a shaft with zero upper deviation. At 25 mm the isolated grade width is 13 µm: hole 25.000–25.013 mm and shaft 24.987–25.000 mm. For other sizes use the independent estimate or enter the controlled width; this is not a full ISO table.",
     "aliases": [
       "h6 tolerance"
     ]
@@ -47,7 +47,7 @@
   {
     "path": "/fits/h7/",
     "scope": "standard-limited",
-    "answer": "H7 and h7 designate hole and shaft tolerance positions. For the 25 mm worked H7 example, the hole spans 25.000–25.021 mm. The general formula estimates width; use a controlled table for exact limits.",
+    "answer": "H7 denotes a hole with zero lower deviation; h7 denotes a shaft with zero upper deviation. At 25 mm the isolated grade width is 21 µm: hole 25.000–25.021 mm and shaft 24.979–25.000 mm. For other sizes use the independent estimate or enter the controlled width; this is not a full ISO table.",
     "aliases": [
       "h7 hole tolerance",
       "h7 tolerance",
@@ -76,7 +76,7 @@
   {
     "path": "/fits/h8/",
     "scope": "standard-limited",
-    "answer": "H8 is a hole position with zero lower deviation; h8 is a shaft position with zero upper deviation. IT8 width depends on size. The independent formula is an estimate, not an ISO table.",
+    "answer": "H8 denotes a hole with zero lower deviation; h8 denotes a shaft with zero upper deviation. At 25 mm the isolated grade width is 33 µm: hole 25.000–25.033 mm and shaft 24.967–25.000 mm. For other sizes use the independent estimate or enter the controlled width; this is not a full ISO table.",
     "aliases": [
       "tolerance h8"
     ]
