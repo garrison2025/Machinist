@@ -5,7 +5,10 @@ await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));const base='htt
 const browser=await chromium.launch({headless:true});let checked=0,advanced=0;fs.mkdirSync('artifacts',{recursive:true});
 try{
 for(const viewport of [{width:1440,height:960},{width:390,height:844}]){const context=await browser.newContext({viewport});const page=await context.newPage();const errors=[],external=[];page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>{if(!r.url().startsWith(base+'/')&&!r.url().startsWith('data:')&&!r.url().startsWith('blob:'))external.push(r.url())});
-await page.goto(base+'/');assert.ok(await page.locator('.home-hero').isVisible());await page.locator('.global-search').click();await page.locator('#quick-query').fill('6-32');assert.ok(await page.locator('#quick-find a[href="/threads/6-32-unc/"]').isVisible());await page.keyboard.press('Escape');await page.locator('#quick-find').waitFor({state:'hidden'});
+const homeRequests=[];const observeHome=r=>homeRequests.push(r.url());page.on('request',observeHome);
+await page.goto(base+'/');assert.ok(await page.locator('.home-hero').isVisible());await page.locator('#personal-tools .shelf-group').first().waitFor();page.off('request',observeHome);
+assert.ok(homeRequests.some(u=>u.endsWith('/assets/home.mjs')));
+assert.ok(!homeRequests.some(u=>/\/(?:app|engine|advanced|controls|engineering-reference-ui|fit-ui)\.mjs$/.test(u)),'homepage must not load calculator modules');await page.locator('.global-search').click();await page.locator('#quick-query').fill('6-32');assert.ok(await page.locator('#quick-find a[href="/threads/6-32-unc/"]').isVisible());await page.keyboard.press('Escape');await page.locator('#quick-find').waitFor({state:'hidden'});
 for(const query of ['#6-32','M10x1.5','M10 x 1.5']){
  await page.locator('#search').fill(query);
  const path=query.startsWith('#')?'/threads/6-32-unc/':'/threads/m10/';
