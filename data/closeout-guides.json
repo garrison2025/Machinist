@@ -1,0 +1,150 @@
+[
+  {
+    "path": "/guides/",
+    "title": "Practical machining calculation guide",
+    "sections": [
+      [
+        "Read a drawing before calculating",
+        "Record the thread family, internal or external feature, nominal size, pitch, class, engagement and named edition. Basic dimensions describe ideal geometry; acceptance limits must come from the controlled drawing or applicable standard."
+      ],
+      [
+        "Calculate spindle speed and feed",
+        "For an effective diameter of 10 mm and cutting speed of 100 m/min, n = 1000 × 100 / (π × 10) = 3183.10 rpm. With four effective teeth and 0.05 mm per tooth, feed is 636.62 mm/min. These are mathematical examples, not recommended machine settings."
+      ],
+      [
+        "Calculate fit from actual limits",
+        "For a hole of 25.000–25.021 mm and shaft of 24.980–24.993 mm, minimum clearance is 0.007 mm and maximum clearance is 0.041 mm. If the interval crosses zero, either clearance or interference is possible. Use the drawing to establish the intended fit."
+      ],
+      [
+        "Check pipe threads and hardness",
+        "Identify the taper datum and distinguish nominal pipe designation from outside diameter. Hardness comparisons require the same material and applicable test method; user-supplied calibration must not be extrapolated."
+      ]
+    ],
+    "links": [
+      [
+        "/tools/speeds-and-feeds-calculator/",
+        "Speeds and feeds"
+      ],
+      [
+        "/tools/clearance-fit-calculator/",
+        "Clearance from limits"
+      ],
+      [
+        "/tools/npt-thread-calculator/",
+        "NPT taper geometry"
+      ],
+      [
+        "/tools/hardness-conversion-calculator/",
+        "Hardness calibration"
+      ],
+      [
+        "https://www.sandvik.coromant.com/en-gb/knowledge/machining-formulas-definitions/milling-formulas-definitions",
+        "Sandvik machining formulas"
+      ]
+    ]
+  },
+  {
+    "path": "/threads/1-2-10-acme-2g/",
+    "title": "1/2-10 ACME 2G: how to interpret the designation",
+    "sections": [
+      [
+        "Nominal size and pitch",
+        "Nominal diameter is 0.500 in (12.7 mm). Ten threads per inch gives axial pitch 0.100 in (2.54 mm). The ideal ACME included angle is 29 degrees; it is not a 60-degree Unified thread."
+      ],
+      [
+        "Lead and measurement",
+        "For a single-start thread the lead is 0.100 in per turn. Confirm the actual start count before using lead; multi-start lead equals pitch times starts. For measurement over wires use a method applicable to the actual thread and lead."
+      ],
+      [
+        "What class 2G does not tell you by itself",
+        "Class limits depend on the applicable ASME B1.5 rules and feature type. This page does not supply an approved class 2G limit table, undersize compensation, or gage acceptance. Obtain the controlled values before inspection."
+      ]
+    ],
+    "links": [
+      [
+        "/threads/acme/",
+        "ACME profile and geometry"
+      ],
+      [
+        "/tools/thread-calculator/",
+        "Thread geometry workbench"
+      ],
+      [
+        "https://www.asme.org/codes-standards/find-codes-standards/b1-5-acme-screw-threads/1997/pdf",
+        "ASME B1.5 scope"
+      ]
+    ]
+  },
+  {
+    "path": "/threads/bspp/",
+    "title": "BSPP identification and practical comparison",
+    "sections": [
+      [
+        "G versus R and NPT",
+        "G designates parallel threads under ISO 228-1; R denotes external taper under ISO 7-1. ISO 228-1 threads are not intended to create a pressure-tight joint on the threads themselves. Determine the actual sealing arrangement from the fitting documentation."
+      ],
+      [
+        "Measure pitch and diameter separately",
+        "For the nominal G 1/4 example, 19 TPI corresponds to 25.4/19 = 1.336842 mm pitch. The nominal 1/4 designation does not mean a 6.35 mm outside diameter. Do not substitute 1/4-18 NPT based on nominal size."
+      ],
+      [
+        "Coverage",
+        "The selected nominal size reference above is not a comprehensive ISO 228-1 chart. Class limits and pressure suitability must be obtained from applicable controlled references."
+      ]
+    ],
+    "links": [
+      [
+        "/threads/1-4-bspp/",
+        "G 1/4 example"
+      ],
+      [
+        "/threads/bsp/",
+        "BSP family comparison"
+      ],
+      [
+        "https://www.iso.org/standard/33777.html",
+        "ISO 228-1 scope"
+      ],
+      [
+        "https://www.iso.org/standard/20819.html",
+        "ISO 7-1 scope"
+      ]
+    ]
+  },
+  {
+    "path": "/threads/whitworth/",
+    "title": "Whitworth thread identification checklist",
+    "sections": [
+      [
+        "Profile versus series",
+        "The Whitworth profile has a 55-degree included angle and rounded crests and roots. BSW and BSF are distinct fastening series; BSP is a pipe-thread family. Sharing the profile angle does not make two threads interchangeable."
+      ],
+      [
+        "Measure before selecting a series",
+        "Measure outside diameter and pitch independently, determine parallel or tapered geometry, and identify the designation from the drawing. Example: a measured pitch of 1.27 mm corresponds to 20 TPI, but this alone cannot identify the series."
+      ],
+      [
+        "Limits of this reference",
+        "No comprehensive BSW/BSF nominal-size or tolerance table is approved here. A Unified 60-degree formula must not be used for Whitworth dimensions or acceptance."
+      ]
+    ],
+    "links": [
+      [
+        "/threads/bsp/",
+        "British pipe thread references"
+      ],
+      [
+        "/tools/inch-fraction-calculator/",
+        "Inch and metric conversion"
+      ],
+      [
+        "https://www.camcut-group.com/en-us/support/machine-shop-glossary/bsw-thread",
+        "Whitworth form reference"
+      ],
+      [
+        "https://www.trojansf.co.uk/technical/whitworth-threads",
+        "Manufacturer profile reference"
+      ]
+    ]
+  }
+]

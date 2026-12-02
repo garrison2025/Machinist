@@ -28,3 +28,11 @@ export function protectedPageHeaders(headers={}){
  const directives=new Map((headers['content-security-policy']||'').split(';').map(x=>x.trim().split(/\s+/)).filter(x=>x[0]).map(([k,...v])=>[k,v]));
  return Object.entries(required).every(([key,values])=>JSON.stringify(directives.get(key))===JSON.stringify(values))&&headers['referrer-policy']==='no-referrer'&&headers['x-content-type-options']==='nosniff'&&!directives.has('script-src-elem')&&!directives.has('script-src-attr');
 }
+
+/** Exact production readiness requires coherent ID, sitemap, manifest and sampled HTML. */
+export function deploymentSampleMatches({id,sitemap,pages,manifest},origin,approved,expected){
+ const prefix=manifest?.prefix;
+ if(id?.commit!==expected||id?.profile!=='production'||manifest?.commit!==expected||manifest?.profile!=='production'||typeof prefix!=='string'||!prefix.startsWith('/assets/')||!prefix.endsWith('/')||prefix.length!==33||!/^[a-f0-9]{24}$/.test(prefix.slice(8,-1)))return false;
+ if(!sitemapMatches(sitemap,origin,approved)||!sitemap.body.includes('<!-- machining-build: '+expected+' -->'))return false;
+ return Array.isArray(pages)&&pages.length>=3&&pages.every(p=>p.status===200&&p.finalUrl===origin+p.path&&p.body.includes('name="machining-build" content="'+expected+'"')&&p.body.includes(prefix));
+}
