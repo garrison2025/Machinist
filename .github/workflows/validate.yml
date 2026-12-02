@@ -30,6 +30,8 @@ jobs:
           npm audit --prefix ci/browser --audit-level=high
       - run: ./node_modules/.bin/playwright install --with-deps chromium firefox webkit
         timeout-minutes: 20
+      - name: Build actual production HTML for browser acceptance
+        run: RELEASE_PROFILE=production npm run build
       - run: node scripts/browser-smoke.mjs
       - run: node scripts/browser-compat.mjs
       - uses: actions/upload-artifact@v4

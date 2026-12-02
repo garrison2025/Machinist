@@ -42,6 +42,6 @@ try {
  const sitemap=read('sitemap.xml');
  assert.equal([...sitemap.matchAll(/<loc>/g)].length,approved.size);
  for(const p of approved)assert.ok(sitemap.includes('<loc>'+cfg.origin+p+'</loc>'),p);
- for(const g of [6,7,8]){const h=read('fits/h'+g+'/index.html');assert.ok(h.includes('data-isolated-grade-example'));assert.ok(h.includes('25 mm H'+g));}
+ for(const g of [6,7,8,9]){const h=read('fits/h'+g+'/index.html');assert.ok(h.includes('data-isolated-grade-example'));assert.ok(h.includes('25 mm H'+g));}
  console.log('Actual production release validated: '+coverage.length+' candidates, '+approved.size+' indexable, 32 tools, no ads or unapproved tables.');
 }finally{fs.rmSync(root,{recursive:true,force:true});}
