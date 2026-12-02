@@ -644,7 +644,7 @@
     "type": "规格候选",
     "keyword": "whitworth threading",
     "priority": "BASELINE",
-    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "gate": "PENDING_BUILD_AND_RELEASE_TESTS",
     "indexApproved": false
   },
   {

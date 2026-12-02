@@ -18,6 +18,10 @@
       [
         "Check pipe threads and hardness",
         "Identify the taper datum and distinguish nominal pipe designation from outside diameter. Hardness comparisons require the same material and applicable test method; user-supplied calibration must not be extrapolated."
+      ],
+      [
+        "Check units and uncertainty",
+        "Use the effective cutting diameter, not an unrelated shank diameter. Convert units before applying formulas. Treat displayed precision as a calculation detail rather than proof of measurement accuracy. Compare results with the controlled limits before using them for a shop decision."
       ]
     ],
     "links": [
@@ -40,6 +44,10 @@
       [
         "https://www.sandvik.coromant.com/en-gb/knowledge/machining-formulas-definitions/milling-formulas-definitions",
         "Sandvik machining formulas"
+      ],
+      [
+        "https://www.iso.org/standard/33777.html",
+        "ISO parallel pipe thread scope"
       ]
     ]
   },
@@ -138,12 +146,12 @@
         "Inch and metric conversion"
       ],
       [
-        "https://www.camcut-group.com/en-us/support/machine-shop-glossary/bsw-thread",
-        "Whitworth form reference"
+        "https://www.jrcengineering.com/articles/whitworth-and-other-british-threads/",
+        "British thread family comparison"
       ],
       [
-        "https://www.trojansf.co.uk/technical/whitworth-threads",
-        "Manufacturer profile reference"
+        "https://www.britishmetrix.com/images/pdf/technical/bswstd_1.htm",
+        "BSW reference (external chart)"
       ]
     ]
   }
