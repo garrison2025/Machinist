@@ -65,7 +65,7 @@
       ],
       [
         "What class 2G does not tell you by itself",
-        "Class limits depend on the applicable ASME B1.5 rules and feature type. This page does not supply an approved class 2G limit table, undersize compensation, or gage acceptance. Obtain the controlled values before inspection."
+        "Class limits depend on the applicable ASME B1.5 rules and feature type. The single-size manufacturer comparison below illustrates pitch diameter only. It is not a controlled 2G limit table or gage acceptance procedure. Obtain the drawing and applicable edition before inspection."
       ]
     ],
     "links": [
@@ -80,6 +80,18 @@
       [
         "https://www.asme.org/codes-standards/find-codes-standards/b1-5-acme-screw-threads/1997/pdf",
         "ASME B1.5 scope"
+      ],
+      [
+        "https://www.dependableacme.com/internal-and-external-thread-dimensions/",
+        "Manufacturer 2G comparison"
+      ],
+      [
+        "https://westportcorp.com/blogs/thread-plug-gages/external-acme-thread-general-purpose-size-chart",
+        "External pitch reference"
+      ],
+      [
+        "https://westportcorp.com/blogs/thread-plug-gages/internal-acme-thread-general-purpose-size-chart",
+        "Internal pitch reference"
       ]
     ]
   },
@@ -97,7 +109,7 @@
       ],
       [
         "Coverage",
-        "The selected nominal size reference above is not a comprehensive ISO 228-1 chart. Class limits and pressure suitability must be obtained from applicable controlled references."
+        "This selection covers ten common nominal G sizes from 1/16 through 2 inches. It is not a comprehensive ISO 228-1 chart. Class limits and pressure suitability must be obtained from applicable controlled references."
       ]
     ],
     "links": [
@@ -116,6 +128,14 @@
       [
         "https://www.iso.org/standard/20819.html",
         "ISO 7-1 scope"
+      ],
+      [
+        "https://amesweb.info/Screws/bspp-thread-chart-calculator.aspx",
+        "Independent basic geometry comparison"
+      ],
+      [
+        "https://tameson.com/pages/bsp-thread",
+        "Fitting supplier nominal dimensions"
       ]
     ]
   },
@@ -150,8 +170,8 @@
         "British thread family comparison"
       ],
       [
-        "https://www.britishmetrix.com/images/pdf/technical/bswstd_1.htm",
-        "BSW reference (external chart)"
+        "https://www.boltscience.com/pages/screw4.htm",
+        "Whitworth profile and BSF explanation"
       ]
     ]
   }

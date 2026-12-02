@@ -1,0 +1,44 @@
+{
+  "reviewDate": "2026-12-02",
+  "acme": {
+    "designation": "1/2-10 general-purpose 2G ACME",
+    "scope": "One isolated published manufacturer comparison, not normative class data. Engagement and edition are not independently confirmed.",
+    "externalPitch": [
+      0.4306,
+      0.4443
+    ],
+    "internalPitch": [
+      0.45,
+      0.4637
+    ],
+    "sources": [
+      "https://www.dependableacme.com/internal-and-external-thread-dimensions/",
+      "https://westportcorp.com/blogs/thread-plug-gages/external-acme-thread-general-purpose-size-chart",
+      "https://westportcorp.com/blogs/thread-plug-gages/internal-acme-thread-general-purpose-size-chart"
+    ]
+  },
+  "bsp": {
+    "scope": "Three nominal diameter and TPI facts only; derived basic profile, no class tolerances.",
+    "sizes": [
+      [
+        "1/16",
+        28,
+        7.723
+      ],
+      [
+        "1",
+        11,
+        33.249
+      ],
+      [
+        "2",
+        11,
+        59.614
+      ]
+    ],
+    "sources": [
+      "https://amesweb.info/Screws/bspp-thread-chart-calculator.aspx",
+      "https://tameson.com/pages/bsp-thread"
+    ]
+  }
+}

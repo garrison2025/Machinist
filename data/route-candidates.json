@@ -180,7 +180,7 @@
     "type": "规格候选",
     "keyword": "1/2-10 2g acme thread specs",
     "priority": "BASELINE",
-    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "gate": "REVIEWED_ISOLATED_REFERENCE",
     "indexApproved": false
   },
   {
@@ -492,7 +492,7 @@
     "type": "规格候选",
     "keyword": "bspp thread chart",
     "priority": "BASELINE",
-    "gate": "BLOCKED_DATA_AND_RIGHTS",
+    "gate": "REVIEWED_ISOLATED_REFERENCE",
     "indexApproved": false
   },
   {
