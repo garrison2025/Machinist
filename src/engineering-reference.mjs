@@ -179,26 +179,6 @@ export function researchVickersRockwell(scale,value,context){
  const hrc=scale==='HRC'?value:Math.log(value/111)/.0316,hv=scale==='HV'?value:111*Math.exp(.0316*hrc);
  return {HRC:Math.max(35,Math.min(50,hrc)),HV:hv};
 }
- // Selected individually cross-checked factual limits, not a comprehensive standards table.
- // Bossard 2025 p97 and ELESA+GANTER technical data / Fabdigit, normal engagement.
- export const metricCheckpoints=[
- {slug:'m6',name:'M6 × 1',d:6,p:1,externalMajor:[5.794,5.974],externalPitch:[5.212,5.324],internalMinor:[4.917,5.153],internalPitch:[5.350,5.500],engagement:[3,9]},
- {slug:'m8',name:'M8 × 1.25',d:8,p:1.25,externalMajor:[7.760,7.972],externalPitch:[7.042,7.160],internalMinor:[6.647,6.912],internalPitch:[7.188,7.348],engagement:[4,12]},
- {slug:'m10',name:'M10 × 1.5',d:10,p:1.5,externalMajor:[9.732,9.968],externalPitch:[8.862,8.994],internalMinor:[8.376,8.676],internalPitch:[9.026,9.206],engagement:[5,15]},
- {slug:'m12',name:'M12 × 1.75',d:12,p:1.75,externalMajor:[11.701,11.966],externalPitch:[10.679,10.829],internalMinor:[10.106,10.441],internalPitch:[10.863,11.063],engagement:[6,18]}
- ];
- export function metricClassCheckpoint(slug,engagement){
- const r=find(metricCheckpoints,slug);
- if(typeof engagement!=='number'||!Number.isFinite(engagement)||engagement<r.engagement[0]||engagement>r.engagement[1])throw Error('Select an engagement within the published reference interval');
- return r;
- }
- // Selected axial L1 working-gage limits only, ASME B1.20.1-2013 Table 9 notes b/d.
- // Do not use these axial dimensions to infer pitch-diameter, taper, lead or calibration limits.
- export function nptGageAxialCheckpoint(slug){
- const r=nptGeometry(slug),offset=slug==='2-1-2-npt'?.002:.001;
- return {nominal:r.l1,plugNotch:[r.l1-offset,r.l1],ringThickness:[r.l1,r.l1+offset]};
- }
-
 /** Measured two-station diameter slope; not standard taper acceptance. */
 export function measuredNptTaper(first,second,separation){
  if(![first,second,separation].every(x=>typeof x==='number'&&Number.isFinite(x)&&x>0&&x<=1e6))throw Error('Enter positive finite dimensions in the same unit, up to 1000000');
@@ -230,3 +210,23 @@ export function hardnessCalibration(text,value,direction){
  const i=pairs.findIndex(p=>p[source]>value),a=pairs[i-1],c=pairs[i],fraction=(value-a[source])/(c[source]-a[source]),result=a[target]+fraction*(c[target]-a[target]);
  return {value:result,from:a,to:c,exact:false,count:pairs.length};
 }
+
+ // Selected individually cross-checked factual limits, not a comprehensive standards table.
+ // Bossard 2025 p97 and ELESA+GANTER technical data / Fabdigit, normal engagement.
+ export const metricCheckpoints=[
+ {slug:'m6',name:'M6 × 1',d:6,p:1,externalMajor:[5.794,5.974],externalPitch:[5.212,5.324],internalMinor:[4.917,5.153],internalPitch:[5.350,5.500],engagement:[3,9]},
+ {slug:'m8',name:'M8 × 1.25',d:8,p:1.25,externalMajor:[7.760,7.972],externalPitch:[7.042,7.160],internalMinor:[6.647,6.912],internalPitch:[7.188,7.348],engagement:[4,12]},
+ {slug:'m10',name:'M10 × 1.5',d:10,p:1.5,externalMajor:[9.732,9.968],externalPitch:[8.862,8.994],internalMinor:[8.376,8.676],internalPitch:[9.026,9.206],engagement:[5,15]},
+ {slug:'m12',name:'M12 × 1.75',d:12,p:1.75,externalMajor:[11.701,11.966],externalPitch:[10.679,10.829],internalMinor:[10.106,10.441],internalPitch:[10.863,11.063],engagement:[6,18]}
+ ];
+ export function metricClassCheckpoint(slug,engagement){
+ const r=find(metricCheckpoints,slug);
+ if(typeof engagement!=='number'||!Number.isFinite(engagement)||engagement<r.engagement[0]||engagement>r.engagement[1])throw Error('Select an engagement within the published reference interval');
+ return r;
+ }
+ // Selected axial L1 working-gage limits only, ASME B1.20.1-2013 Table 9 notes b/d.
+ // Do not use these axial dimensions to infer pitch-diameter, taper, lead or calibration limits.
+ export function nptGageAxialCheckpoint(slug){
+ const r=nptGeometry(slug),offset=slug==='2-1-2-npt'?.002:.001;
+ return {nominal:r.l1,plugNotch:[r.l1-offset,r.l1],ringThickness:[r.l1,r.l1+offset]};
+ }

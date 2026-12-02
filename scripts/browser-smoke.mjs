@@ -5,7 +5,7 @@ await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));const base='htt
 const browser=await chromium.launch({headless:true});let checked=0,advanced=0;fs.mkdirSync('artifacts',{recursive:true});
 try{
 for(const viewport of [{width:1440,height:960},{width:390,height:844}]){const context=await browser.newContext({viewport});const page=await context.newPage();const errors=[],external=[];page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>{if(!r.url().startsWith(base+'/')&&!r.url().startsWith('data:')&&!r.url().startsWith('blob:'))external.push(r.url())});
-const gotoReady=async url=>{const response=await page.goto(url);await page.locator('html[data-app-ready=true]').waitFor();return response;};
+const gotoReady=async url=>{const response=await page.goto(url);try{await page.locator('html[data-app-ready=true]').waitFor();}catch(e){throw Error('Application initialization failed at '+url+'; page errors: '+JSON.stringify(errors),{cause:e});}return response;};
 const homeRequests=[];const observeHome=r=>homeRequests.push(r.url());page.on('request',observeHome);
 await gotoReady(base+'/');assert.ok(await page.locator('.home-hero').isVisible());await page.locator('#personal-tools .shelf-group').first().waitFor();page.off('request',observeHome);
 assert.ok(homeRequests.some(u=>u.endsWith(assetPrefix+'home.mjs')));assert.ok(homeRequests.filter(u=>u.includes('/assets/')).every(u=>u.startsWith(base+assetPrefix)));

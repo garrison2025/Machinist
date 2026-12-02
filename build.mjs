@@ -18,6 +18,7 @@ const publishPendingTables=false;
 if(!publishPendingTables){
  const asset=output+'/assets/engineering-reference.mjs',code=fs.readFileSync(asset,'utf8'),marker=" // Selected individually cross-checked factual limits, not a comprehensive standards table.";
  const cut=code.indexOf(marker);if(cut<0)throw Error('Preview reference boundary missing');
+ for(const name of ['measuredNptTaper','shaftFromClearance','hardnessCalibration'])if(!code.slice(0,cut).includes('export function '+name+'('))throw Error('Public function outside data-exclusion boundary: '+name);
  fs.writeFileSync(asset,code.slice(0,cut)+"\nexport const metricCheckpoints=[];\nexport function metricClassCheckpoint(){throw Error('Reference not approved for production')}\nexport function nptGageAxialCheckpoint(){throw Error('Reference not approved for production')}\n");
 }
 if(!publishPendingTables){

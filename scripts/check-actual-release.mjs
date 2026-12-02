@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 import path from 'node:path';
 import os from 'node:os';
+import {pathToFileURL} from 'node:url';
 import {spawnSync} from 'node:child_process';
 import assert from 'node:assert/strict';
 const cfg=JSON.parse(fs.readFileSync('data/release-config.json','utf8'));
@@ -15,6 +16,14 @@ try {
  const assets=JSON.parse(read('asset-manifest.json'));assert.match(assets.prefix,/^\/assets\/[0-9a-f]{24}\/$/);assert.equal(assets.files.length,23);
  assert.equal(assets.prefix,'/assets/'+createHash('sha256').update(JSON.stringify(assets.files)).digest('hex').slice(0,24)+'/');
  for(const a of assets.files){assert.equal(createHash('sha256').update(fs.readFileSync(path.join(dist,assets.prefix,a.name))).digest('hex'),a.sha256,a.name);assert.ok(!fs.existsSync(path.join(dist,'assets',a.name)),a.name+' unversioned duplicate');}
+ // Validate actual stripped browser exports and the UI module's import graph, not only source modules.
+ const published=await import(pathToFileURL(path.join(dist,assets.prefix,'engineering-reference.mjs')).href);
+ await import(pathToFileURL(path.join(dist,assets.prefix,'engineering-reference-ui.mjs')).href);
+ for(const k of ['unified','hardnessAnchors','softSteelAnchors','metricCheckpoints'])assert.deepEqual(published[k],[],k+' leaked');
+ for(const k of ['metricClassCheckpoint','nptGageAxialCheckpoint','hardnessConvert','softSteelConvert'])assert.throws(()=>published[k]());
+ assert.equal(published.measuredNptTaper(20,20.5,8).ratio,16);
+ assert.equal(published.shaftFromClearance(25,25.02,.01,.04).shaftLow,24.98);
+ assert.equal(published.hardnessCalibration('20,200\n30,315\n40,450',35,'a-to-b').value,382.5);
  assert.equal(coverage.length,114);
  for(const row of coverage){
   const h=read(path.join(row.path,'index.html'));
