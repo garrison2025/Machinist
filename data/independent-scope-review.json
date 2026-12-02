@@ -1,39 +1,48 @@
 [
   {
     "path": "/fits/h6/",
-    "scope": "H6/h6 nominal-band continuous width estimate and exact supplied-width arithmetic",
+    "scope": "H6/h6 nominal-band continuous width estimate and exact supplied-width arithmetic; one isolated 25 mm grade-width example, not a lookup table",
     "marker": "data-engineering-reference=\"hh-formula\"",
     "sources": [
       "https://www.noramark.com/resources/fit-tolerance-calculator/",
-      "https://machiningcharts.com/iso-286/"
+      "https://machiningcharts.com/iso-286/",
+      "https://mlc.org.uk/guides/iso-tolerance-fits-chart",
+      "https://www.naitetech.com/hole-and-shaft-fits.html",
+      "https://cw-mfg.com/resources/fits-and-tolerances-calculator"
     ],
-    "reviewDate": "2026-12-01",
+    "reviewDate": "2026-12-02",
     "indexApproved": false,
     "standardTableApproved": false,
     "scopeStatus": "limited-candidate; exact query and release approval still required"
   },
   {
     "path": "/fits/h7/",
-    "scope": "H7/h7 nominal-band continuous width estimate and exact supplied-width arithmetic",
+    "scope": "H7/h7 nominal-band continuous width estimate and exact supplied-width arithmetic; one isolated 25 mm grade-width example, not a lookup table",
     "marker": "data-engineering-reference=\"hh-formula\"",
     "sources": [
       "https://www.noramark.com/resources/fit-tolerance-calculator/",
-      "https://machiningcharts.com/iso-286/"
+      "https://machiningcharts.com/iso-286/",
+      "https://mlc.org.uk/guides/iso-tolerance-fits-chart",
+      "https://www.naitetech.com/hole-and-shaft-fits.html",
+      "https://cw-mfg.com/resources/fits-and-tolerances-calculator"
     ],
-    "reviewDate": "2026-12-01",
+    "reviewDate": "2026-12-02",
     "indexApproved": false,
     "standardTableApproved": false,
     "scopeStatus": "limited-candidate; exact query and release approval still required"
   },
   {
     "path": "/fits/h8/",
-    "scope": "H8/h8 nominal-band continuous width estimate and exact supplied-width arithmetic",
+    "scope": "H8/h8 nominal-band continuous width estimate and exact supplied-width arithmetic; one isolated 25 mm grade-width example, not a lookup table",
     "marker": "data-engineering-reference=\"hh-formula\"",
     "sources": [
       "https://www.noramark.com/resources/fit-tolerance-calculator/",
-      "https://machiningcharts.com/iso-286/"
+      "https://machiningcharts.com/iso-286/",
+      "https://mlc.org.uk/guides/iso-tolerance-fits-chart",
+      "https://www.naitetech.com/hole-and-shaft-fits.html",
+      "https://cw-mfg.com/resources/fits-and-tolerances-calculator"
     ],
-    "reviewDate": "2026-12-01",
+    "reviewDate": "2026-12-02",
     "indexApproved": false,
     "standardTableApproved": false,
     "scopeStatus": "limited-candidate; exact query and release approval still required"
@@ -57,9 +66,10 @@
     "marker": "data-engineering-reference=\"acme-wire\"",
     "sources": [
       "https://webmachinist.net/acmethreadsthreadingcalculator.html",
-      "https://threadcalc.com/calculator/acme/"
+      "https://threadcalc.com/calculator/acme/",
+      "https://www.asme.org/codes-standards/find-codes-standards/b1-5-acme-screw-threads"
     ],
-    "reviewDate": "2026-12-01",
+    "reviewDate": "2026-12-02",
     "indexApproved": false,
     "standardTableApproved": false,
     "scopeStatus": "limited-candidate; exact query and release approval still required"
@@ -122,9 +132,11 @@
     "marker": "data-bsp-quarter-review",
     "sources": [
       "https://micro-components.com/resources/threads/tapered-whitworth-pipe-thread/",
-      "https://www.svnanometrology.com/thread-gauges/bsp/"
+      "https://www.svnanometrology.com/thread-gauges/bsp/",
+      "https://www.ring-plug-thread-gages.com/PDChart/BSPT-JIS-thread-data.html",
+      "https://www.machiningdoctor.com/threadinfo-bspt/?tid=4502"
     ],
-    "reviewDate": "2026-12-01",
+    "reviewDate": "2026-12-02",
     "indexApproved": false,
     "standardTableApproved": false,
     "scopeStatus": "limited-candidate; explicit final index approval required"

@@ -17,7 +17,7 @@ if(report.productionConfigured){
   productionChecks.push({name:'apex configured for www redirect',ok:false});
  }else{
   alias.hostname='www.'+alias.hostname;
-  const tool=approved.find(path=>path.startsWith('/tools/'))??approved.find(path=>path!=='/')??'/tools/spindle-speed-calculator/';
+  const tool=approved.find(path=>path.startsWith('/tools/')&&path!=='/tools/')??approved.find(path=>path!=='/')??'/tools/spindle-speed-calculator/';
   const redirects=await Promise.all(['/',tool+'?audit=www'].map(async path=>{
    const source=alias.origin+path,expected=origin+path;
    const result=await get(source,'GET','manual');

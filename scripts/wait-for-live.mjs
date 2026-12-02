@@ -1,28 +1,32 @@
 import fs from 'node:fs';
 import {setTimeout as pause} from 'node:timers/promises';
-
+import {sitemapMatches} from './live-release-checks.mjs';
 const config=JSON.parse(fs.readFileSync('data/release-config.json','utf8'));
-const origin=config.approved&&config.origin?config.origin:'https://machinist-5m3.pages.dev';
+const production=config.approved&&config.origin;
+const origin=production?config.origin:'https://machinist-5m3.pages.dev';
 const expected=process.env.GITHUB_SHA;
 if(!expected)throw Error('GITHUB_SHA is required');
-const url=new URL('/build-id.json',origin);
-url.searchParams.set('check',expected);
 const deadline=Date.now()+180_000;
-let latest;
+let latest='no response';
 while(Date.now()<deadline){
  try{
-  const response=await fetch(url,{signal:AbortSignal.timeout(6000)});
+  const opt={headers:{'cache-control':'no-cache','user-agent':'Machinist-monthly-audit/1.0'},signal:AbortSignal.timeout(6000)};
+  const response=await fetch(origin+'/build-id.json',opt);
   if(response.ok){
-   const {commit}=await response.json();
+   const {commit,profile}=await response.json();
    latest=commit;
-   if(commit===expected){
-    console.log('Live deployment verified: '+expected);
-    process.exit(0);
+   if(commit===expected&&profile===(production?'production':'preview')){
+    let ready=true;
+    if(production){
+     const sitemap=await fetch(origin+'/sitemap.xml',opt);
+     const data={status:sitemap.status,finalUrl:sitemap.url,headers:Object.fromEntries(sitemap.headers),body:await sitemap.text()};
+     ready=sitemapMatches(data,origin,config.approvedRoutes);
+     if(!ready)latest=commit+' (sitemap not synchronized)';
+    }
+    if(ready){console.log('Live deployment and sitemap verified: '+expected);process.exit(0);}
    }
   }
- }catch(error){
-  latest=error.cause?.code||error.message;
- }
+ }catch(error){latest=error.cause?.code||error.message;}
  await pause(9000);
 }
-throw Error('Live deployment did not reach '+expected+'; last observed '+latest);
+throw Error('Live deployment did not reach synchronized '+expected+'; last observed '+latest);

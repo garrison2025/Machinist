@@ -2,8 +2,8 @@ import {specs,run} from './engine.mjs';
 import {searchTerms,matchesTerms} from './search.mjs';
 import {prepareControls,nativeInputs,displayInputs,shownResults,saveCsv} from './controls.mjs';
 const form=document.querySelector('[data-tool]'), fmt=x=>typeof x==='number'?new Intl.NumberFormat('en-US',{maximumSignificantDigits:9}).format(x):x;
-if(form){const s=specs.find(x=>x.id===Number(form.dataset.tool));const result=document.querySelector('#results'),status=document.querySelector('#status');let last=[];prepareControls(form,s);
-function render(){try{last=run(s,nativeInputs(form));result.replaceChildren();for(const r of shownResults(form,last)){const div=document.createElement('div');div.className='result';const a=document.createElement('span'),b=document.createElement('strong');a.textContent=r.label;b.textContent=fmt(r.value);if(r.unit){const u=document.createElement('small');u.className='result-unit';u.textContent=r.unit;b.append(u)}div.append(a,b);result.append(div)}status.textContent='Calculated from your inputs. Verify before use.';status.dataset.error='false';result.classList.remove('result-flash');requestAnimationFrame(()=>result.classList.add('result-flash'));document.querySelector('#copy').disabled=false;document.querySelector('#export').disabled=false;document.querySelector('#csv').disabled=false}catch(e){last=[];result.replaceChildren();status.textContent=e.message;status.dataset.error='true';document.querySelector('#copy').disabled=true;document.querySelector('#export').disabled=true;document.querySelector('#csv').disabled=true}}
+if(form){const s=specs.find(x=>x.id===Number(form.dataset.tool));const result=document.querySelector('#results'),status=document.querySelector('#status');let last=[],initialRender=true;prepareControls(form,s);
+function render(){try{last=run(s,nativeInputs(form));result.replaceChildren();for(const r of shownResults(form,last)){const div=document.createElement('div');div.className='result';const a=document.createElement('span'),b=document.createElement('strong');a.textContent=r.label;b.textContent=fmt(r.value);if(r.unit){const u=document.createElement('small');u.className='result-unit';u.textContent=r.unit;b.append(u)}div.append(a,b);result.append(div)}status.textContent='Calculated from your inputs. Verify before use.';status.dataset.error='false';if(!initialRender){result.classList.remove('result-flash');requestAnimationFrame(()=>result.classList.add('result-flash'));}initialRender=false;document.querySelector('#copy').disabled=false;document.querySelector('#export').disabled=false;document.querySelector('#csv').disabled=false}catch(e){last=[];result.replaceChildren();status.textContent=e.message;status.dataset.error='true';document.querySelector('#copy').disabled=true;document.querySelector('#export').disabled=true;document.querySelector('#csv').disabled=true}}
 form.addEventListener('submit',e=>{e.preventDefault();render()});form.addEventListener('input',render);form.addEventListener('reset',()=>queueMicrotask(render));render();
 const report=()=>[s.name,...displayInputs(form,s).map(([k,v])=>k+': '+v),...shownResults(form,last).map(r=>r.label+': '+fmt(r.value)+' '+r.unit),'Preview; not a certified engineering result.'].join('\n');
 document.querySelector('#csv').addEventListener('click',()=>saveCsv(s.name,displayInputs(form,s),shownResults(form,last),s.slug));
@@ -67,13 +67,13 @@ for(const form of document.querySelectorAll('form[data-advanced]')){
 }
 if(form){const svgNS='http://www.w3.org/2000/svg',id=Number(form.dataset.tool),out=document.querySelector('#results');
  const mk=(tag,attrs)=>{const e=document.createElementNS(svgNS,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);return e};
- const graphic=document.createElement('div');graphic.className='plot';out.after(graphic);
+ const graphic=document.querySelector('[data-plot]')||document.createElement('div');graphic.className='plot';if(!graphic.isConnected)out.after(graphic);
  function draw(){
  graphic.replaceChildren();
  const raw=nativeInputs(form);
  const vals=Object.fromEntries(Object.entries(raw).filter(([,value])=>String(value).trim()!=='').map(([key,value])=>[key,Number(value)]));
  let calculated;
- try{calculated=run(specs.find(s=>s.id===id),raw)}catch{return}
+ try{calculated=run(specs.find(s=>s.id===id),raw)}catch{graphic.hidden=true;return}graphic.hidden=false;
  const resultValue=label=>calculated.find(r=>r.label===label)?.value;
  const svg=mk('svg',{viewBox:'0 0 320 200',role:'img','aria-label':'Calculated geometry visualization'});
  if(id===24){svg.append(mk('circle',{cx:160,cy:100,r:76,fill:'none',stroke:'#7b92a6','stroke-dasharray':'4 4'}));for(let i=0;i<vals.n;i++){let a=(vals.a+i*360/vals.n)*Math.PI/180;svg.append(mk('circle',{cx:160+76*Math.cos(a),cy:100-76*Math.sin(a),r:3,fill:'#155da1'}))}}
@@ -84,13 +84,13 @@ if(form){const svgNS='http://www.w3.org/2000/svg',id=Number(form.dataset.tool),o
  else if(id===20){const dx=vals.ax-vals.x,dy=vals.ay-vals.y,k=68/Math.max(Math.hypot(dx,dy),1e-9);svg.append(mk('circle',{cx:160,cy:100,r:Math.hypot(dx,dy)*k,fill:'none',stroke:'#7b92a6','stroke-dasharray':'4 4'}),mk('path',{d:'M160 100 L'+(160+dx*k)+' '+(100-dy*k),stroke:'#155da1','stroke-width':2}),mk('circle',{cx:160+dx*k,cy:100-dy*k,r:5,fill:'#155da1'}));const t=mk('text',{x:160,y:187,'text-anchor':'middle',fill:'#15263b','font-size':11});t.textContent='Offset × 2 = '+fmt(2*Math.hypot(dx,dy))+' mm';svg.append(t)}
  else if(id===25||id===26){const a=(vals.a??resultValue('Reverse angle'))*Math.PI/180,x=35,y=157,l=120;svg.append(mk('path',{d:'M35 157 H285 M35 157 L'+(x+l*Math.cos(a))+' '+(y-l*Math.sin(a)),stroke:'#155da1','stroke-width':3,fill:'none'}),mk('circle',{cx:x,cy:y,r:8,fill:'#d8e6f0',stroke:'#155da1'}),mk('circle',{cx:x+l*Math.cos(a),cy:y-l*Math.sin(a),r:8,fill:'#d8e6f0',stroke:'#155da1'}));const t=mk('text',{x:180,y:45,fill:'#15263b','font-size':11});t.textContent='Height = '+fmt(resultValue('Gauge block height')??vals.h)+' mm';svg.append(t)}
  else if(id===27){const h=resultValue('Scallop height')??vals.h,t=mk('text',{x:160,y:178,'text-anchor':'middle',fill:'#15263b','font-size':11});t.textContent='Scallop = '+fmt(h)+' mm';svg.append(mk('path',{d:'M20 125 Q80 55 160 125 Q240 55 300 125 M20 145H300',stroke:'#155da1',fill:'none','stroke-width':2}),t)}
- else return;
+ else {graphic.hidden=true;return;}
  svg.append(mk('path',{d:'M25 100 H295 M160 15 V185',stroke:'#b2c1cf','stroke-width':'.65','stroke-dasharray':'2 4',fill:'none'}));graphic.append(svg);
  }form.addEventListener('input',draw);form.addEventListener('submit',draw);form.addEventListener('reset',()=>queueMicrotask(draw));draw();
 }
 
 if(form){let current=[],saved=null;
- const bar=document.createElement('div');bar.className='actions';const save=document.createElement('button');save.type='button';save.textContent='Pin comparison';const clear=document.createElement('button');clear.type='button';clear.textContent='Clear comparison';clear.hidden=true;bar.append(save,clear);const compare=document.createElement('div');compare.className='comparison';const out=document.querySelector('#results');out.after(bar,compare);
+ const bar=document.querySelector('[data-comparison-actions]'),save=bar.querySelector('[data-pin-comparison]'),clear=bar.querySelector('[data-clear-comparison]'),compare=document.querySelector('[data-comparison-output]');
  const s=specs.find(s=>s.id===Number(form.dataset.tool));
  function refresh(){try{current=run(s,nativeInputs(form));save.disabled=false}catch{current=[];save.disabled=true}compare.replaceChildren();if(!saved)return;const heading=document.createElement('h3');heading.textContent='Pinned vs current';compare.append(heading);const before=shownResults(form,saved),after=shownResults(form,current);for(let i=0;i<before.length;i++){const old=before[i],next=after.find(r=>r.label===old.label&&r.unit===old.unit),row=document.createElement('div');row.className='result';const a=document.createElement('span'),b=document.createElement('strong');a.textContent=old.label;b.textContent=fmt(old.value)+' '+old.unit+' → '+(next?fmt(next.value)+' '+next.unit:'—');row.append(a,b);compare.append(row)}}
  save.addEventListener('click',()=>{if(current.length){saved=current.map(x=>({...x}));clear.hidden=false;refresh()}});

@@ -1,5 +1,5 @@
 import {fieldApplies} from './engine.mjs';
-import {fieldUnit,imperialLabel,displayValue,nativeValue,resultView,csvReport} from './units.mjs';
+import {fieldUnit,imperialLabel,displayValue,nativeValue,resultView,csvReport,unitToolbarAllowed} from './units.mjs';
 const states=new WeakMap();
 export const getState=f=>states.get(f);
 export function setNativeInputs(f,raw){const st=states.get(f);if(!st)return;for(const field of st.spec.inputs){if(!Object.hasOwn(raw,field.id))continue;const e=f.elements.namedItem(field.id),v=Number(raw[field.id]);if(!e||!Number.isFinite(v))continue;e.value=String(displayValue(field,v,st.imperial));st.snap.delete(field.id);if(st.imperial&&fieldUnit(field))st.snap.set(field.id,{native:v,display:e.value})}f.dispatchEvent(new Event('input',{bubbles:true}))}
@@ -9,10 +9,10 @@ export const shownResults=(f,rows)=>resultView(rows,!!states.get(f)?.imperial);
 const enumOptions={21:{kind:['Hole','Shaft']},23:{kind:['Milling','Turning','Drilling']},32:{kind:['Length','Surface speed','Volume']},'imperial-to-metric':{kind:['Length','Surface speed','Volume']}};
 export function prepareControls(f,spec){const st={spec,imperial:false,snap:new Map()};states.set(f,st);for(const field of spec.inputs){let e=f.elements.namedItem(field.id);if(!e)continue;const options=enumOptions[spec.id]?.[field.id];if(options&&e.tagName==='INPUT'){const select=document.createElement('select');select.name=e.name;select.id=e.id;for(const [i,name] of options.entries()){const option=document.createElement('option');option.value=String(i);option.textContent=name;option.defaultSelected=String(i)===String(field.value);select.append(option)}e.replaceWith(select);const label=f.querySelector('label[for="'+select.id+'"]');if(label)label.textContent=spec.id===21?'Feature type':spec.id===23?'Machining process':'Quantity';else if(select.parentElement?.tagName==='LABEL'){const node=[...select.parentElement.childNodes].find(n=>n.nodeType===3);if(node)node.textContent='Quantity'}e=select}
 if(spec.id===18&&field.id==='ap'){const label=f.querySelector('label[for="'+e.id+'"]');if(label)label.textContent='Radial depth (mm)';}}
-const allowed=spec.inputs.some(fieldUnit)&&![2,3,29,31,32,'power-torque','imperial-to-metric'].includes(spec.id);
-if(!allowed)return;const box=document.createElement('div');box.className='unit-toolbar';const caption=document.createElement('span');caption.textContent='Input units';const group=document.createElement('div');group.className='segmented';group.setAttribute('role','group');group.setAttribute('aria-label','Input unit system');
-for(const [name,target] of [['Metric',false],['Imperial',true]]){const b=document.createElement('button');b.type='button';b.textContent=name;b.dataset.unit=target?'imperial':'metric';b.setAttribute('aria-pressed',String(!target));group.append(b);b.addEventListener('click',()=>switchUnits(target))}
-box.append(caption,group);f.prepend(box);
+if(!unitToolbarAllowed(spec))return;
+let box=f.querySelector('.unit-toolbar'),group=box?.querySelector('.segmented');
+if(!box){box=document.createElement('div');box.className='unit-toolbar';const caption=document.createElement('span');caption.textContent='Input units';group=document.createElement('div');group.className='segmented';group.setAttribute('role','group');group.setAttribute('aria-label','Input unit system');for(const [name,target] of [['Metric',false],['Imperial',true]]){const b=document.createElement('button');b.type='button';b.textContent=name;b.dataset.unit=target?'imperial':'metric';b.setAttribute('aria-pressed',String(!target));group.append(b);}box.append(caption,group);f.prepend(box);}
+for(const b of group.querySelectorAll('button[data-unit]'))b.addEventListener('click',()=>switchUnits(b.dataset.unit==='imperial'));
 if(spec.id===23)f.addEventListener('input',updateLabels);
 function updateLabels(){
  const kind=f.elements.namedItem('kind')?.value;

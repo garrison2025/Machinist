@@ -1,0 +1,35 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import os from 'node:os';
+import {spawnSync} from 'node:child_process';
+import assert from 'node:assert/strict';
+const cfg=JSON.parse(fs.readFileSync('data/release-config.json','utf8'));
+const root=fs.mkdtempSync(path.join(os.tmpdir(),'machinist-actual-release-'));
+try {
+ for(const p of ['build.mjs','src','data'])fs.cpSync(p,path.join(root,p),{recursive:true});
+ const result=spawnSync(process.execPath,['build.mjs'],{cwd:root,env:{...process.env,CF_PAGES:'0',RELEASE_PROFILE:'production'},encoding:'utf8'});
+ assert.equal(result.status,0,result.stderr);
+ const dist=path.join(root,'dist'),read=p=>fs.readFileSync(path.join(dist,p),'utf8');
+ const coverage=JSON.parse(read('route-coverage.json')),approved=new Set(cfg.approvedRoutes);
+ assert.equal(coverage.length,114);
+ for(const row of coverage){
+  const h=read(path.join(row.path,'index.html'));
+  assert.equal(row.indexApproved,approved.has(row.path),row.path);
+  assert.ok(h.includes('content="'+(row.indexApproved?'index,follow':'noindex,nofollow')+'"'),row.path);
+  assert.equal(h.includes('rel="canonical"'),row.indexApproved,row.path);
+  if(row.indexApproved)assert.ok(h.includes('rel="canonical" href="'+cfg.origin+row.path+'"'),row.path);
+  assert.ok(!/adsbygoogle|googlesyndication/.test(h),row.path);
+  if(h.includes('data-tool='))assert.ok(/id="results" aria-live="polite"><div class="result">/.test(h),row.path+' default result');
+ }
+ const status=JSON.parse(read('release-status.json'));
+ assert.equal(status.tools,32);assert.equal(status.adsEnabled,false);
+ for(const k of ['selectedUnifiedLimitSizes','softSteelReferencePoints','hardnessReferencePoints','fitReferenceBands','fitReferenceClasses','metricClassReferenceSizes','nptGageAxialReferenceSizes'])assert.equal(status[k],0,k);
+ assert.ok(read('_headers').includes("connect-src 'none'"));
+ assert.ok(read('_headers').includes("script-src 'self'"));
+ assert.equal(JSON.parse(read('rights-status.json')).pendingTablesPublished,false);
+ const sitemap=read('sitemap.xml');
+ assert.equal([...sitemap.matchAll(/<loc>/g)].length,approved.size);
+ for(const p of approved)assert.ok(sitemap.includes('<loc>'+cfg.origin+p+'</loc>'),p);
+ for(const g of [6,7,8]){const h=read('fits/h'+g+'/index.html');assert.ok(h.includes('data-isolated-grade-example'));assert.ok(h.includes('25 mm H'+g));}
+ console.log('Actual production release validated: '+coverage.length+' candidates, '+approved.size+' indexable, 32 tools, no ads or unapproved tables.');
+}finally{fs.rmSync(root,{recursive:true,force:true});}
