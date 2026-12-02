@@ -1,0 +1,19 @@
+# Current acceptance and remaining external checks — 2026-12-02
+
+Production baseline bf895f4. [Complete CI](https://github.com/garrison2025/Machinist/actions/runs/46786740204): 440 tests, 64 tool viewport checks, 82 advanced interactions, 44 priority viewport checks, 72 browser/accessibility checks, six Lighthouse checks. [Live audit](https://github.com/garrison2025/Machinist/actions/runs/46786740204/job/143138547752): final 114/114 exact version and index-policy responses, 114/114 security headers, 105 index approvals, www 301. First two strict endpoint attempts and first route attempt showed mixed old/new results (DYNAMIC cache, no Age). This proves transient inconsistency, not a specific CDN rule. Require two consecutive version and sitemap samples before starting the strict full-route audit; no weaker acceptance.
+
+## Current evidence
+All 58 formerly held routes reviewed; 49 approved for bounded content, 9 deliberately held. Historical evidence files retain their recorded December 1 state. The CI current-release-evidence.json derives current approval for all 58 priority decisions (52 mapped, 22 approved targets), 598 mapped records and all 32 tool fixtures. It does not imply Google index or controlled US ranks. The four UN pitch endpoints remain disclosed; ASME B1.1-2024 and B1.30-2024 are current public catalog entries, not licensed normative tables. B1.30 official scope notes potential differences with prior values: https://www.asme.org/codes-standards/find-codes-standards/screw-threads-standard-practice-for-calculating-and-rounding-dimensions . No rounding changes to fit disputed gage checkpoints. User-entered gage interval comparisons use exact decimal representations of parsed inputs, no tolerance widening; output remains numeric and does not certify a gage.
+
+## Maintenance
+GitHub monthly only, test dependency locks unchanged. Official action v6 refs pinned to retrieved commit SHAs, Node 24 action runtime; application build stays Node 22. Checkout does not persist credentials. Source health includes the remaining-route source list; HTTP status is not license or numerical verification. No paid dependency.
+
+## External steps (not completed)
+- Cloudflare Pages / custom domain: inspect matching Cache Rules and Page Rules, compare affected responses and CF-Ray IDs, remove only confirmed conflicting rules. If needed purge affected URLs then rerun main audit. No dashboard write or root-cause claim. Rollback only after selecting a known-good deployment and planning restore, confirm exact version and full route checks.
+- GitHub Settings > Rules > Rulesets: target main, require validate and performance checks, block force pushes and deletion; no required human reviewer for solo owner. Current connector cannot write protection settings. Do not require post-merge live job as a PR check.
+- Google Search Console and Bing Webmaster Tools: verify domain ownership and submit https://machiningdesk.com/sitemap.xml. Check actual URL Inspection and indexed status. No claim of submission.
+- Mailbox: earlier test message sent; receipt not confirmed. Inspect forwarding destination inbox/spam and Cloudflare Email Routing status.
+- AdSense: keep disabled until publisher/site approval. Configure certified CMP using actual account; verify consent accept/reject/revoke and traffic isolation. Current no-ad CSP cannot prove actual ad provider behavior.
+- Real iOS/Android and competitor operations require actual devices/browsers; 32 independent fixtures and headless browser checks are not external tool result captures. Exact 52 US SERPs require locale-controlled rank evidence. No paid browser or rank service introduced.
+
+Historical readiness, SEO, competitor and engineering notes remain snapshots. This document and release-config supersede their pre-domain/pre-approval status statements.
