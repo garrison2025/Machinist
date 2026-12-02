@@ -76,10 +76,19 @@ export function unifiedStagedEstimate(d,tpi,grade){
  * This is only a numerical interval comparison, not automatic standard/gage approval. */
 export function gaugeIntervalCheck(nominal,lowerDeviation,upperDeviation,measured){
  if(![nominal,lowerDeviation,upperDeviation,measured].every(x=>typeof x==='number'&&Number.isFinite(x))||nominal<=0||measured<=0||lowerDeviation>upperDeviation)throw Error('Enter positive nominal and measured dimensions and ordered signed deviations');
- const lower=nominal+lowerDeviation,upper=nominal+upperDeviation;
- if(lower<=0||!Number.isFinite(upper))throw Error('Invalid dimensional limits');
- const delta=measured-nominal,lowMargin=measured-lower,highMargin=upper-measured;
- return {lower,upper,delta,lowMargin,highMargin,within:measured>=lower&&measured<=upper};
+ // Compare the decimal representations of the parsed numeric inputs exactly.
+ // No added epsilon, expanded tolerance or standard value is inferred.
+ const parts=[nominal,lowerDeviation,upperDeviation,measured].map(v=>{
+  const [mantissa,exponent='0']=String(v).split('e'),[whole,fraction='']=mantissa.split('.');
+  return {coefficient:BigInt(whole+fraction),places:fraction.length-Number(exponent)};
+ });
+ const places=Math.max(0,...parts.map(v=>v.places));
+ const [n,lo,hi,m]=parts.map(v=>v.coefficient*10n**BigInt(places-v.places));
+ const l=n+lo,u=n+hi;
+ const number=v=>Number(String(v)+'e-'+places);
+ const lower=number(l),upper=number(u),delta=number(m-n),lowMargin=number(m-l),highMargin=number(u-m);
+ if(l<=0n||lower<=0||![lower,upper,delta,lowMargin,highMargin].every(Number.isFinite))throw Error('Invalid dimensional limits');
+ return {lower,upper,delta,lowMargin,highMargin,within:m>=l&&m<=u};
 }
 /** Observed L1 datum offset, a positional comparison only, not part or gage certification.
  * Signed offset follows the shop's selected positive axial convention. */

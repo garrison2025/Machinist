@@ -11,8 +11,10 @@ jobs:
   validate:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
           node-version: '22'
       - run: npm test
@@ -21,6 +23,7 @@ jobs:
       - run: node scripts/check-production.mjs
       - run: node scripts/check-budgets.mjs
       - run: node scripts/check-actual-release.mjs
+      - run: node scripts/current-release-evidence.mjs
       - name: Install pinned browser test dependency and audit lock
         run: |
           npm ci --prefix ci/browser --ignore-scripts
@@ -34,7 +37,7 @@ jobs:
         run: RELEASE_PROFILE=production npm run build
       - run: node scripts/browser-smoke.mjs
       - run: node scripts/browser-compat.mjs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         if: always()
         with:
           name: browser-screenshots
@@ -46,8 +49,10 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
           node-version: '22'
       - name: Wait for Cloudflare to serve this commit
@@ -60,7 +65,7 @@ jobs:
       - name: Search and AI crawler response audit
         if: always()
         run: node scripts/retry-live-audit.mjs scripts/check-live-seo.mjs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         if: always()
         with:
           name: live-audit
@@ -71,8 +76,10 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
           node-version: '22'
       - name: Build actual approved release
@@ -88,7 +95,7 @@ jobs:
           export CHROME_PATH="$(command -v google-chrome || command -v chromium)"
           test -n "$CHROME_PATH"
           LIGHTHOUSE_BIN=./ci/lighthouse/node_modules/.bin/lighthouse node scripts/lighthouse-audit.mjs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         if: always()
         with:
           name: lighthouse
