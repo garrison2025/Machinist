@@ -68,6 +68,30 @@ for(const [slug,left,right,forward,reverse] of [
  await form.getByRole('button',{name:'Calculate'}).click();
  assert.ok((await page.locator('#results').innerText()).includes(reverse),slug+' reverse');
 }
+// Engineering motion must not delay or distort actual result values or geometry.
+await gotoReady(base+'/tools/bolt-circle-calculator/');
+const motionForm=page.locator('form[data-tool="24"]');
+for(const reducedMotion of ['no-preference','reduce']){
+ await page.emulateMedia({reducedMotion});
+ await motionForm.locator('[name=n]').fill('3');
+ assert.equal(await page.locator('.plot svg circle').count(),4,'three actual holes and reference circle');
+ const changed=page.locator('#results .result-flash');
+ assert.ok(await changed.count()>0,'changed rows identified');
+ assert.equal(await changed.first().evaluate(e=>getComputedStyle(e).animationName),reducedMotion==='reduce'?'none':'result-update');
+ const committed=await page.locator('#results').innerText();
+ await motionForm.getByRole('button',{name:'Calculate'}).click();
+ assert.equal(await page.locator('#results').innerText(),committed);
+ assert.equal(await page.locator('#results .result-flash').count(),0,'unchanged results must not flash');
+ await motionForm.locator('[name=n]').fill('0');
+ assert.equal(await page.locator('#results .result').count(),0);
+ assert.equal(await page.locator('#status').getAttribute('data-error'),'true');
+ assert.equal(await page.locator('#export').isDisabled(),true);
+ await motionForm.locator('[name=n]').fill('6');
+ assert.equal(await page.locator('.plot svg circle').count(),7);
+ assert.equal(await page.locator('#status').getAttribute('data-error'),'false');
+}
+await page.emulateMedia({reducedMotion:'no-preference'});
+console.log('Engineering result motion: changed rows, no geometry delay, invalid input, reduced motion PASS at '+viewport.width);
 for(const s of specs){const url=base+'/tools/'+s.slug+'/';let response=await gotoReady(url);assert.equal(response.status(),200);assert.equal(await page.locator('h1').count(),1);assert.equal(await page.locator('meta[name=robots]').getAttribute('content'),expectedRobots('/tools/'+s.slug+'/'));
 if(s.mode==='blocked')assert.equal(await page.locator('form[data-tool]').count(),0);else{await page.locator('#results .result').first().waitFor();const field=page.locator('form[data-tool] input').first(),old=await field.inputValue();await field.fill('');await page.waitForFunction(()=>document.querySelector('#results').children.length===0);assert.equal(await page.locator('#copy').isDisabled(),true);await field.fill(old);await page.locator('#results .result').first().waitFor();assert.equal(await page.locator('#copy').isDisabled(),false);const u=page.locator('form[data-tool] [data-unit=imperial]');if(await u.count()){const original=await page.locator('#results').innerText();await u.click();assert.equal(await u.getAttribute('aria-pressed'),'true');assert.ok(await page.locator('#results .result').count()>0);await page.locator('form[data-tool] [data-unit=metric]').click();assert.equal(await page.locator('#results').innerText(),original);await u.click();await page.locator('form[data-tool] button[type=reset]').click();assert.ok(await page.locator('#results .result').count()>0);await page.locator('form[data-tool] [data-unit=metric]').click()}}
 for(const details of await page.locator('details[data-mode]').all()){await details.locator('summary').click();await details.locator('[data-mode-results] .result').first().waitFor();advanced++}
