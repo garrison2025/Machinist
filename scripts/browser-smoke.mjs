@@ -74,7 +74,7 @@ const motionForm=page.locator('form[data-tool="24"]');
 for(const reducedMotion of ['no-preference','reduce']){
  await page.emulateMedia({reducedMotion});
  await motionForm.locator('[name=n]').fill('3');
- assert.equal(await page.locator('.plot svg circle').count(),4,'three actual holes and reference circle');
+ assert.equal(await page.locator('svg[aria-label="Calculated geometry visualization"] circle').count(),4,'three actual holes and reference circle');
  const changed=page.locator('#results .result-flash');
  assert.ok(await changed.count()>0,'changed rows identified');
  assert.equal(await changed.first().evaluate(e=>getComputedStyle(e).animationName),reducedMotion==='reduce'?'none':'result-update');
@@ -87,7 +87,7 @@ for(const reducedMotion of ['no-preference','reduce']){
  assert.equal(await page.locator('#status').getAttribute('data-error'),'true');
  assert.equal(await page.locator('#export').isDisabled(),true);
  await motionForm.locator('[name=n]').fill('6');
- assert.equal(await page.locator('.plot svg circle').count(),7);
+ assert.equal(await page.locator('svg[aria-label="Calculated geometry visualization"] circle').count(),7);
  assert.equal(await page.locator('#status').getAttribute('data-error'),'false');
 }
 await page.emulateMedia({reducedMotion:'no-preference'});
